@@ -1,0 +1,2529 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Influencer Scouting – Mobile Übersicht (349 Profile)</title>
+  <meta name="description" content="Mobil-optimierte Auswahlliste mit 349 verifizierten deutschen Creator- und Anbieter-Profilen aus Fahrschulen, Erste-Hilfe-Anbietern und Rechtsanwaelten." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Influencer Scouting – 349 Profile (DE)" />
+  <meta property="og:description" content="Mobile Übersicht: Fahrschulen &amp; Fahrlehrer (131), Erste-Hilfe-Anbieter (88) &amp; Rechtsanwälte (130) · 38,3 Mio. verifizierte Reichweite." />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html[data-theme="light"] {
+      --background: #F4F5F7;
+      --card: #FFFFFF;
+      --content: #ECEFF4;
+      --card-border: #E2E6EE;
+      --border: #E2E6EE;
+      --foreground: #0F172A;
+      --muted-foreground: #556275;
+      --primary: #1B4FD8;
+      --primary-foreground: #FFFFFF;
+    }
+
+    html[data-theme="dark"] {
+      --background: #0B111E;
+      --card: #131C2E;
+      --content: #1C273D;
+      --card-border: #26334D;
+      --border: #26334D;
+      --foreground: #F1F5F9;
+      --muted-foreground: #94A3B8;
+      --primary: #3B82F6;
+      --primary-foreground: #FFFFFF;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100dvh;
+      background: var(--background, #F4F5F7);
+      color: var(--foreground, #0F172A);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.45;
+      overflow-x: clip;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body.sheet-open {
+      overflow: hidden;
+    }
+
+    button, input, select, textarea, a {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      padding: 0;
+      touch-action: manipulation;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding-bottom: calc(78px + env(safe-area-inset-bottom, 0px));
+      min-width: 0;
+    }
+
+    /* Header */
+    .app-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px 10px;
+    }
+
+    .brand-title-wrap {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .app-header h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .app-subtitle {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--muted-foreground, #556275);
+    }
+
+    .icon-btn {
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      border-radius: 12px;
+      background: var(--card, #FFFFFF);
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--foreground, #0F172A);
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .icon-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* Branch Pills */
+    .branch-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 4px 16px 10px;
+      scrollbar-width: none;
+    }
+
+    .branch-strip::-webkit-scrollbar { display: none; }
+
+    .branch-pill {
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--card, #FFFFFF);
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      flex-shrink: 0;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .branch-pill .pill-count {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--content, #ECEFF4);
+      color: var(--muted-foreground, #556275);
+    }
+
+    .branch-pill[aria-pressed="true"] {
+      background: var(--primary, #1B4FD8);
+      border-color: var(--primary, #1B4FD8);
+      color: var(--primary-foreground, #FFFFFF);
+    }
+
+    .branch-pill[aria-pressed="true"] .pill-count {
+      background: rgba(255, 255, 255, 0.22);
+      color: var(--primary-foreground, #FFFFFF);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .dot-b0 { background: #D97706; }
+    .dot-b1 { background: #DC2626; }
+    .dot-b2 { background: #2563EB; }
+
+    /* Dynamic KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      padding: 0 16px 10px;
+    }
+
+    .kpi-box {
+      background: var(--card, #FFFFFF);
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      border-radius: 14px;
+      padding: 10px 10px;
+      min-width: 0;
+    }
+
+    .kpi-val {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .kpi-lbl {
+      margin-top: 2px;
+      font-size: 12px;
+      color: var(--muted-foreground, #556275);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Sticky Search & Quick Filters */
+    .sticky-toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--background, #F4F5F7);
+      padding: 6px 0 6px;
+      border-bottom: 1px solid var(--card-border, var(--border, #E2E6EE));
+    }
+
+    .search-row {
+      display: flex;
+      gap: 8px;
+      padding: 0 16px;
+      align-items: center;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 13px;
+      color: var(--muted-foreground, #556275);
+      pointer-events: none;
+      display: inline-flex;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 44px;
+      padding: 0 40px 0 38px;
+      border-radius: 12px;
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      background: var(--card, #FFFFFF);
+      font-size: 15px;
+      outline: none;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary, #1B4FD8);
+    }
+
+    .search-input::placeholder {
+      color: var(--muted-foreground, #556275);
+    }
+
+    .search-input::-webkit-search-cancel-button {
+      -webkit-appearance: none;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 2px;
+      width: 40px;
+      height: 40px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted-foreground, #556275);
+      font-size: 16px;
+      border-radius: 10px;
+    }
+
+    .search-clear.visible {
+      display: inline-flex;
+    }
+
+    .filter-trigger-btn {
+      height: 44px;
+      padding: 0 14px;
+      border-radius: 12px;
+      background: var(--card, #FFFFFF);
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .filter-trigger-btn.has-filters {
+      background: rgba(27, 79, 216, 0.12);
+      border-color: var(--primary, #1B4FD8);
+      color: var(--primary, #1B4FD8);
+    }
+
+    .badge-count {
+      min-width: 19px;
+      height: 19px;
+      padding: 0 5px;
+      border-radius: 999px;
+      background: var(--primary, #1B4FD8);
+      color: var(--primary-foreground, #FFFFFF);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .quick-chips {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding: 8px 16px 2px;
+      scrollbar-width: none;
+    }
+
+    .quick-chips::-webkit-scrollbar { display: none; }
+
+    .qchip {
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--content, #ECEFF4);
+      border: 1px solid transparent;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .qchip[aria-pressed="true"] {
+      background: var(--primary, #1B4FD8);
+      color: var(--primary-foreground, #FFFFFF);
+    }
+
+    /* Result Bar */
+    .result-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 16px 8px;
+      font-size: 12px;
+      color: var(--muted-foreground, #556275);
+    }
+
+    .text-link-btn {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary, #1B4FD8);
+      padding: 6px 4px;
+      min-height: 32px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* Creator Cards List */
+    .cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 0 16px 12px;
+    }
+
+    .creator-card {
+      background: var(--card, #FFFFFF);
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      border-radius: 16px;
+      padding: 14px 14px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.15s ease;
+      min-width: 0;
+    }
+
+    .creator-card:active {
+      transform: scale(0.99);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .rank-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted-foreground, #556275);
+      background: var(--content, #ECEFF4);
+      padding: 3px 8px;
+      border-radius: 8px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .card-title-block {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .card-name {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      word-break: break-word;
+    }
+
+    .star-btn {
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      margin: -8px -8px -6px 0;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted-foreground, #556275);
+      flex-shrink: 0;
+    }
+
+    .star-btn.starred {
+      color: #D97706;
+    }
+
+    .card-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--muted-foreground, #556275);
+    }
+
+    .branch-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .b0-tint { background: rgba(217, 119, 6, 0.14); color: #B45309; }
+    .b1-tint { background: rgba(220, 38, 38, 0.13); color: #B91C1C; }
+    .b2-tint { background: rgba(37, 99, 235, 0.13); color: #1D4ED8; }
+    html[data-theme="dark"] .b0-tint { color: #FBBF24; }
+    html[data-theme="dark"] .b1-tint { color: #F87171; }
+    html[data-theme="dark"] .b2-tint { color: #60A5FA; }
+
+    .all3-badge {
+      background: rgba(5, 150, 105, 0.14);
+      color: #047857;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    html[data-theme="dark"] .all3-badge {
+      color: #34D399;
+    }
+
+    .card-reach-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 2px;
+    }
+
+    .reach-main {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .reach-number {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .reach-label {
+      font-size: 12px;
+      color: var(--muted-foreground, #556275);
+    }
+
+    .plat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .plat-pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 7px;
+      border-radius: 7px;
+      background: var(--content, #ECEFF4);
+      color: var(--foreground, #0F172A);
+    }
+
+    .plat-pill.link-only {
+      color: var(--muted-foreground, #556275);
+    }
+
+    .card-footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--card-border, var(--border, #E2E6EE));
+      font-size: 12px;
+      color: var(--muted-foreground, #556275);
+    }
+
+    .contact-dots {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .contact-ind {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-weight: 500;
+    }
+
+    .details-cue {
+      font-weight: 700;
+      color: var(--primary, #1B4FD8);
+      white-space: nowrap;
+    }
+
+    /* Load more & Empty states */
+    .load-more-wrap {
+      display: flex;
+      gap: 8px;
+      padding: 4px 16px 20px;
+    }
+
+    .btn-secondary {
+      min-height: 46px;
+      flex: 1;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: var(--card, #FFFFFF);
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      font-size: 14px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn-primary {
+      min-height: 46px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      background: var(--primary, #1B4FD8);
+      color: var(--primary-foreground, #FFFFFF);
+      font-size: 14px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .empty-box {
+      margin: 16px;
+      padding: 28px 20px;
+      border-radius: 16px;
+      background: var(--card, #FFFFFF);
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      text-align: center;
+    }
+
+    .empty-box h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .empty-box p {
+      margin: 0 0 14px;
+      font-size: 13px;
+      color: var(--muted-foreground, #556275);
+    }
+
+    /* Overview Tab */
+    .section-block {
+      padding: 8px 16px 14px;
+    }
+
+    .section-title {
+      margin: 4px 0 10px;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .summary-card {
+      background: var(--card, #FFFFFF);
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+
+    .summary-card .kpi-val {
+      font-size: 22px;
+    }
+
+    .branch-bar-card {
+      width: 100%;
+      text-align: left;
+      background: var(--card, #FFFFFF);
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .bar-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .bar-sub {
+      margin-top: 3px;
+      font-size: 12px;
+      color: var(--muted-foreground, #556275);
+    }
+
+    .bar-track {
+      margin-top: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--content, #ECEFF4);
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .spotlight-group {
+      margin-top: 14px;
+    }
+
+    .spotlight-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .spotlight-row {
+      width: 100%;
+      text-align: left;
+      background: var(--card, #FFFFFF);
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      border-radius: 14px;
+      padding: 11px 13px;
+      margin-bottom: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 52px;
+    }
+
+    .spotlight-name {
+      font-size: 14px;
+      font-weight: 700;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .spotlight-meta {
+      font-size: 12px;
+      color: var(--muted-foreground, #556275);
+    }
+
+    .info-note {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: var(--card, #FFFFFF);
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      font-size: 12px;
+      color: var(--muted-foreground, #556275);
+      line-height: 1.5;
+    }
+
+    /* Shortlist Tab */
+    .shortlist-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .action-pill {
+      min-height: 44px;
+      padding: 8px 13px;
+      border-radius: 12px;
+      background: var(--card, #FFFFFF);
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .action-pill.primary {
+      background: var(--primary, #1B4FD8);
+      border-color: var(--primary, #1B4FD8);
+      color: var(--primary-foreground, #FFFFFF);
+    }
+
+    /* Bottom Navigation */
+    .bottom-nav {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 35;
+      background: var(--card, #FFFFFF);
+      border-top: 1px solid var(--card-border, var(--border, #E2E6EE));
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    .bottom-nav-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      height: 60px;
+    }
+
+    .nav-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted-foreground, #556275);
+      position: relative;
+      min-height: 44px;
+    }
+
+    .nav-btn[aria-selected="true"] {
+      color: var(--primary, #1B4FD8);
+      font-weight: 700;
+    }
+
+    .nav-badge {
+      position: absolute;
+      top: 5px;
+      right: calc(50% - 26px);
+      min-width: 18px;
+      height: 18px;
+      padding: 0 5px;
+      border-radius: 999px;
+      background: var(--primary, #1B4FD8);
+      color: var(--primary-foreground, #FFFFFF);
+      font-size: 12px;
+      font-weight: 700;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-badge.visible {
+      display: inline-flex;
+    }
+
+    /* Slide-Up Sheets */
+    .sheet-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(15, 23, 42, 0.56);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .sheet-backdrop.open {
+      display: flex;
+    }
+
+    .sheet-panel {
+      width: 100%;
+      max-width: 680px;
+      max-height: 92dvh;
+      background: var(--card, #FFFFFF);
+      border-radius: 20px 20px 0 0;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.18);
+    }
+
+    .sheet-drag-zone {
+      padding: 10px 16px 0;
+      flex-shrink: 0;
+    }
+
+    .sheet-handle {
+      width: 40px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--card-border, var(--border, #CBD5E1));
+      margin: 0 auto 10px;
+    }
+
+    .sheet-top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 0 16px 12px;
+      border-bottom: 1px solid var(--card-border, var(--border, #E2E6EE));
+      flex-shrink: 0;
+    }
+
+    .stepper-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .step-btn {
+      min-height: 40px;
+      padding: 6px 11px;
+      border-radius: 10px;
+      background: var(--content, #ECEFF4);
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .step-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .step-pos {
+      font-size: 12px;
+      color: var(--muted-foreground, #556275);
+      padding: 0 4px;
+      white-space: nowrap;
+    }
+
+    .sheet-close-btn {
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      border-radius: 12px;
+      background: var(--content, #ECEFF4);
+      font-size: 18px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sheet-body {
+      flex: 1;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 16px;
+      padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .sheet-footer {
+      display: flex;
+      gap: 10px;
+      padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+      border-top: 1px solid var(--card-border, var(--border, #E2E6EE));
+      background: var(--card, #FFFFFF);
+      flex-shrink: 0;
+    }
+
+    /* Detail Sheet Content */
+    .detail-title {
+      margin: 0 0 8px;
+      font-size: 21px;
+      font-weight: 800;
+      line-height: 1.25;
+      word-break: break-word;
+    }
+
+    .detail-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .meta-tag {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 8px;
+      background: var(--content, #ECEFF4);
+    }
+
+    .detail-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .stat-tile {
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--content, #ECEFF4);
+    }
+
+    .stat-tile-lbl {
+      font-size: 12px;
+      color: var(--muted-foreground, #556275);
+    }
+
+    .stat-tile-val {
+      margin-top: 2px;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .detail-sec-label {
+      margin: 16px 0 8px;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted-foreground, #556275);
+    }
+
+    .platform-tiles {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .plat-tile {
+      border-radius: 14px;
+      padding: 11px 8px;
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      background: var(--background, #F4F5F7);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+      min-height: 76px;
+      min-width: 0;
+    }
+
+    .plat-tile.inactive {
+      opacity: 0.55;
+    }
+
+    .plat-tile-head {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .plat-tile-val {
+      font-size: 15px;
+      font-weight: 800;
+      word-break: break-word;
+    }
+
+    .plat-tile-cta {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary, #1B4FD8);
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .contact-action-row {
+      display: flex;
+      align-items: stretch;
+      gap: 8px;
+    }
+
+    .contact-main-btn {
+      flex: 1;
+      min-width: 0;
+      min-height: 48px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--content, #ECEFF4);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .contact-main-text {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .copy-mini-btn {
+      min-width: 48px;
+      min-height: 48px;
+      padding: 0 12px;
+      border-radius: 12px;
+      background: var(--content, #ECEFF4);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .note-box {
+      width: 100%;
+      min-height: 72px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      background: var(--background, #F4F5F7);
+      font-size: 14px;
+      resize: vertical;
+    }
+
+    .detail-top-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    /* Filter Form */
+    .filter-group {
+      margin-bottom: 16px;
+    }
+
+    .filter-group-label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .option-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .opt-chip {
+      min-height: 40px;
+      padding: 7px 12px;
+      border-radius: 10px;
+      background: var(--content, #ECEFF4);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .opt-chip[aria-pressed="true"] {
+      background: var(--primary, #1B4FD8);
+      color: var(--primary-foreground, #FFFFFF);
+    }
+
+    .select-box {
+      width: 100%;
+      height: 46px;
+      padding: 0 12px;
+      border-radius: 12px;
+      border: 1px solid var(--card-border, var(--border, #E2E6EE));
+      background: var(--background, #F4F5F7);
+      font-size: 14px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%) translateY(16px);
+      background: #0F172A;
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 90;
+      white-space: nowrap;
+      max-width: calc(100vw - 32px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-title-wrap">
+        <h1>Influencer Scouting</h1>
+        <p class="app-subtitle" id="header-subtitle">349 verifizierte DE-Profile · Stand 2026-12-10</p>
+      </div>
+      <button id="theme-toggle-btn" class="icon-btn" type="button" aria-label="Darstellung wechseln" title="Hell / Dunkel wechseln">
+        <span id="theme-icon" aria-hidden="true">☾</span>
+      </button>
+    </header>
+
+    <main>
+      <!-- TAB 1: ENTDECKEN -->
+      <section id="panel-discover" aria-labelledby="tab-discover">
+        <div id="branch-pills" class="branch-strip" role="group" aria-label="Branchenauswahl"></div>
+
+        <div class="kpi-grid" aria-label="Aktuelle Kennzahlen">
+          <div class="kpi-box">
+            <div class="kpi-val tabular" id="kpi-count">349</div>
+            <div class="kpi-lbl">Profile</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-val tabular" id="kpi-reach">38,3 Mio.</div>
+            <div class="kpi-lbl">Reichweite</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-val tabular" id="kpi-all3">116</div>
+            <div class="kpi-lbl">3/3 Plattformen</div>
+          </div>
+        </div>
+
+        <div class="sticky-toolbar">
+          <div class="search-row">
+            <div class="search-wrap">
+              <span class="search-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              </span>
+              <input id="search-input" class="search-input" type="search" placeholder="Name, Ort, Fachgebiet, E-Mail…" autocomplete="off" aria-label="Profile durchsuchen" />
+              <button id="search-clear-btn" class="search-clear" type="button" aria-label="Suche löschen">✕</button>
+            </div>
+            <button id="open-filter-btn" class="filter-trigger-btn" type="button" aria-haspopup="dialog" aria-controls="filter-sheet">
+              <span>Filter</span>
+              <span id="filter-badge" class="badge-count hidden">0</span>
+            </button>
+          </div>
+          <div id="quick-chips" class="quick-chips" role="group" aria-label="Schnellfilter"></div>
+        </div>
+
+        <div class="result-bar">
+          <span id="result-summary" class="tabular">349 Profile · Gesamt-Reichweite ↓</span>
+          <button id="reset-filters-btn" class="text-link-btn hidden" type="button">Zurücksetzen</button>
+        </div>
+
+        <div id="cards-list" class="cards-stack"></div>
+        <div id="load-more-wrap" class="load-more-wrap hidden">
+          <button id="load-more-btn" class="btn-secondary" type="button">Weitere anzeigen</button>
+          <button id="show-all-btn" class="btn-secondary" type="button">Alle anzeigen</button>
+        </div>
+      </section>
+
+      <!-- TAB 2: UEBERSICHT -->
+      <section id="panel-overview" class="hidden" aria-labelledby="tab-overview">
+        <div class="section-block" id="overview-content"></div>
+      </section>
+
+      <!-- TAB 3: MERKLISTE -->
+      <section id="panel-shortlist" class="hidden" aria-labelledby="tab-shortlist">
+        <div class="section-block" id="shortlist-content"></div>
+      </section>
+    </main>
+
+    <!-- Bottom Tab Navigation -->
+    <nav class="bottom-nav" aria-label="Hauptnavigation">
+      <div class="bottom-nav-inner" role="tablist">
+        <button id="tab-discover" class="nav-btn" type="button" role="tab" aria-selected="true" aria-controls="panel-discover">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>Entdecken</span>
+        </button>
+        <button id="tab-overview" class="nav-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-overview">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+          <span>Übersicht</span>
+        </button>
+        <button id="tab-shortlist" class="nav-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-shortlist">
+          <span id="shortlist-tab-badge" class="nav-badge">0</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <span>Merkliste</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Slide-Up Detail Sheet -->
+  <div id="detail-sheet" class="sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="detail-name">
+    <div id="detail-panel" class="sheet-panel">
+      <div id="detail-drag" class="sheet-drag-zone">
+        <div class="sheet-handle"></div>
+      </div>
+      <div class="sheet-top-bar">
+        <div class="stepper-group">
+          <button id="detail-prev-btn" class="step-btn" type="button" aria-label="Vorheriges Profil">← Vorheriger</button>
+          <span id="detail-pos" class="step-pos tabular">1 / 1</span>
+          <button id="detail-next-btn" class="step-btn" type="button" aria-label="Nächstes Profil">Nächster →</button>
+        </div>
+        <button id="detail-close-btn" class="sheet-close-btn" type="button" aria-label="Detailansicht schließen">✕</button>
+      </div>
+      <div id="detail-body" class="sheet-body"></div>
+    </div>
+  </div>
+
+  <!-- Slide-Up Filter Sheet -->
+  <div id="filter-sheet" class="sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="filter-sheet-title">
+    <div id="filter-panel" class="sheet-panel">
+      <div id="filter-drag" class="sheet-drag-zone">
+        <div class="sheet-handle"></div>
+      </div>
+      <div class="sheet-top-bar">
+        <strong id="filter-sheet-title" style="font-size:17px;">Sortieren &amp; Filtern</strong>
+        <button id="filter-close-btn" class="sheet-close-btn" type="button" aria-label="Filter schließen">✕</button>
+      </div>
+      <div id="filter-body" class="sheet-body"></div>
+      <div class="sheet-footer">
+        <button id="filter-reset-btn" class="btn-secondary" type="button">Zurücksetzen</button>
+        <button id="filter-apply-btn" class="btn-primary" type="button">Profile anzeigen</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script id="app-data" type="application/json">{"stand":"2026-12-10","branches":["Fahrschulen & Fahrlehrer","Erste-Hilfe-Anbieter","Rechtsanwälte & Kanzleien"],"mpuLabels":["Hoch (Zielgruppe)","Hoch","Mittel","Basis"],"cats":["Arbeitsrecht","Erbrecht","Erste-Hilfe-Ausbilder / Educator","Fahrlehrer","Fahrschule","Familienrecht","Gewerblicher Kursanbieter","Hilfsorganisation (DRK/ASB/JUH/MHD/DLRG)","Medien- & IT-Recht","Miet- & Immobilienrecht","Multi-Fachgebiet / Allgemeinrecht","Strafrecht","Verkehrsrecht","Wirtschaftsrecht"],"rows":[[0,3,"Fahrlehrerbora",3,1861147,1200000,601347,59800,"fahrlehrerbora","fahrlehrerbora/","@fahrlehrerbora","info@fahrlehrerbora.de","","","","",0],[0,3,"FahrlehrerLukas",3,1423544,771200,457344,195000,"fahrlehrerlukas","fahrlehrerlukas/","@fahrlehrerlukas","lukas@vertical-influence.com","+491734769315","https://fahrlehrerlukas.com","https://fahrlehrerlukas.com/impressum/","69115 Heidelberg",0],[0,3,"HerrFahrschule",2,996400,996400,0,0,"herrfahrschule","herrfahrschule/","","mail@fahrschule-erding.de","015121233007","https://www.fahrschule-erding.de/","https://www.fahrschule-erding.de/impressum/","85435 Erding",0],[0,4,"Fahrschule Downtown Dinslaken",1,978734,0,978734,0,"","fahrschule_downtown/","","info@fahrschule-downtown.de","02064 / 7325594","https://www.fahrschule-downtown.de/","https://www.fahrschule-downtown.de/impressum7187276d","46535 Dinslaken",0],[0,3,"Mustafahrlehrer",3,757304,524700,135804,96800,"mustafahrlehrer","mustafahrlehrer/","@mustafahrlehrer","","","","","",0],[0,4,"VerkehrsGuru",2,718989,598200,120789,0,"verkehrsguru_official","verkehrsguru_official/","","info@verkehrsguru.de","0176 47861772","https://www.verkehrsguru.de/verkehrsguru-theorie-app/vg10003","https://www.verkehrsguru.de/impressum","51371 Leverkusen",0],[0,4,"Fischer Academy - Die Fahrschule",3,289373,58700,31673,199000,"fischer_academy","fischer_academy/","@fischer_academy","info@fischer-academy.de","+49 (365) 35103","https://www.fischer-academy.de/","https://www.fischer-academy.de/impressum","07545 Gera",0],[0,4,"Führerschein Deutschland",2,263243,0,27243,236000,"","f/","@f","","","","","",0],[0,4,"fahrschulpro",2,260800,260800,0,0,"fahrschulpro","fahrschulpro/","","info@fahrschulpro.de","","https://fahrschulpro.de/?utm_source=tiktok&utm_medium=bio","https://fahrschulpro.de/impressum","",0],[0,3,"fahrlehrerPumba",3,216800,198200,0,18600,"fahrlehrerpumba","fahrlehrerpumba/","@fahrlehrerpumba","","","","https://snocks.com/pages/kontakt","68163 Mannheim",0],[0,4,"Die InternetFahrschule",2,183000,0,0,183000,"","dieinternetfahrschule/","@internetfahrschule","","","https://dieinternetfahrschule.com/","","32547 Bad Oeynhausen",0],[0,4,"Lisas Fahrschule",3,170700,154400,0,16300,"lisasfahrschule","lisasfahrschule/","@lisasfahrschule","info@lisasfs.de","02191-33608","https://lisas-fahrschule.info/impressum","https://lisas-fahrschule.info/impressum","42859 Remscheid",0],[0,3,"Besterfahrlehrerderwelt",3,168518,111600,22618,34300,"besterfahrlehrerderwelt","besterfahrlehrerderwelt/","@besterfahrlehrerderwelt6575","tolga.fahrlehrer@gmail.com","","https://Besterfahrlehrerderwelt.de","https://www.tiktok.com/404?fromUrl=/kontakt","14059 Berlin",0],[0,4,"Fahrschule Europa - ONLINE",3,154715,113100,3415,38200,"fahrschuleeuropa","fahrschuleeuropa/","@fahrschuleeuropaonline","info@fahrschule-europa.de","01792144961","https://fahrschule-europa.de/","https://fahrschule-europa.de/pages/impressum","44534 Lünen",0],[0,4,"A&G Fahrschul-Akademie GmbH",3,152244,71800,10644,69800,"fahrschulakademie","fahrschulakademie/","@fahrschul-akademie","info@fahrschul-akademie.com","053411888686","https://www.fahrschulakademie-in.de/","https://www.fahrschulakademie-in.de/impressum/","38268 Lengede",0],[0,4,"StefmanTV",3,138780,136700,0,2080,"stefmantv","stefman/","@stefmantv","stefmantcg@gmail.com","+49 40 696328451","http://www.impressum-privatschutz.de/s-l-521","https://impressum-privatschutz.de/","20459 Hamburg",0],[0,3,"FLY (Fahrlehrer Yavuz)",2,123703,0,112503,11200,"","fahrlehrer_yavuz/","@fahrlehrer_yavuz","","","","","",0],[0,4,"h2fahrschule",3,101500,76700,0,24800,"h2fahrschule","h2fahrschule/","@h2fahrschule","","","","","",0],[0,3,"Fahrlehrer_Garry",3,69500,51200,0,18300,"fahrlehrer_garry","fahrlehrer_garry/","@fahrlehrer_gharaman","g.broyan@freenet.de","","https://open.spotify.com/episode/26NHSKkw1WsxO7goB0uv85","","",0],[0,4,"Fahrschule Punkt",1,66600,0,0,66600,"","","@fuehrerscheincoach","","","https://www.fahrschulepunkt.de","","",0],[0,4,"Fahrschule Lindner",2,66110,61700,0,4410,"fahrschulelindner","","@fahrschulelindner","","","","","",0],[0,4,"Fahrschule in den Quadraten",3,62130,58100,0,4030,"fahrschuleindenquadraten","fahrschuleindenquadraten/","@fahrschuleindenquadraten","","","","https://www.tiktok.com/404?fromUrl=/kontakt","",0],[0,3,"Fahrlehrer Vincent",2,61200,49800,0,11400,"fahrlehrervincent","","@fahrlehrervincent","","","","","",0],[0,4,"Fahrschullehrer Feldmann",3,50603,37800,12112,691,"fahrschullehrerfeldmann","fahrschullehrerfeldmann/","@fahrschullehrerfeldmann","","","","https://www.tiktok.com/404?fromUrl=/kontakt","",0],[0,4,"Fahrschule FahrPoint",3,45010,43400,0,1610,"fahrschule_fahrpoint","fahrschule_fahrpoint/","@fahrschulefahrpoint","info@fahrpoint.de","004920272544676","https://www.fahrpoint.de","https://fahrpoint.de/kontakt/impressum/","42285 Wuppertal",0],[0,4,"Fahrschule Safety Car",3,39004,3293,32961,2750,"fahrschule_safetycar","fahrschule_safetycar/","@mawerik2708","kontakt@fahrschule-safetycar.de","+49 (0) 5223 7890707","https://www.fahrschule-safetycar.de","https://fahrschule-safetycar.de/impressum/","32257 Bünde",0],[0,3,"Der Fahrlehrer",3,31800,0,0,31800,"derfahrlehrer_pankow","fahrschule_banico/","@derfahrlehrer","hallo@banico.de","0049 17620465389","https://www.banico.de","https://www.banico.de/impressum","16321 Bernau bei Berlin",0],[0,4,"DIALOG BZ / Die BKF-Fahrschule",3,25800,4930,2870,18000,"dialogbz","dialogbz/","@dialogbz","","","","","",0],[0,4,"ROB DEE - Fahrschule",1,24200,0,0,24200,"","","@robdeemovement","","","","","",0],[0,4,"Team Raible",2,23600,0,0,23600,"","motorradseminare/","@teamraible5128","info@team-raible.de","07032-919814","https://www.team-raible.de/kontakt/","","",0],[0,3,"online-Motorradfahrschule 24",1,23400,0,0,23400,"","","@motorradfahrlehreruwe","","","","","",0],[0,3,"frag-den-fahrlehrer. de - Führerschein Fahrschule",1,23000,0,0,23000,"","","@frag-den-fahrlehrer.de-fuh9633","","","","","",0],[0,3,"Fahrlehrer Oguz",3,22315,3107,15778,3430,"fahrlehreroguz","fahrlehreroguzberlin/","@berlinehliyet","","","","","",0],[0,3,"Fahrlehrerin Yaren",1,22000,22000,0,0,"fahrlehrerin.yaren","","","","","","","",0],[0,4,"Fahrschule Butterfly GmbH",3,20845,4974,14481,1390,"fahrschulebutterfly","fahrschule_butterfly/","@fahrstunde24","office@fahrschule-butterfly.de","06943051790","http://www.fahrschule-butterfly.de","https://www.fahrschule-butterfly.de/impressum/","60314 Frankfurt",0],[0,3,"fahrpraktiker Sascha",1,20800,20800,0,0,"fahrpraktikersascha","","","","","https://Info@fahrpraktiker.de","","",0],[0,4,"Fahrschule Rettig",3,20589,189,0,20400,"fahrschulerettig","fahrschulerettig/","@fahrschulerettig","info@fahrschule-rettig.de","+4922818058832","https://www.fahrschule-rettig.de/","https://fahrschule-rettig.de/impressum/","51143 Köln",0],[0,4,"Frey Fahren, Fahrschule",2,20500,0,0,20500,"","freyfahren./","@freyfahren","","","","","",0],[0,4,"FahrschulCrew",3,19510,11900,0,7610,"fahrschulcrew","fahrschulcrew/","@fahrschulcrew","info@fahrschul-crew.de","01607601938","https://www.fahrschul-crew.de","https://www.fahrschul-crew.de/impressum","47051 Duisburg",0],[0,4,"Bus Driving School Oe",1,18800,0,0,18800,"","","@busfahrschuleoe","","","","","",0],[0,3,"Fahrlehrerin Ramona",1,17700,17700,0,0,"fahrlehrerinramona","","","","","https://pin.it/55gsJLlMG","https://de.pinterest.com/impressum/","",0],[0,4,"Fahrschule Ariana Mönchengladbach",1,17700,0,0,17700,"","","@fahrschulearianamonchengla9918","","","","","",0],[0,4,"FahrschuleLindemann",2,17688,0,13818,3870,"","fahrschulelindemann/","@fahrschulelindemann","info@lindemann-fahrschule.de","","","","",0],[0,3,"Fahrlehrer Mehdi",3,17660,15000,0,2660,"fahrlehrermehdi","fahrlehrer_mehdi/","@fahrlehrermehdi","","","","","",0],[0,4,"Fahrschule MacDrive",2,16100,16100,0,0,"fahrschule.macdrive","_lean.mxi_/","","","","","","",0],[0,3,"dieFahrlehrerin",3,16040,3,13737,2300,"susisaar","susisaar/","@fahrlehrerin_suzy","","","","https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fimpressum&is_from_rle","",0],[0,3,"Fahrlehrer Pouya Farsi",2,15595,6105,0,9490,"fahrlehrerpouyafarsi","","@fahrlehrerpouyafarsi","","","","","",0],[0,4,"FahrerShooگواهینامه آالمانی به فارسی#",1,14000,0,0,14000,"","","@fahrershuo-sw9ro","","","","","",0],[0,4,"Fahrty",3,13803,3,0,13800,"ben_jamin1989","ben_jamin1989/","@fahrty","benjamin.szturmaj@gmail.com","01607902849","https://szturmaj.de","https://szturmaj.de/impressum/","86456 Gablingen",0],[0,4,"123fahrschule",3,13226,2244,7972,3010,"123fahrschule","123fahrschule.de/","@123fahrschule","kundenservice@123fahrschule.de","022198259939","https://www.123fahrschule.de/","https://impressum.123fahrschule.de/","92200 Neuilly-sur",0],[0,4,"Fahrschule Dovermann",3,13010,11700,0,1310,"fahrschuledovermann","fahrschule.dovermann/","@fahrschuledovermann","info@fahrschule-dovermann.de","+4924072562","https://www.fahrschule-dovermann.de","https://www.fahrschule-dovermann.de/impressum/","52134 Herzogenrath",0],[0,3,"Fahrlehrer Shayan Persisch",1,13000,0,0,13000,"","","@fahrlehrershayan","","","","","",0],[0,4,"Fahrschule Christoph Polarczyk & Team",3,11871,5231,0,6640,"fahrschule_polarczyk","fahrschule_polarczyk/","@fahrschule_polarczyk","","","","https://www.tiktok.com/404?fromUrl=/kontakt","",0],[0,3,"Fahrlehrer Andy",1,11600,0,0,11600,"","","@fahrlehrerandy1406","","","","","",0],[0,3,"FahrlehrerSerhat",3,10329,2889,0,7440,"fahrlehrerserhat","serhatbyrm.73/","@fahrlehrerserhat","","","","","",0],[0,4,"Husemann Fahrschule",3,8893,553,0,8340,"husemann.fahrschu","husemann_fahrschule/","@dennishusemann","","+491719759730","https://husemann-fahrschule.de/impressum","https://www.husemann-fahrschule.de/impressum","33775 Versmold",0],[0,3,"Fahrlehrer Pouya",2,8141,3641,0,4500,"fahrlehrerpouya","","@fahrlehrerpouya","","","https://www.youtube.com/@FahrlehrerPouya","https://www.youtube.com/t/impressum?hl=de&amp;gl=DE","",0],[0,3,"Fahrlehrer Bilo",2,8060,4100,0,3960,"fahrlehrerbilo","","@fahrlehrerbilo","","","","https://www.tiktok.com/404?fromUrl=/kontakt","",0],[0,3,"DURU Fahrschulen",2,7334,0,1084,6250,"","fahrlehrer.duru/","@duru_fahrschulen","","","","","",0],[0,4,"Avanti Fahrschule Göppingen",2,6736,989,5747,0,"avanti_fahrschule","avanti_fahrschule/","","","","https://www.fs-avanti.de/","","",0],[0,4,"MarcsFahrschule",2,6320,0,0,6320,"","marcs.fahrschule/","@marcsfahrschule","","","","","",0],[0,4,"Fahrschule Knollmann",3,5867,7,0,5860,"fahrschuleknollmann","fahrschule.knollmann/","@fahrschuleknollmann","kontakt@fahrschule-knollmann.de","05223 / 988-3","https://fahrschule-knollmann.de/","https://fahrschule-knollmann.de/impressum/","32049 Herford",0],[0,4,"Fahrschule Simonsen",3,5315,1984,1851,1480,"fahrschulesimonsen","fahrschule_simonsen/","@fahrschulesimonsen7819","info@fahrschule-simonsen.de","0461 / 17219","https://www.fahrschule-simonsen.de/","https://www.fahrschule-simonsen.de/impressum/","24941 Flensburg",0],[0,3,"FahrlehrerinBianka",1,4880,0,0,4880,"","","@fahrakademienilges","","","","","",0],[0,4,"Fahrschule Opitz",3,4844,2458,1584,802,"fahrschule_opitz","fahrschule_opitz/","@fahrschuleopitz175","merseburg@fahrschuleopitz.de","03461-231437","https://www.fahrschuleopitz.de/","https://www.fahrschuleopitz.de/impressum-1","06217 Merseburg",0],[0,4,"Fahrschule Strothmann",3,4688,1108,0,3580,"fahrschulestrothmann","fahrschulestrothmann/","@fahrschulestrothmann3582","info@fahrschule-strothmann.de","+4928658888","https://www.fahrschule-strothmann.de/","https://fahrschule-strothmann.de/impressum/","46348 Raesfeld",0],[0,4,"Fahrschule Engels Kockmann GmbH",3,4681,3732,0,949,"fahrschuleengelskockmann","fahrschule_engels_kockmann/","@fahrschuleengelskockmanngm8554","engelskockmann@gmx.de","+49 (0) 2557/9797028","http://www.fahrschule-ek.de","https://www.fahrschule-ek.de/impressum","48493 Wettringen",0],[0,4,"Fahrschule Bendorf Paderborn",2,4211,171,0,4040,"fahrschulebendorf","","@fahrschulebendorf","","","","","",0],[0,4,"Familie Kessler - Die Fahrschule",1,4080,0,0,4080,"","","@familiekessler-diefahrschu4898","","","","","",0],[0,4,"Fahrschule Hintenberger",3,4020,3829,0,191,"hintenberger.nalogo","fahrschule.hintenberger.nalogo/","@fahrschulehintenberger","nalogo@hintenberger.de","+491714759440","https://www.hintenberger.de/","https://www.hintenberger.de/impressum.html","46395 Bocholt",0],[0,3,"Fahrlehrer Frank",2,3880,0,0,3880,"","fs_sauer/","@drivinginstructor01","info@fs-sauer.de","+496519663330","https://www.fs-sauer.de/kontakt/","https://www.fs-sauer.de/impressum/","54292 Trier",0],[0,4,"Fahrschule Bornschein",2,3871,0,2501,1370,"","fahrschule_bornschein/","@fahrschulebornschein7883","","","","https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fimpressum&is_from_rle","",0],[0,4,"Cleverfahrschule",3,3806,3493,0,313,"cleverfahrschule","clever.fahrschule/","@cleverfahrschule","info@cleverfahrschule.de","+4915159856068","https://www.cleverfahrschule.de","https://cleverfahrschule.de/impressum","04720 Döbeln",0],[0,4,"IDrive Fahrschule Bremerhaven",1,3411,3411,0,0,"idrive_fahrschule","","","","","","","",0],[0,4,"Fahrschule RC Rahmi Özcan",1,3390,0,0,3390,"","","@fahrschule.rc-rahmi","","","","","",0],[0,3,"Fahrlehrer GoldBART",2,3281,2909,0,372,"fahrlehrerberlin","","@fahrlehrerberlin","","","","","",0],[0,4,"Fahrschule Buschmann",1,3220,0,0,3220,"","","@fahrschulebuschmann8365","","","https://fahrschule-buschmann.de","","",0],[0,4,"Fahrschule Koos",3,3137,1157,0,1980,"fahrschule.koos","fahrschulekoos/","@fahrschulekoos","info@fahrschule-koos.de","+4923815447287","https://fahrschule-koos.de","https://fahrschule-koos.de/impressum/","59065 Hamm",0],[0,3,"Fahrtrainer HaPe",1,3110,0,0,3110,"","","@fahrtrainerhape","","","","","",0],[0,4,"Fahrschule beim AKH",2,3082,472,0,2610,"fahrschulebeimakh","","@fahrschulebeimakh","","","","","",0],[0,4,"Rund um Führerschein",1,2940,0,0,2940,"","","@rundumfuhrerschein3753","","","","","",0],[0,3,"Fahrlehrer Andre",2,2888,2888,0,0,"fahrlehrer.andre","fahrlehrerandre/","","","","","","",0],[0,4,"Mucho69",1,2730,0,0,2730,"","","@mucho69","","","","","",0],[0,4,"Klaus' Online Fahrschule",1,2550,0,0,2550,"","","@klausonlinefahrschule4353","","","","","",0],[0,3,"Fahrlehrerin Safiya",1,2470,0,0,2470,"","","@fahrlehrerinsafiya","","","","","",0],[0,3,"Fahrlehrerin Tina",1,2450,0,0,2450,"","","@tinafahrschule","","","","","",0],[0,3,"Fahrlehrer.Barisch",2,2287,1862,0,425,"fahrlehrer.barisch","","@fahrlehrer.barisch","","","","","",0],[0,4,"ACADEMY Fahrschule Kehrbach",3,2149,1638,0,511,"academy_fs_kehrbach","academyfahrschulekehrbach/","@academyfahrschulekehrbach","info@academy-fahrschule-kehrbach.de","0494197400","https://www.academy-fahrschule-kehrbach.de","https://academy-fahrschule-kehrbach.de/impressum","",0],[0,4,"Fahrschule Stumpf",2,2037,107,0,1930,"fahrschulestumpf","","@fahrschulestumpf","","","","","",0],[0,3,"So geht Führerschein!",1,1910,0,0,1910,"","","@fahrlehrereric-sogehtf","","","","","",0],[0,3,"FahrlehrerKing",3,1884,1423,0,461,"fahrlehrerking","manchmal/","@fahrlehrerking","","","https://youtube.com/@fahrlehrerking?si=MLYhDkBVQ17m2J-2","https://www.youtube.com/t/impressum?hl=de&amp;gl=DE","",0],[0,4,"Fahrschule EinsZweiDrive",1,1840,0,0,1840,"","","@fahrschule-einszweidrive","","","","","",0],[0,3,"Fahrlehrer Ahmet",2,1838,1838,0,0,"fahrlehrer_ahmet","fahrlehrer_ahmet/","","","","","","",0],[0,3,"DVPI | Die Fahrlehrer-Lehrer",2,1830,0,0,1830,"","dvpi_fahrlehrer_lehrer/","@dvpi_fahrlehrerlehrer","info@dvpi-frankfurt.de","0049 697680060","https://dvpi.de","https://dvpi.de/impressum.html","60386 Frankfurt am Main",0],[0,4,"Fahrschule Groß",1,1810,0,0,1810,"","","@fahrschulegro8426","","","","","",0],[0,3,"Fahrlehrer Mo",3,1720,0,0,1720,"fahlehrermo","fahrlehrer.momo/","@fahrlehrermo","mbelhedi@outlook.com","","https://fahrlehrermo.systeme.io/impressum","https://fahrlehrermo.systeme.io/impressum","32427 Minden",0],[0,4,"Fahrschule Schön",1,1720,0,0,1720,"","","@fahrschuleschon4750","","","","","",0],[0,4,"Peters Fahrschule",1,1640,0,0,1640,"","","@petersfahrschule3832","","","","","",0],[0,4,"Fahrschule Flegel GmbH",3,1607,1100,0,507,"fahrschuleflegelgmbh","fahrschule_flegel_gmbh/","@fahrschuleflegelgmbh4554","info@fahrschule-flegel.de","+4905071 8001245","http://fahrschule-flegel.de/","https://fahrschule-flegel.de/impressum/","29690 Schwarmstedt",0],[0,4,"Fahrschule Breitenbach",3,1604,314,0,1290,"freiheiterfahren","freiheiterfahren/","@fahrschulebreitenbach","","","","https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fimpressum&is_from_rle","",0],[0,3,"Fahrlehrer Dome",1,1579,1579,0,0,"fahrlehrer_dome","","","","","","","",0],[0,4,"FAHRSCHULWISSEN - AUF DIE ÜBERHOLSPUR",1,1500,0,0,1500,"","","@fahrschulealpenland","","","","","",0],[0,4,"Fahrschule-Team",3,1484,1320,0,164,"fahrschuleteam","fahrschule_team_pforzheim/","@fahrschule-team963","info@fahrschule-team.de","07231 - 424 53 55","https://fahrschule-team.de/","https://fahrschule-team.de/richtlinien/impressum/","75175 Pforzheim",0],[0,4,"1A Fahrschule in Leipzig & Schkeuditz",3,1441,0,141,1300,"1afahrschule.","1afahrschule/","@1afahrschule","","","https://www.1aFahrschule.com","","",0],[0,4,"Fahrschule Dorn Lüneburg",3,1420,0,0,1420,"fahrschule_dorn","fahrschule_dorn_lueneburg/","@fahrschuledornlueneburg","info@fahrschule-jokisch.de","0176 / 24160326","https://www.fahrschuledorn.de/","https://www.fahrschule-jokisch.de/impressum/","21339 Lüneburg",0],[0,4,"Fahrschule Hetzler",2,1420,0,0,1420,"","hetzleronline/","@fahrschulehetzler1214","info@hetzler-herxheim.de","07276 929240","https://www.hetzler-herxheim.de","https://www.hetzler-herxheim.de/impressum/","76863 Herxheim",0],[0,4,"Fahrschule Fahrvision",2,1407,1407,0,0,"fahrschule.fahrvision","str.93/","","","","","","",0],[0,3,"Fahrlehrer: Der Mayer",1,1400,0,0,1400,"","","@ruhrgeburt","","","","","",0],[0,4,"Fahrschule Leewe",3,1293,836,0,457,"fahrschule_leewe","fahrschule_leewe/","@fahrschuleleewe","info@fahrschule-leewe.de","+4925519196910","https://www.fahrschule-leewe.de","https://fahrschule-leewe.de/impressum/","48565 Steinfurt",0],[0,3,"Lkw Fahrlehrer Sino",1,1260,0,0,1260,"","","@lkwfahrlehrersino54","","","","","",0],[0,3,"Fahrlehrer Mausehund",3,1200,0,0,1200,"fahrlehr","fahrle/","@fahrlehrermausehund","fahrschule@mausehund.city","+491756161613","https://mausehund.city/","https://mausehund.city/impressum.php","38114 Braunschweig",0],[0,4,"Fahrschul.TV",1,1120,0,0,1120,"","","@fahrschultv","info@fahschul.tv","0173-3678491","http://www.fahrschul.tv","http://fahrschul.tv/impressum/","80634 München",0],[0,4,"Fahrschule Heiko Bell",1,1080,0,0,1080,"","","@fahrschuleheikobell204","","","","","",0],[0,4,"Fahrschule Zumpe",1,1080,0,0,1080,"","","@fahrschulezumpe","info@zumpe-fahrschule.de","+492131540499","https://www.zumpe-fahrschule.de/impressum.php","https://www.zumpe-fahrschule.de/impressum.php","41462 Neuss",0],[0,4,"ACADEMY Fahrschule Emotion - Passau",3,1078,740,0,338,"academyfahrschuleemotion","academyfahrschuleemotion/","@academyfahrschuleemotion","info@academy-fahrschule-emotion.de","+498519883225","https://www.academy-fahrschule-emotion.de/","https://academy-fahrschule-emotion.de/impressum","94036 Passau",0],[0,4,"Academy Fahrschule Learn To Drive GmbH",1,1060,0,0,1060,"","","@academyfahrschulelearntodr6422","","","","","",0],[0,4,"Thomas' Fahrschule",1,1010,0,0,1010,"","","@thomasfahrschule945","","","https://www.thomasfahrschule.com/","","",0],[0,4,"Markus Fahrschule",2,971,0,0,971,"","piwi/","@markusfahrschule1419","","","","https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fimpressum&is_from_rle","",0],[0,3,"Fahrlehrer Delar",1,819,0,0,819,"","","@delarhasan7809","","","","","",0],[0,3,"Fahrlehrer Oez",1,818,0,0,818,"","","@fahrlehreroez4750","","","","","",0],[0,4,"BBZ Fahrschule Aus- und WeiterbildungsGmbH",1,737,0,0,737,"","","@bbzfahrschuleaus-undweiter6937","","","","","",0],[0,4,"Theorie Prüfung",1,701,0,0,701,"","","@theoriepr","","","","","",0],[0,4,"Fahrschule Fissenewert",3,692,162,0,530,"fahrschulefissenewert","fahrschulefissenewert/","@fahrschulefissenewert2717","","","","https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fimpressum&is_from_rle","",0],[0,4,"ACADEMY Fahrschule Wetjen",2,672,672,0,0,"academyfahrschulewetjen","academyfahrschulewetjen/","","info@academy-fahrschule-wetjen.de","+4915566628078","https://academy-fahrschule-wetjen.de/","https://academy-fahrschule-wetjen.de/impressum","22926 Ahrensburg",0],[0,4,"Fahrschule Ampel GmbH",1,623,0,0,623,"","","@fahrschuleampelgmbh5365","","","","","",0],[0,3,"Fahrlehrer Hüseyin",2,610,0,4,606,"","h/","@h","","","https://fahrschulbildung.de/impressum/","","",0],[0,4,"Fahrschule die3 GmbH Nürnberg",1,548,0,0,548,"","","@fahrschuledie3gmbhnurnberg349","","","","","",0],[0,3,"Fahrlehrer Roland",1,543,0,0,543,"","","@fahrlehrerroland","","","","","",0],[0,4,"Habibi Fahrstunde",1,541,0,0,541,"","","@habibifahrstunde","","","","","",0],[0,4,"Fahrschule.de",1,510,0,0,510,"","","@fahrschulede-1","info@fahrschule.de","","https://www.fahrschule.de/","https://www.fahrschule.de/Kontaktindex.html","70173 Stuttgart",0],[0,4,"Fahrschule Sinner",2,501,0,0,501,"","fahrschule.sinner/","@fahrschulesinner1","info@fahrschule-sinner.de","+4922022515367","https://fahrschule-sinner.de/","https://fahrschule-sinner.de/impressum.html","51469 Bergisch",0],[1,2,"5_sprechwunsch",3,3070993,1800000,754993,516000,"5_sprechwunsch","5_sprechwunsch/","@5sprechwunsch","info@medworkmedia.com","0221/26138401","https://www.medworkmedia.com/","https://www.medworkmedia.com/impressum.html","50674 Köln",0],[1,6,"Lini",3,1840328,684700,970628,185000,"dierettungsmaus","rettungsmaus/","@dierettungsmaus","lini@wholesome-artists.de","","","","",0],[1,2,"RobMedC 🩺",3,1453142,771000,285142,397000,"robmedc","robmedc_official/","@robmedc_official","robmedc@medworkmedia.com","","https://youtu.be/InyqMVGbbw8","https://www.youtube.com/t/impressum?hl=de&amp;gl=DE","36037 Fulda",0],[1,6,"KIDS DOC",3,1273415,282800,987245,3370,"kids.doc","kids.doc.de/","@kidsdoc.original","info@kids-doc.de","","https://kids-doc.de/app/","https://kids-doc.de/impressum/","49809 Lingen",0],[1,6,"deinkinderdoc",3,1021732,222300,788432,11000,"deinkinderdoc","deinkinderdoc/","@deinkinderdoc","deinkinderdoc@creatorplace.de","","https://www.deinkinderdoc.de/products/erste-hilfe-set","https://www.deinkinderdoc.de/pages/hilfe-kontakt","76189 Karlsruhe",0],[1,6,"Doc Caro – Dein kostenloser Erste Hilfe Kanal",3,794306,218400,502906,73000,"doc.caro","doc.caro.holzner/","@erstehilfecaro","kontakt@doccaro.de","+49 (0) 176 / 877 9 41 41","https://doccaro.de/impressum.html","https://doccaro.de/impressum","45470 Mülheim",0],[1,2,"Medi Know",2,222137,41500,180637,0,"medi_know","medi_know/","","info@medi-know.org","+49 152 52082330","https://mediknow.io/","https://mediknow.io/legal-documents/impressum","36093 Künzell",0],[1,6,"Erste-Hilfe Ausbildung Kevin Hertel",2,120300,120300,0,0,"kevinbennergy","kevinbennergy/","","erstehilfe.bkh@web.de","+491731585929","https://www.erstehilfe-ausbildung.com","https://erstehilfe-ausbildung.com/impressum","",0],[1,2,"Notarzt Dr. Lüder Warnken",3,116168,13600,101725,843,"doc.lueder","dr.luederwarnken/","@dr.luederwarnken","mail@nowak-communications.de","+49403499993","https://www.lueder-warnken.de/info#termine","https://www.lueder-warnken.de/impressum","10117 Berlin",0],[1,6,"andypkz",3,114726,48500,32126,34100,"andypkz","andypkz/","@andypkz","","","","","",0],[1,2,"Retterview",3,99502,91000,4652,3850,"samysplint","retterview/","@retterview-official","info@retterview.de","+4938187398112","https://retterview.de","https://retterview.de/impressum/","42697 Solingen",0],[1,7,"Malteser in Deutschland",3,98529,49700,43219,5610,"malteserdeutschland","malteserdeutschland/","@mymalteser","malteser@malteser.org","0221/9822-0","https://www.malteser.de/","https://www.malteser.de/impressum.html","51103 Köln",0],[1,7,"Deutsches Rotes Kreuz (DRK)",3,92493,6532,78001,7960,"roteskreuz.de","roteskreuz_de/","@roteskreuz_de","drk@drk.de","+4930854040","https://www.drk.de/","https://www.drk.de/service/impressum/","",0],[1,7,"Johanniter-Unfall-Hilfe e.V.",3,89897,34400,39897,15600,"die_johanniter","die_johanniter/","@johanniter","info@johanniter.de","+49 30 26997-0","https://www.johanniter.de/","https://www.johanniter.de/johanniter-unfall-hilfe/impressum/","10785 Berlin",0],[1,7,"DRK Potsdam",2,69255,67200,2055,0,"drkpotsdam","drkpotsdamzauchbelzig/","","info@drk-potsdam.de","+4933200513660","https://www.drk-potsdam.de/","https://www.drk-belzig.de/footer-menue-deutsch/service/impressum.html","14558 Nuthetal",0],[1,6,"Notfallmedizin Unplugged",1,67300,0,0,67300,"","","@notfallmedizin_unplugged","info@notfallmedizin-unplugged.de","","https://www.notfallmedizin-unplugged.de","https://www.notfallmedizin-unplugged.de/imprint","24211 Preetz",0],[1,7,"DLRG Bundesverband",2,59615,0,59615,0,"","dlrg/","channel/uc5nbvs16iwk1i4rt-zlnd-a","info@dlrg.de","+49 (0) 5333 94 77-10","https://www.dlrg.de/","https://www.dlrg.de/impressum-und-genderhinweis/","10179 Berlin",0],[1,2,"alarmstufeleo",1,48200,0,0,48200,"","","@alarmstufeleo","leo@wholesome-artists.de","+49 173 289 2653","https://www.wholesome-artists.de/impressum","https://www.wholesome-artists.de/impressum","45470 Mülheim",0],[1,2,"Frank Eisenblätter",2,38617,8617,0,30000,"frank_eisenblaetter","","@frank_eisenblaetter","","","https://notarztpro.wordpress.com/kontakt/?preview_id=4&preview_nonce=5168011386&preview=true&_thumbnail_id=45","https://notarztpro.wordpress.com/kontakt/","",0],[1,7,"DRK Rettungsdienst Mittelhessen",2,20459,7741,12718,0,"drk_rdmh","drk_rdmh/","","","","","","",0],[1,6,"Ampullarium · Notfallmedizin & Rettungsdienst",2,20041,41,0,20000,"ampullarium","","@ampullarium","","","","","",0],[1,6,"Deutsche Gesellschaft für Internistische Intensivmedizin und Notfallmedizin (DGIIN)",1,19500,0,0,19500,"","","@deutschegesellschaftfurint9809","","","","","",0],[1,6,"richtig helfen (Erste Hilfe am Kind)",1,18307,0,18307,0,"","richtighelfen_com/","","info@richtig-helfen.com","01711483218","https://www.richtig-helfen.com/","https://www.richtig-helfen.com/impressum/","83052 Bruckmühl",0],[1,2,"Rettungsdienst mal anders",1,14800,14800,0,0,"rtw_mit_sinn","","","","","","","",0],[1,6,"Arbeitsgemeinschaft für Notfallmedizin",1,14200,0,0,14200,"","","@arbeitsgemeinschaftfuernotfall","","","","","",0],[1,6,"Falck Notfallrettung und Katastrophenschutz gGmbH",1,14027,0,14027,0,"","falckgermany/","","jens-uwe.moehring@falck.com","040 19 221","https://www.falck.de","https://www.falck.de/impressum/","",0],[1,6,"Rettungspsychologe (Mr.Blueglove & MentalMedic)",1,13500,0,0,13500,"","","@rettungspsychologemrblueglove","","","","","",0],[1,6,"MHFA Ersthelfer - Kurse für psychische Gesundheit",2,13087,0,12651,436,"","mhfaersthelfer/","@mhfaersthelfer-kursefurpsy7861","info@mhfa-ersthelfer.de","","https://www.mhfa-ersthelfer.de/de/","https://www.mhfa-ersthelfer.de/de/impressum/","68159 Mannheim",0],[1,6,"BG Klinikum Unfallkrankenhaus Berlin gGmbH Zentrum für Notfalltraining",2,11369,0,10912,457,"","ukbberlin/","@bgkliniken7721","notfalltraining@ukb.de","+49 (0)30 5681-0","https://www.ukb.de","https://www.bg-kliniken.de/unfallkrankenhaus-berlin/impressum/","",0],[1,7,"DRK Niedersachsen",3,10583,7847,2137,599,"drkniedersachsen","drkniedersachsen/","@heuteschondrknds","","+0800365000","https://www.drklvnds.de/","https://drklvnds.de/start/service/impressum","30175 Hannover",0],[1,2,"Medic_Jonas",3,10536,7916,0,2620,"medic_jonas","medic_jonas/","@medic_jonas","","","","","",0],[1,6,"Lausitzer Rettungsdienstschule der Medizinischen Universität Carl-Thiem KdöR",2,9371,0,8664,707,"","mul.ct/","@mul-ct","rettungsdienstschule@mul-ct.de","0355 46-0","https://mul-ct.de","https://mul-ct.de/impressum","",0],[1,6,"Notfallinstitut Hellweg, Katholischer Hospitalverbund Hellweg gGmbH",3,9191,3192,5999,0,"hospitalverbund","hospitalverbund/","@hospitalverbund","notfallinstitut@hospitalverbund.de","029213917541","https://www.notfallinstitut-hellweg.de","https://www.notfallinstitut-hellweg.de/impressum.html","",0],[1,7,"DRK-Kreisverband Lausitz e.V.",1,8770,0,0,8770,"","","@drkkvlausitz","info@drk-lausitz.de","030 / 85404 - 0","http://www.drk-lausitz.de","https://www.drk-lausitz.de/footer-menue-deutsch/service/impressum.html","01968 Senftenberg",0],[1,6,"S.P.U. Solutions GmbH",3,8364,8312,0,52,"spu_solutions","s.p.u._solutions/","@s.p.u.solutionsgmbh360","erstehilfe@spu-solutions.de","040 800 084 855","https://www.spu-solutions.de","https://www.spu-solutions.de/impressum/index.php","",0],[1,6,"LUKE'S Erste Hilfe",2,7642,948,6694,0,"lukeserstehilfekurs","lukeserstehilfekurs/","","info@lukes-ehk.de","+4993418589350","https://www.lukes-ehk.de/","https://www.lukes-ehk.de/Rechtliches/Impressum/","97941 Tauberbischofsheim",0],[1,7,"Bayerisches Rotes Kreuz - Kreisverband München",2,7024,0,6388,636,"","roteskreuzmuc/","@roteskreuzmuc","","","","","",0],[1,7,"Johanniter Baden-Württemberg",1,6891,0,6891,0,"","johanniter_bw/","","","","","","",0],[1,6,"Deutsche Interdisziplinäre Vereinigung für Intensiv- und Notfallmedizin e.V.",1,6080,0,0,6080,"","","@divi-medizin","","","","","",0],[1,6,"MKT Rettungsdienst und Katastrophenschutz",3,5940,2511,2179,1250,"mkt.group","baeuerleambulanz/","@mkt.rettungsdienst","dominicus.siessmeir@baeuerle-ambulanz.de","082119218","https://www.baeuerle-ambulanz.de","https://www.baeuerle-ambulanz.de/impressum/","",0],[1,7,"Bayerisches Rotes Kreuz | KV Erlangen-Höchstadt",3,5192,0,4821,371,"brk_erlangen_hoechstadt","brk_erlangen_hoechstadt/","@brk_erlangen_hoechstadt","","","","https://www.tiktok.com/404?fromUrl=/kontakt","",0],[1,7,"DLRG.TV",1,4960,0,0,4960,"","","@dlrgtv","","","","","",0],[1,7,"DRK-Landesverband Rheinland-Pfalz",3,4840,0,4388,452,"drklvrlp","drklvrlp/","@drk-landesverbandrheinland5793","info@lv-rlp.drk.de","030 / 85404 - 0","https://www.drk-rlp.de/","https://www.drk-rlp.de/footer-menue-deutsch/service/impressum.html","55116 Mainz",0],[1,6,"Veritas Ambulanz und Rettungsdienst gGmbH",1,4783,0,4783,0,"","veritasambulanz/","","bildungszentrum@veritas-ambulanz.de","06107 / 96590","https://www.veritas-ambulanz.de","https://veritas-ambulanz.de/impressum/","",0],[1,7,"Malteser Bayern",2,4441,0,4000,441,"","malteser_bayern/","@malteserbayern","malteser.bayern@malteser.org","08943608-0","https://www.malteser-bayern.de/","https://www.malteser.de/standorte/bayern/impressum.html","81673 München",0],[1,7,"DRK-Kreisverband Aalen e.V.",3,4361,329,3562,470,"drkkvaalen","drkaalen/","@drk-aalen","info@drk-aalen.de","07361 951-0","https://www.drk-aalen.de/","https://www.drk-aalen.de/footer-menue-deutsch/service/impressum.html","73431 Aalen",0],[1,6,"Eigenbetrieb Rettungsdienst des Kreises Offenbach",2,4124,1156,2968,0,"team_erd","team_erd/","","erste-hilfe@erd-kreis-of.de","+496074818063839","http://erd-kreis-offenbach.de/rettungsdienstschule/","https://erd-kreis-of.de/impressum/","",0],[1,6,"Rettungsambulanz Greiz GmbH Sommerfeld und Fritzsche",2,4069,0,4069,0,"rettungsambulanz_greiz.","rettungsambulanz_greiz/","","wachenleitung@rettungsambulanz-greiz.de","0 36 61/87 000","https://www.rettungsambulanz-greiz.de","https://rettungsambulanz-greiz.de/impressum","",0],[1,6,"Dein Mut machts ! Inh. Dennis Fetoshi",2,3663,3663,0,0,"deinmutmachts","deinmutmachts/","","hey@dein-mut-machts.de","+4915118185327","https://www.dein-mut-machts.de","https://dein-mut-machts.de/impressum/","",0],[1,2,"SAVE-X (Christian Meulenberg)",1,3235,3235,0,0,"save_x_rette_leben","","","","","","","",0],[1,7,"ASB München/Oberbayern",2,3113,0,3048,65,"","asbmuenchenobb/","@asbmunchen3754","","089743630","https://www.asb-muenchen.de/","https://www.asb-muenchen.de/impressum","81373 München",0],[1,7,"Arbeiter-Samariter-Bund Bonn/Rhein-Sieg/Eifel e.V.",3,3098,2,1776,1320,"asbbonn","asbbonn/","@arbeiter-samariter-bundbon5183","info@a-s-b.eu","02241 / 87 07 -0","http://www.a-s-b.eu/","https://www.a-s-b.eu/impressum","53115 Bonn",0],[1,6,"M-A-U-S Erste Hilfe Kurse",1,2780,0,0,2780,"","","@mauserstehilfede","info@erstehilfe.de","0721/929240","http://www.erstehilfe.de/","https://www.erstehilfe.de/impressum","76133 Karlsruhe",0],[1,7,"Arbeiter-Samariter-Bund ASB Landesverband Bremen e.V.",2,2772,0,2222,550,"","asb.bremen/","@asbbremen","info@asb-bremen.de","0421 3 86 90-0","http://www.asb-bremen.de","https://www.asb-bremen.de/impressum","28219 Bremen",0],[1,6,"Sanitätsschule Nord",1,2637,0,2637,0,"","sanitaetsschulenord.de/","","info@sanitaetsschulenord.de","045271777","https://www.sanitaetsschulenord.de/","https://www.sanitaetsschulenord.de/impressum/","",0],[1,6,"OffTEC Base GmbH & Co. KG",2,2508,27,2481,0,"offtec.base","offtec.base/","","info@offtec.de","+494662891270","http://www.offtec.de","https://www.offtec.de/impressum","",0],[1,6,"Privater Rettungsdienst Stadler",3,2505,2457,0,48,"rettung.stadler","rettung.stadler/","@rettung.stadler","stadlerm@rettung-stadler.de","+49855119218","https://www.rettung-stadler.de","https://www.rettung-stadler.de/impressum/","",0],[1,6,"mobile medic - Lehrinstitut für Notfallmedizin Inhaber: Marc Schmidt",2,2331,0,1833,498,"","mobilemedic.lehrinstitut/","@mobile-medic-live","info@mobile-medic.de","","https://www.mobile-medic.de","https://mobile-medic.de/Internetauftritt/cmx5f912cea468a9.html#Impressum","",0],[1,2,"Philipp Neugebauer",3,2312,300,1431,581,"philippneugebauerhh","philipp.neugebauer.nds/","@philippneugebauerhh","kontakt@philipp-neugebauer.com","04069646405","https://www.philipp-neugebauer.com","https://philipp-neugebauer.com/impressum/","21073 Hamburg",0],[1,6,"Region der Lebensretter",1,2231,2231,0,0,"region.der.lebensr","","","","","https://regionderlebensretter.de","","",0],[1,6,"Sanitätsschule Akut Inhaber Herr Yildirim",2,2180,2180,0,0,"sanitaetsschule_akut","sanitaetsschule_akut/","","info@sanitaetsschuleakut.de","+494018201758","https://www.sanitaetsschuleakut.de","https://erstehilfe-kursus.de/impressum/","",0],[1,6,"AFZ Aus- und Fortbildungszentrum Rostock GmbH",3,2114,80,1952,82,"afzrostock","afzrostock/","@afzrostockgmbh","maritime@afz-rostock.de","+4938180170","https://www.afz-rostock.de","https://www.afz-rostock.de/impressum","",0],[1,6,"Purzelräume / notfall-abc",2,1990,55,1935,0,"purzelraum","purzelraeume/","","anja@purzelraeume.de","+49178/1815401","https://www.purzelraeume.de/","https://www.purzelraeume.de/impressum","72108 Ergenzingen",0],[1,6,"RUHRmedic GmbH",2,1957,730,1227,0,"ruhrmedic","ruhrmedic/","","info@ruhrmedic.de","+498008807080","https://www.ruhrmedic.de","https://ruhrmedic.de/impressum/","",0],[1,6,"Erste Hilfe Schule Koblenz",1,1919,1919,0,0,"erstehilfeschulek","","","","","","","",0],[1,6,"Provitus Sanitätsdienst GmbH",1,1780,0,1780,0,"","provitus_riesa/","","akademie@provitus.de","+493525657730","https://www.provitus.de","https://www.provitus.de/impressum/","",0],[1,6,"Notfallbegleiter",1,1690,0,0,1690,"","","@notfallbegleiter","","","","","",0],[1,6,"Aus- und Fortbildungszentrum für Erste-Hilfe, Notfallmedizin & Brandschutz (Timo Pagelsen)",3,1659,1659,0,0,"hanse_sanitaetsdienst","hanse_sanitaetsdienst/","@hanse_sanitaetsdienst","info@dozent-notfallmedizin.de","+49 (0)1737234740","http://www.dozent-notfallmedizin.de","https://hanse-sanitaeter.de/impressum/","",0],[1,6,"Erste Hilfe Zentrum Kiel",1,1620,0,0,1620,"","","@erste-hilfe-zentrum-kielde","","","","","",0],[1,6,"Erste-Hilfe-für-Kinder",1,1530,0,0,1530,"","","@erste-hilfe-fur-kinder3580","","","","","",0],[1,7,"DRK-Kreisverband Karlsruhe e. V.",1,1390,0,0,1390,"","","@drkkvka","","","","","",0],[1,7,"DRK KV Berlin-Zentrum e.V.",2,1140,0,0,1140,"","kvzentrum/","@drkzentrum","","","http://www.paypal.me/drkberlin​​​​​​","","",0],[1,7,"DRK-Kreisverband Flensburg-Stadt e.V.",1,1060,0,0,1060,"","","@drkflstadt","","","","","",0],[1,2,"Arbeitsgemeinschaft Notfallmedizin Fürth e. V.",2,1051,0,957,94,"","bildung37grad/","@bildung37grad","orga@bildung37grad.de","09114776920","https://bildung37grad.de/","https://bildung37grad.de/impressum/","",0],[1,7,"ASB Mittel-Brandenburg",1,1030,0,0,1030,"","","@asbmittelbrandenburg","","","","","",0],[1,2,"Power Response Training",1,1000,0,0,1000,"","","@powerresponsetraining8917","info@power-response-training.com","","https://elopage.com/s/powerresponse?group_id=10374","https://myablefy.com/s/powerresponse/document/imprint","10719 Berlin",0],[1,7,"DRK-Rettungsdienst Rheinhessen-Nahe",3,990,371,0,619,"drk.rettungsdienst","drk.rettungsdienst/","@drkrheinnahe","presse@drk-rhein-nahe.de","06131/2111-0","http://www.drk-rhein-nahe.de","https://drk-rhein-nahe.de/impressum/","",0],[1,6,"Neuendorf - Erste Hilfe und mehr Inh. Felix Neuendorf",1,968,0,968,0,"","neuendorf_eh/","","info@neuendorf-eh.de","","https://www.neuendorf-eh.de","https://www.neuendorf-eh.de/impressum","",0],[1,6,"Einsatztraining",1,957,0,0,957,"","","@einsatztrainingbos","","","https://www.desaster-management.de/wp/blog/planuebungsset-v1/","","",0],[1,7,"ASB-Team",2,937,0,0,937,"","asb_team_frankfurt/","@asb-team2135","","","https://www.asb-frankfurt.de/freiwillig-aktiv/einsatzjugend-frankfurt","","",0],[1,7,"Arbeiter-Samariter-Bund (ASB) Berlin",1,787,0,0,787,"","","@arbeiter-samariter-bundasb724","","","","","",0],[1,6,"DOC PUCK ZEIGT ES!",3,751,22,0,729,"docpuckzeigtes","docpuckzeigtes/","@docpuckzeigtes","info@docpuckzeigtes.de","","https://docpuckzeigtes.de","https://docpuckzeigtes.de/impressum.html","53604 Bad",0],[1,7,"ASB Aktuell",1,681,0,0,681,"","","@asbaktuell","","","","","",0],[1,6,"First-Medical-Service Inh. Dennis Gerber",2,630,630,0,0,"first_medical_service","first_medical_service/","","info@first-medical-service.com","+49 3304 255 8510","https://www.first-medical-service.com","https://www.first-medical-service.com/impressum","",0],[1,7,"DRK Kreisverband Fulda e.V. (DRK Fulda)",1,613,0,0,613,"","","@drkkreisverbandfuldae.v.3019","","","","","",0],[1,7,"DRKOVSchoenefeld",2,559,0,0,559,"","drkkvfs/","@drkovschoenefeld","info@drk-fs.de","+49337162570","http://www.DRK-OV-Schoenefeld.de","https://www.drk-flaeming-spreewald.de/impressum.html","14943 Luckenwalde",0],[1,6,"RescueGermany112",1,559,0,0,559,"","","@rescuegermany112","","","","","",0],[1,7,"DRK-Blankenloch e.V.",2,550,0,0,550,"","drkblankenloch/","@drk-blankenloche.v.9041","info@drk-blankenloch.de","","https://www.drk-blankenloch.de/","https://drk-blankenloch.de/impressum/","76297 Stutensee",0],[2,5,"Herr Anwalt",3,9178000,7600000,1000000,578000,"herranwalt","herr_anwalt/","@herranwalt","anwaelte@notar-unna.de","02303 69111","https://www.anwalt-unna.de/","https://www.anwalt-unna.de/impressum/","59425 Unna",3],[2,10,"So geht Recht (@sogehtrecht)",3,1765668,1300000,362668,103000,"sogehtrecht","sogehtrecht/","channel/ucbwppccvc8ellwg2lwuvtlw","klages@kgk-kanzlei.de","0221 80110300","http://sogehtrecht.com/","http://sogehtrecht.com/impressum/","50996 Köln",2],[2,8,"WBS LEGAL",3,1351069,157700,113369,1080000,"wbs.legal","wbs.legal/","@wbs_legal","info@wbs.legal","+49-221-9515630","https://www.wbs.legal/","https://www.wbs.legal/impressum/","50933 Köln",2],[2,0,"Rechtsanwalt Thorsten Frühmark",3,677494,675200,2294,0,"anwaltthorstenfruehmark","thorstenfruehmark/","@rechtsanwaltefruhmarkundvogt","info@fruehmark-vogt.de","0 57 51 / 92 57 70","https://www.fruehmark-vogt.de/","https://www.fruehmark-vogt.de/impressum/","31737 Rinteln",3],[2,10,"Dr. Recht",3,399508,164100,211008,24400,"dr.recht","dr.recht/","@dr-recht","kontakt@gr-anwalt.de","022167770055","https://www.gr-anwalt.de/impressum","https://www.gr-anwalt.de/impressum","50676 Köln",2],[2,10,"Ingo Lenßen",2,380048,323900,56148,0,"ingo_lenssen_official","ingolenssen/","","info@lenssenundpartner.de","0777393760","https://www.lenssenundpartner.de/","https://www.lenssenundpartner.de/impressum/","78351 Bodman-Ludwigshafen",2],[2,10,"Ein§achRecht (Aleix Castillo)",2,345822,190400,155422,0,"einfachrecht","einfach.recht/","","","+492218277500","","https://www.roland-rechtsschutz.de/impressum/","50679 Köln",2],[2,10,"Nicole Mutschke - Anwältin & TV-Rechtsexpertin",3,290314,132007,4307,154000,"nicole.mutschke","nicolemutschke/","@kanzleimutschke","info@kanzlei-mutschke.de","+495206707290","https://www.kanzlei-mutschke.de/","https://www.kanzlei-mutschke.de/impressum/","33739 Bielefeld",2],[2,11,"André Miegel",3,267644,10900,62744,194000,"andre_miegel","andre_miegel/","@andremiegel8644","info@andremiegel.de","","","https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fimpressum&is_from_rle","",1],[2,0,"Rechtsanwältin Christina Linke",3,220294,219800,0,494,"christina_linke","christina_linke/","@christina_linke","info@ralinke.de","+49 541 3301590","https://av.ralinke.de/?utm_source=TikTok&utm_medium=V1005&utm_campaign=TT","https://ralinke.de/impressum/","49088 Osnabrück",3],[2,11,"Konstantin Grubwinkler",2,176019,19,0,176000,"grubwinkler","","@grubwinkler","mail@rgra.de","+49-8654-407351104","https://www.rgra.de/konstantin-grubwinkler/","https://www.rgra.de/impressum/","83395 Freilassing",1],[2,10,"HANNIG. Recht",3,171037,30900,105937,34200,"hannig.recht","hannig.recht/","@hannigrecht","mail@hannig-recht.de","","http://www.hannig-recht.de","https://www.hannig-recht.de/impressum/","01324 Dresden",2],[2,11,"Dr. Alexander Stevens",2,156101,24800,131301,0,"dr.alexanderstevens","dr.alexanderstevens/","","kanzlei@stevens-partner.de","+4915121333334","https://www.stevens-partner.de/","https://www.stevens-partner.de/impressum/","80333 München",1],[2,12,"Christian Demuth",3,140164,54700,22164,63300,"anwalt_strafrecht","christiandemuth.law/","@christiandemuth","demuth@cd-anwaltskanzlei.de","","","https://www.youtube.com/t/impressum?hl=de&amp;gl=DE","",1],[2,5,"RAin Alexandra Breckwoldt",3,130255,130200,0,55,"alexandrabreckwol","alexandrabreckwoldt/","@alexandrabreckwoldt","info@alexandra-breckwoldt.de","","https://www.alexandra-breckwoldt.de/","https://www.alexandra-breckwoldt.de/impressum/","24537 Neumünster",3],[2,0,"Rechtsanwältin Nalan Alkan-Haidar",3,118306,59500,58446,360,"anwaeltin_nalan","nalan_alkan_haidar/","@anwaeltin_nalan","kanzlei@alkan-haidar.de","+4941415455470","https://alkan-haidar.de/impressum/?fbclid=PARlRTSASy-AJwZG9mAmV4dG4DYWVtAjEwAHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpwRIHZI6uSGr7e1TS3JHXwovfJD1PeIScxmgZH9urM5TFiREWcncreXPeWLx_aem_LaG0u3uWqYr1vAgw-OtKkA","https://alkan-haidar.de/impressum/","21682 Stade",3],[2,10,"Kanzlei Rohring",1,108000,0,0,108000,"","","@kanzleirohring","rohring@kanzlei-rohring.de","05251/1859855","https://kanzlei-rohring.de/","https://kanzlei-rohring.de/impressum/","33106 Paderborn",2],[2,11,"Strongest Lawyer",2,89090,61200,27890,0,"strongest.lawyer","strongest_lawyer/","","kanzlei@raffaelgordzielik.de","+4917661712503","https://www.starkeverteidigung.com/","https://www.starkeverteidigung.com/impressum","34117 Kassel",1],[2,8,"Anwalt Jun",2,80200,29600,0,50600,"anwaltjun","","@anwaltjun","info@jun.legal","+499316639232","https://www.jun.legal/","https://www.jun.legal/impressum","97074 Würzburg",2],[2,11,"RA Dubravko Mandic",1,79300,79300,0,0,"dubravkomandic","","","","","","","",1],[2,0,"Fernsehanwalt I Arbeitgeber Coaching",3,59447,36100,3147,20200,"fernsehanwalt","fernsehanwalt/","@fernsehanwaltarbeitgebercoach","info@fernsehanwalt.de","+49 30 4000 4999","https://www.fernsehanwalt.com/kontakt/","https://fernsehanwalt.de/impressum/","15345 Lichtenow",3],[2,10,"RA Alexander Boos",2,58699,0,17399,41300,"","der_anwalt_boos/","@der_anwalt_boos","","","","","",2],[2,12,"Die Juristin",2,52260,44100,8160,0,"_diejuristin","kanzlei_cleverlaw/","","info@cleverlaw.de","+4940284076660","https://cleverlaw.de/meta","https://cleverlaw.de/impressum/","20099 Hamburg",1],[2,10,"Martina Flade",3,51200,51200,0,0,"martinaflade","martinaflade/","@anw","info@martinaflade.de","+49 371 24352039","https://martinaflade.de/","https://xn--anwltinmartina-7hb.de/impressum/","75008 Paris",2],[2,0,"Arbeitnehmeranwalt",2,46100,35900,0,10200,"arbeitnehmeranwalt","","@arbeitnehmeranwalt","info@ak-arbeitsrecht.de","0152 06686817","https://www.anwalt-arbeitnehmerkanzlei.de","https://www.anwalt-arbeitnehmerkanzlei.de/impressum","63739 Aschaffenburg",3],[2,10,"Kanzlei Dr. Dannhorn",1,45600,0,0,45600,"","","@kanzleidr.dannhorn9088","","","","","",2],[2,10,"Tanja Melzer Rechtsprobleme im Rettungsdienst",1,35900,0,0,35900,"","","@rechtsanwalt-tanja-melzer","kontakt@rechtsprobleme-im-rd.de","+49 (0) 63 21 - 18 79 113","https://rechtsprobleme-im-rd.de/newsletter/","","",2],[2,5,"Intelligent getrennt (Frau Familienrecht)",1,26200,26200,0,0,"frau_familienrecht","","","","","https://calendly.com/scheidungsanwalt-dortmund-info/30min","","",3],[2,12,"SOS-Verkehrsrecht",3,22850,21700,0,1150,"sosverkehrsrecht","sos_verkehrsrecht/","@sos-verkehrsrecht-yt","anwalt@sos-verkehrsrecht.de","+4930544535358","https://www.sos-verkehrsrecht.de/bussgeldcheck/?utm_source=tiktok&amp;utm_medium=social&amp;utm_campaign=verkehrsrecht&amp;utm_content=linktree","https://www.sos-verkehrsrecht.de/impressum/","10405 Berlin",1],[2,10,"Kanzlei Fenderl & Dietrich",3,22445,1845,0,20600,"fenderl_dietrich","anwaelte_fenderl_dietrich/","@kanzleifenderldietrich1687","","","","https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fimpressum&is_from_rle","",2],[2,0,"Croset - Anwalt für Arbeitsrecht",1,22400,0,0,22400,"","","@croset","","","","","",3],[2,10,"Feuerwehrrecht",3,20910,11500,0,9410,"feuerwehrschulungen","feuerwehrrecht/","@feuerwehrrecht","info@feuerwehrrecht.de","+4961077016322","http://www.feuerwehrrecht.com/","https://feuerwehrrecht.de/impressum-und-weitere-informationen/","",2],[2,12,"Recht einfach erklärt",3,19306,11500,7806,0,"rechteinfacherklaert","anwaltauskunft.de/","@deutscheranwaltverein","dav@anwaltverein.de","","https://anwaltauskunft.de/","https://anwaltauskunft.de/impressum/","10179 Berlin",1],[2,10,"Kitarechtler",2,19140,13100,0,6040,"kitarechtler","","@kitarechtler","","","","","",2],[2,8,"RA Dr. Max Greger",3,18197,14507,0,3690,"dr.max.greger","dr.max.greger/","@max.greger","info@maxgreger.de","+4989215253580","https://www.maxgreger.de","https://www.maxgreger.de/impressum/","80331 München",2],[2,10,"RINCK Notare Rechtsanwälte Fachanwälte",1,17400,0,0,17400,"","","@rechtsanwalt","","","","","",2],[2,10,"anwalt.de",3,16232,263,14189,1780,"anwalt.de","anwalt.de/","@anwaltde","","","https://www.anwalt.de/impressum","","",2],[2,10,"Kanzlei am Forum",3,15911,15300,0,611,"kanzleiamforum","kanzleiamforum/","@kanzleiamforum5347","info@kanzleiamforum.de","0831 / 610 583 10","https://www.kanzleiamforum.de/impressum.html","https://www.kanzleiamforum.de/impressum/","87435 Kempten",2],[2,12,"Rechtsanwaltskanzlei Alt",3,15493,193,0,15300,"rechtsanwaltalt","rechtsanwaltalt./","@rechtsanwaltalt","mail@rechtsanwaltalt.de","+49 (0) 241 955 97 991","https://www.rechtsanwaltalt.de/about/","https://www.rechtsanwaltalt.de/kanzlei/kontakt/","52078 Aachen",1],[2,11,"Ulli H. Boldt",3,15020,12800,0,2220,"raulliboldt","rechtsanwaltboldt/","@ullihboldt","info@rechtsanwalt-boldt.com","+493514504217","http://www.rechtsanwalt-boldt.de","https://www.rechtsanwalt-boldt.de/impressum.html","01307 Dresden",1],[2,10,"Rolf Claessen",1,14300,0,0,14300,"","","@patentanwalt","","","","","",2],[2,10,"Anwalt Herzog",3,14116,6784,6591,741,"anwalt_herzog","anwalt_herzog/","@anwalt_herzog","","","","","",2],[2,0,"abfindung4u - Arbeitsrecht für Arbeitnehmer",3,12910,11500,0,1410,"abfindung_4u","abfindung4u.de/","@abfindung4u","kontakt@abfindung4u.de","+4982199984990","https://www.abfindung4u.de/hotline","https://www.abfindung4u.de/hinweise/impressum","86150 Augsburg",3],[2,10,"ImmoAnwalt",1,12600,0,0,12600,"","","@immoanwalt","","","","","",2],[2,9,"Immobilienrecht topaktuell",1,12500,0,0,12500,"","","@immobilienrecht-topaktuell","","","","","",3],[2,10,"Rechtsanwalt Pankalla",1,11900,0,0,11900,"","","@rechtsanwaltpankalla","","","","","",2],[2,10,"Kanzlei Rieger & Partner",1,11400,0,0,11400,"","","@kanzleiriegerpartner","","","","","",2],[2,10,"Rechtsanwälte Frühmark und Vogt",1,11400,0,0,11400,"","","@rechtsanw","","","","","",2],[2,10,"Kanzlei ROSE & PARTNER",1,11100,0,0,11100,"","","@kanzleirosepartner","","","","","",2],[2,11,"hans theisen | rechtsanwalt",1,10100,0,0,10100,"","","@hanstheisenrechtsanwaltdresden","mail@ra-th.de","+4935141890711","https://www.ra-th.de/terminvereinbarung","https://www.ra-th.de/impressum","01099 Dresden",1],[2,12,"Schneider Rechtsanwälte",3,9862,4772,0,5090,"schneiderrechtsanwaelte","schneiderrechtsanwaelte/","@schneiderrechtsanw","info@schneiderrechtsanwaelte.de","+4921196292680","https://www.schneiderrechtsanwaelte.de/","https://www.schneiderrechtsanwaelte.de/impressum","40474 Düsseldorf",1],[2,13,"Anwaltsdinge",3,9813,8853,0,960,"anwaltsdinge","anwaltsdinge/","@anwaltsdinge","","+4940228655320","https://finkbeiner-kanzlei.de/","https://finkbeiner-kanzlei.de/impressum/","21465 Wentorf bei Hamburg",3],[2,10,"Forsthuber Rechtsanwälte (ForsthuberAnwalt)",1,9490,0,0,9490,"","","@forsthuberanwalt","","","","","",2],[2,10,"Rechtsanwalt Dirk Sattelmaier",1,9160,0,0,9160,"","","@rechtsanwaltdirksattelmaier","","","","","",2],[2,12,"Fachanwalt Henning Hartmann - Verkehrsrecht",1,9130,0,0,9130,"","","@fachanwalthenninghartmann-3768","info@ra-hartmann.de","+49-3301-53-63-00","http://www.ra-hartmann.de","https://www.ra-hartmann.de/impressum/","16515 Oranienburg",1],[2,8,"RA Stephan Stiletto",2,8461,8461,0,0,"rastiletto","rastiletto/","","erstkontakt1@ra-stiletto.de","0221 / 955 8287-0","https://www.ra-stiletto.de/","https://www.ra-stiletto.de/impressum","51147 Köln",2],[2,11,"Manfred Zipper",1,7995,7995,0,0,"manfredzipper","","","","","","","",1],[2,10,"English Speaking Lawyer In Germany",1,6640,0,0,6640,"","","@iyareimasi","kanzlei@imasi.de","+49 431 530 3298","http://www.legalassistance.de/","https://imasi.de/impressum/","24103 Kiel",2],[2,0,"anwaltsbüro47 - Rupp Zipp Meyer Wank - Rechtsanwälte",2,6223,0,5683,540,"","alexmeyer2021/","@anwaltsburo47-ruppzippmeye51","kontakt@anwaltsbuero47.de","0821158812","http://www.anwaltsbuero47.de/","https://www.anwaltsbuero47.de/impressum","86150 Augsburg",3],[2,10,"Christoph Reuter - Kanzlei Voigt Köln Koblenz",2,6071,0,2481,3590,"","voigt_regelt/","@reuterregelt","christoph.reuter@kanzlei-voigt.de","0221 50067940","https://jobswipe.kanzlei-voigt.de/","https://jobswipe.kanzlei-voigt.de/impressum/","",2],[2,10,"Kanzlei Rechtzufrieden",1,5624,5624,0,0,"kanzlei_rechtzufrieden","","","","","","","",2],[2,10,"Suspectaria - Rechtsanwältin Sarah Settele",3,5390,10,0,5380,"suspectaria","suspectaria/","@suspectaria","rain.settele@gmail.com","","https://creativecommons.org/licenses/by/4.0/","","",2],[2,10,"Rechtsanwalt Nasari",1,5080,0,0,5080,"","","@herrrechtsanwaltnasari","info@anwaltneuerwall.com","+49 (0) 173 / 709 6556","","","",2],[2,5,"Kanzlei txt",1,5040,0,0,5040,"","","@kanzleitxt","","","https://www.txt.de","","",3],[2,11,"Rechtsanwalt Ulrich Horrion - Insolvenzrecht",1,4980,0,0,4980,"","","@rechtsanwaltulrichhorrion-3061","","0351-8030940","http://rechtsanwalt-horrion.de/","","",1],[2,10,"Joachim Cäsar-Preller",1,4930,0,0,4930,"","","@joachimc","","","","","",2],[2,11,"Strafverteidiger Hauer",1,4706,4706,0,0,"strafverteidigerhauer","","","","","","","",1],[2,10,"Rechtsanwältin Martina Ammon",1,4690,0,0,4690,"","","@ramartinaammon","","","","","",2],[2,10,"Rechtsanwalt Richter",3,4431,3921,186,324,"rechtsanwalt.richter","rechtsanwalt.richter/","@rechtsanwalt.richter","","","","https://leads.renostar.app/kontakt","",2],[2,10,"Anwaltskanzlei Kinder Wurzen",1,4420,0,0,4420,"","","@rechtsanwaltmichaelkinder","kindermki@aol.com","-+49-3425/853355","http://www.rechtsanwalt-wurzen.de/","https://www.rechtsanwalt-wurzen.de/impressum/","04808 Wurzen",2],[2,5,"Wolfgang Behlau",3,4363,3,0,4360,"wolfgang.behlau","wolfgang.behlau/","@scheidungsanwalt","","06221 659 400","https://www.ehescheidung-rechtsanwalt.de/","https://www.ehescheidung-rechtsanwalt.de/impressum/","69115 Heidelberg",3],[2,12,"V · A · O | DER ANWALT",3,4224,3104,0,1120,"vao_anwalt","vaoanwaltskanzlei/","@vaoanwaltskanzlei","service@v-a-o.de","071167384572","https://v-a-o.de/","https://v-a-o.de/impressum/","70435 Stuttgart",1],[2,10,"Andreas Mauritz Rechtsanwälte",1,4080,0,0,4080,"","","@andreasmauritzrechtsanwalt7983","info@mauritz-rechtsanwaelte.de","+49 7161 / 98889-0","","","",2],[2,10,"KRAUS GHENDLER Anwaltskanzlei",1,3640,0,0,3640,"","","@privatinsolvenztv","","","","","",2],[2,10,"Kanzlei Hasselbach",1,3610,0,0,3610,"","","@kanzlei_hasselbach","","","","","",2],[2,1,"Rechtsanwalt Matthias Amberg",2,3480,0,0,3480,"","kanzleimatthiasamberg/","@rechtsanwaltmatthiasamberg","info@ra-amberg.de","06021/49648-0","https://www.ra-amberg.de/home.html","https://www.ra-amberg.de/impressum","63741 Aschaffenburg",3],[2,10,"Dr. Seiter - Anwalts- & Steuerberaterkanzlei",1,3440,0,0,3440,"","","@drcorinaseiter","","","","","",2],[2,11,"BUSE HERZ GRUNST Rechtsanwälte",1,3430,0,0,3430,"","","@b-h-g","kontakt@kanzlei.law","+493051302682","https://www.kanzlei.law","https://www.kanzlei.law/impressum/","12555 Berlin",1],[2,5,"Familienrecht by Michael Langhans",1,3150,0,0,3150,"","","@familienrechtkanal","","","","","",3],[2,10,"Rechtsanwälte Buchholz und Bensberg",1,3030,0,0,3030,"","","@buchholzbensberg","","","","","",2],[2,10,"Der Winkeladvokat",1,2930,0,0,2930,"","","@winkeladvokat-rechtbekommen","info@kanzlei-ohz.de","","https://kanzlei-ohz.de/","","",2],[2,12,"Verkehrsrecht Deutschland",1,2770,0,0,2770,"","","@verkehrsrechtdeutschland","","","","","",1],[2,0,"Sandra Flämig",3,2702,182,0,2520,"kanzlei","kanzlei/","@sandrafl","flaemig@kanzlei-flaemig.de","+49 711 35 108 34","","","",3],[2,10,"BMK Kanzlei",2,2600,0,0,2600,"","bmk_kanzlei/","@bmk-kanzlei","","","https://karriere.bmk-rs.de/","","",2],[2,12,"Rechtsanwälte Wulf & Collegen (Wulf & Collegen)",2,2578,0,978,1600,"","kanzleiwulf/","@rechtsanwalteundfachanwalt1379","info@kanzlei-wulf.de","+4939173746100","https://kanzlei-wulf.de/","https://kanzlei-wulf.de/impressum/","39104 Magdeburg",1],[2,12,"Anwalt Guru",3,2567,2167,0,400,"anwaltguru","anwalt.guru/","@anwaltguru","support@gurusense.de","","https://anwaltguru.de","https://anwaltguru.de/impressum","68163 Mannheim",1],[2,10,"KAP Rechtsanwaltsgesellschaft mbH",1,2450,0,0,2450,"","","@kap-recht","","","https://app.kap-recht.de/abgasskandal","","",2],[2,11,"GLÜCK- Kanzlei für Strafrecht",1,2430,0,0,2430,"","","@glueckstrafrecht","","","","","",1],[2,12,"verkehrsanwaelte.de",1,2420,0,0,2420,"","","@verkehrsanwaeltede","prosche-batz@anwaltverein.de","+49 (30) 726152-143","https://www.verkehrsanwaelte.de/","https://www.verkehrsanwaelte.de/impressum/","10179 Berlin",1],[2,11,"HT Strafverteidiger",3,2352,612,0,1740,"deine_strafverteidiger","deine_strafverteidiger/","@htstrafverteidiger","mail@ht-strafrecht.de","+494054801381","https://ht-strafrecht.de/","https://ht-strafrecht.de/impressum/","21335 Lüneburg",1],[2,10,"RA Florian Ruhm",2,2290,261,2029,0,"wonderlink.de","wonderlink.de/","","","","https://wonderl.ink/@rechtsanwaltruhm","https://www.wonderlink.de/impressum","10967 Berlin",2],[2,10,"Rechtsanwalt und Berufsbetreuer Hans-J. Salzbrunn",1,2290,0,0,2290,"","","@rechtsanwalt-wiesbaden","info@rechtsanwalt-salzbrunn.de","0611 20599569","https://rechtsanwaltwiesbaden.com/","https://rechtsanwaltwiesbaden.com/impressum/","65201 Wiesbaden",2],[2,12,"Fachanwalt Henning Karl Hartmann",1,2190,0,0,2190,"","","@fachanwalthenninghartmann","info@re-hartmann.de","033015018745","https://re-hartmann.de/","https://re-hartmann.de/impressum/","16515 Oranienburg",1],[2,10,"Resch Anlegerschutz TV",3,1738,68,0,1670,"resch_rechtsanwalt","resch_rechtsanwaelte/","@reschanlegerschutztv","mail@resch-rechtsanwaelte.de","+49308859770","https://www.resch-rechtsanwaelte.de/","https://www.resch-rechtsanwaelte.de/impressum.html","10711 Berlin",2],[2,5,"Matthias Weidmann",2,1682,32,0,1650,"matthias.weidmann","","@matthias.weidmann","info@weidmann-recht-steuern.de","+4989904214530","https://weidmann-recht-steuern.de/","https://weidmann-recht-steuern.de/impressum","80336 München",3],[2,11,"Kanzlei Fathieh",1,1620,0,0,1620,"","","@kanzleifathieh8097","info@kanzlei-fathieh.de","06221 / 97 99 20","https://www.kanzlei-fathieh.de/impressum.html","https://www.kanzlei-fathieh.de/impressum.html","69115 Heidelberg",1],[2,10,"RechtsanwaltTV",1,1570,0,0,1570,"","","@rechtsanwalttv","","","","","",2],[2,10,"Recht 24/7 Youtube Channel",1,1550,0,0,1550,"","","@recht247youtubechannel7","","","","","",2],[2,1,"Der Erbrecht-Ratgeber",1,1500,0,0,1500,"","","@dererbrecht-ratgeber","kontakt@erbrecht-ratgeber.de","089-20 500 85191","https://www.erbrecht-ratgeber.de/","https://www.erbrecht-ratgeber.de/impressum/index.html","80333 München",3],[2,5,"Rechtsanwältin Frantzen",2,1394,1394,0,0,"rechtsanwaeltin_frantzen","keit/","","","","","","",3],[2,13,"Linklaters Germany",1,1340,0,0,1340,"","","@linklatersgermany","","","","","",3],[2,1,"GÖDDECKE RECHTSANWÄLTE",3,1309,9,0,1300,"rechtinfo","rechtinfo/","@rechtinfo","info@rechtinfo.de","0224117330","https://rechtinfo.de/","https://rechtinfo.de/impressum/","17330 Leistungen",3],[2,10,"VOELKER & Partner mbB Wirtschaftskanzlei",2,1260,0,0,1260,"","voelkergruppe/","@voelkerwirtschaftskanzlei","info@voelker-gruppe.com","+49712192020","https://www.voelker-gruppe.com/","https://www.voelker-gruppe.com/impressum","72764 Reutlingen",2],[2,12,"Strafverteidiger Timo Scharrmann",1,1220,0,0,1220,"","","@timoscharrmann","mail@rechtsanwalt-scharrmann.de","02013104600","https://rechtsanwalt-scharrmann.de","https://rechtsanwalt-scharrmann.de/impressum/","45130 Essen",1],[2,10,"Dein-Ruf.de",2,1210,0,0,1210,"","deinrufde/","@deinrufde","is@dein-ruf.de","+493029681118","https://www.dein-ruf.de/","https://www.dein-ruf.de/impressum/","11880 Golocal",2],[2,0,"Arbeitsrecht für Arbeitnehmer",1,1200,0,0,1200,"","","@arbeitsrechtf","","","","","",3],[2,12,"DeinRechtTV",3,1146,6,0,1140,"deinrecht.tv","emc.ullmann/","@deinrechttv","","0375 - 277 060","","","",1],[2,10,"DUNKEL Rechtsanwältinnen",1,1067,0,1067,0,"","dunkelrechtsanwaeltinnen/","","","","","","",2],[2,8,"Rechtsanwaltskanzlei Rassi Warai",3,1013,3,0,1010,"anwaltmarkus","anwaltmarkus/","@rassiwarai","info@warai.de","0571 - 385 65 72","https://rechtsanwaltskanzlei-warai.de/","https://rechtsanwaltskanzlei-warai.de/tools/impressumgenerator/","32423 Minden",2],[2,12,"Anwaltskanzlei Karsten und Bolte",1,972,0,0,972,"","","@anwaltskanzleikarstenundbo3080","","","http://karsten-bolte.de/impressum/","","",1],[2,11,"Der Strafverteidiger - Dr. Florian Eder",2,958,0,0,958,"","der_strafverteidiger/","@derstrafverteidiger-dr.flo6073","","","https://www.dr-eder.eu/impressum.html","","",1],[2,10,"Wittig Ünalp Rechtsanwälte",1,933,0,0,933,"","","@wittiguenalp","kontakt@wittig-uenalp.de","","https://wittig-uenalp.de/","https://wittig-uenalp.de/impressum/","28195 Bremen",2],[2,11,"Rechtsanwalt Nikolai Odebralski",1,876,0,0,876,"","","@rechtsanwalt-odebralski","","","","","",1],[2,0,"LAW UNIQ Arbeitsrecht",2,857,0,0,857,"","arbeitsrecht.frankfurt/","@lawuniqarbeitsrecht","frankfurt@law-uniq.com","+496920973780","https://law-uniq.com/online-termin-arbeitsrecht-anwalt/","https://law-uniq.com/impressum/","60313 Frankfurt am Main",3],[2,10,"Flegl Anwaltskanzlei",1,837,0,0,837,"","","@flegl-anwaltskanzlei","","","","","",2],[2,9,"Der Immobilien-Anwalt - Johannes J.A. Huber",1,807,0,0,807,"","","@derimmobilien-anwalt-johan1315","kanzlei@huber-lex.de","","https://buchlinks.mission-eigenheim.de/","","",3],[2,10,"Rechtsanwalt Dr. Onur C. Aydin",1,793,0,0,793,"","","@rechtsanwaltdraydin","info@recht-aydin.de","","","","",2],[2,11,"Just & Partner Fachanwälte für Strafrecht - Strafverteidiger",1,778,0,0,778,"","","@justpartnerfachanwaltefurs9153","kontakt@just-und-partner.de","","","","",1],[2,10,"Anwalt erklärt die Welt",3,756,160,0,596,"anwalterklaertdiewelt","anwalterklaertdiewelt/","@aedw","","","","","",2],[2,10,"Anwaltskanzlei Thomas Somplatzki",1,753,0,0,753,"","","@anwaltskanzlei-somplatzki","","","https://youtube.mehranwalt.de/frag-somplatzki-kontaktformular","https://youtube.mehranwalt.de/impressum","",2],[2,10,"Dr. Herzog German Lawyers",1,726,0,0,726,"","","@drherzogrechtsanw","","","","","",2],[2,10,"KOENEN BAUANWÄLTE",2,713,0,0,713,"","koenen_bauanwaelte/","@koenen_bauanwaelte","kanzlei@bauanwaelte.de","08004188880","http://www.bauanwaelte.de/","https://www.bauanwaelte.de/impressum-datenschutz/","48143 Münster",2],[2,0,"Rechtsanwaltskanzlei Sonnenberg",1,682,0,0,682,"","","@rechtsanwaltskanzleisonnen8318","","","","","",3],[2,12,"Rechtsanwalt Ulrich Bambor",1,671,0,0,671,"","","@bambor.rechtsanwalt","","","","","",1],[2,0,"Dein.Finanztr",1,647,0,0,647,"","","@dein.finanzt","","","","","",3],[2,10,"Rechtsanwaltskanzlei Dr. Hoffmann",1,612,0,0,612,"","","@rechtsanwalt_dr_hoffmann","","","","","",2],[2,0,"MSH - migration professionals",1,600,0,0,600,"","","@migrationprofessionals","","","","","",3],[2,13,"gafron law - Kanzlei für Unternehmensrecht",1,588,0,0,588,"","","@gafronlaw","office@gafron.law","+49 30 4036 72 110","https://gafron.law/impressum","https://gafron.law/impressum/","10719 Berlin",3],[2,10,"Gregor Samimi Rechtsanwalt",1,545,0,0,545,"","","@gregorsamimi","","","","","",2],[2,10,"Kläner Rechtsanwälte",1,544,0,0,544,"","","@raklaener","","","","","",2]]}</script>
+  <script>
+    (function () {
+      "use strict";
+
+      var DATA = JSON.parse(document.getElementById("app-data").textContent);
+      var STORAGE_KEY = "influencer_scouting_shortlist_v1";
+      var BRANCH_SHORT = ["Fahrschulen", "Erste Hilfe", "Anwälte"];
+      var BRANCH_COLORS = ["#D97706", "#DC2626", "#2563EB"];
+
+      function normalizeRow(r, idx) {
+        var ttUrl = r[8] ? (r[8].indexOf("http") === 0 ? r[8] : "https://www.tiktok.com/@" + r[8]) : "";
+        var igUrl = r[9] ? (r[9].indexOf("http") === 0 ? r[9] : "https://www.instagram.com/" + r[9]) : "";
+        var ytUrl = r[10] ? (r[10].indexOf("http") === 0 ? r[10] : "https://www.youtube.com/" + r[10]) : "";
+        return {
+          id: idx,
+          bIdx: r[0],
+          branch: DATA.branches[r[0]],
+          catIdx: r[1],
+          cat: DATA.cats[r[1]] || "",
+          name: r[2],
+          plats: r[3],
+          tot: r[4],
+          tt: r[5],
+          ig: r[6],
+          yt: r[7],
+          ttUrl: ttUrl,
+          igUrl: igUrl,
+          ytUrl: ytUrl,
+          email: r[11] || "",
+          phone: r[12] || "",
+          web: r[13] || "",
+          imp: r[14] || "",
+          loc: r[15] || "",
+          mpuIdx: r[16],
+          mpu: DATA.mpuLabels[r[16]] || "Basis",
+          searchBlob: [
+            r[2],
+            DATA.cats[r[1]] || "",
+            r[15] || "",
+            r[11] || "",
+            r[8] || "",
+            r[9] || "",
+            r[10] || ""
+          ].join(" ").toLowerCase()
+        };
+      }
+
+      var ITEMS = DATA.rows.map(normalizeRow);
+
+      function defaultFilters() {
+        return {
+          branch: -1,
+          query: "",
+          onlyAll3: false,
+          min1k: false,
+          hasEmail: false,
+          hasPhone: false,
+          hasWeb: false,
+          hasLoc: false,
+          mpuHigh: false,
+          platTT: false,
+          platIG: false,
+          platYT: false,
+          catIdx: -1,
+          mpuIdx: -1,
+          threshold: "all",
+          sort: "tot_desc"
+        };
+      }
+
+      var state = {
+        tab: "discover",
+        filters: defaultFilters(),
+        limit: 30,
+        filteredIndices: [],
+        sheetList: [],
+        sheetPos: -1,
+        shortlist: loadShortlist()
+      };
+
+      function loadShortlist() {
+        try {
+          var raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) return {};
+          var parsed = JSON.parse(raw);
+          return parsed && typeof parsed === "object" ? parsed : {};
+        } catch (e) {
+          return {};
+        }
+      }
+
+      function saveShortlist() {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state.shortlist));
+        } catch (e) {
+          /* ignore storage errors */
+        }
+      }
+
+      function getShortlistKeys() {
+        return Object.keys(state.shortlist).filter(function (k) {
+          return Boolean(state.shortlist[k]);
+        });
+      }
+
+      function isStarred(item) {
+        return Boolean(state.shortlist[item.name]);
+      }
+
+      function toggleStar(item) {
+        if (state.shortlist[item.name]) {
+          delete state.shortlist[item.name];
+          showToast("Von Merkliste entfernt");
+        } else {
+          state.shortlist[item.name] = { note: "", savedAt: Date.now() };
+          showToast("Auf Merkliste gespeichert ★");
+        }
+        saveShortlist();
+        updateShortlistBadge();
+      }
+
+      function esc(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function safeHttpUrl(url) {
+        if (!url) return "";
+        if (url.indexOf("https://") === 0 || url.indexOf("http://") === 0) return url;
+        return "";
+      }
+
+      function sanitizeTel(phone) {
+        if (!phone) return "";
+        var clean = phone.trim().replace(/[^\d+]/g, "");
+        if (clean.indexOf("00") === 0) {
+          clean = "+" + clean.slice(2);
+        }
+        return clean;
+      }
+
+      function fmtExact(n) {
+        return Number(n || 0).toLocaleString("de-DE");
+      }
+
+      function fmtCompact(n) {
+        var v = Number(n || 0);
+        if (v >= 1000000) {
+          return (v / 1000000).toLocaleString("de-DE", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + " Mio.";
+        }
+        if (v >= 10000) {
+          return (v / 1000).toLocaleString("de-DE", { maximumFractionDigits: 1 }) + " Tsd.";
+        }
+        return v.toLocaleString("de-DE");
+      }
+
+      var toastTimer = null;
+      function showToast(msg) {
+        var el = document.getElementById("toast");
+        el.textContent = msg;
+        el.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          el.classList.remove("show");
+        }, 2200);
+      }
+
+      function copyText(text, okMsg) {
+        if (!text) return;
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast(okMsg || "Kopiert");
+          }).catch(function () {
+            fallbackCopy(text, okMsg);
+          });
+        } else {
+          fallbackCopy(text, okMsg);
+        }
+      }
+
+      function fallbackCopy(text, okMsg) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast(okMsg || "Kopiert");
+        } catch (e) {
+          showToast("Kopieren fehlgeschlagen");
+        }
+        document.body.removeChild(ta);
+      }
+
+      function computeFiltered(f) {
+        var q = f.query.trim().toLowerCase();
+        var tokens = q ? q.split(/\s+/) : [];
+        var out = [];
+
+        for (var i = 0; i < ITEMS.length; i++) {
+          var it = ITEMS[i];
+          if (f.branch !== -1 && it.bIdx !== f.branch) continue;
+          if (f.onlyAll3 && it.plats !== 3) continue;
+          if (f.min1k && it.tot < 1000) continue;
+          if (f.threshold === "1k" && it.tot < 1000) continue;
+          if (f.threshold === "500" && it.tot >= 1000) continue;
+          if (f.hasEmail && !it.email) continue;
+          if (f.hasPhone && !it.phone) continue;
+          if (f.hasWeb && !it.web) continue;
+          if (f.hasLoc && !it.loc) continue;
+          if (f.mpuHigh && it.mpuIdx > 1) continue;
+          if (f.mpuIdx !== -1 && it.mpuIdx !== f.mpuIdx) continue;
+          if (f.catIdx !== -1 && it.catIdx !== f.catIdx) continue;
+          if (f.platTT && !it.ttUrl) continue;
+          if (f.platIG && !it.igUrl) continue;
+          if (f.platYT && !it.ytUrl) continue;
+
+          if (tokens.length > 0) {
+            var match = true;
+            for (var t = 0; t < tokens.length; t++) {
+              if (it.searchBlob.indexOf(tokens[t]) === -1) {
+                match = false;
+                break;
+              }
+            }
+            if (!match) continue;
+          }
+          out.push(i);
+        }
+
+        out.sort(function (aIdx, bIdx) {
+          var a = ITEMS[aIdx];
+          var b = ITEMS[bIdx];
+          switch (f.sort) {
+            case "tt_desc": return (b.tt - a.tt) || (b.tot - a.tot);
+            case "ig_desc": return (b.ig - a.ig) || (b.tot - a.tot);
+            case "yt_desc": return (b.yt - a.yt) || (b.tot - a.tot);
+            case "plats_desc": return (b.plats - a.plats) || (b.tot - a.tot);
+            case "name_asc": return a.name.localeCompare(b.name, "de");
+            default: return (b.tot - a.tot) || (b.plats - a.plats);
+          }
+        });
+
+        return out;
+      }
+
+      function countActiveAdvancedFilters(f) {
+        var n = 0;
+        if (f.sort !== "tot_desc") n++;
+        if (f.catIdx !== -1) n++;
+        if (f.mpuIdx !== -1 || f.mpuHigh) n++;
+        if (f.threshold !== "all" || f.min1k) n++;
+        if (f.onlyAll3) n++;
+        if (f.hasEmail) n++;
+        if (f.hasPhone) n++;
+        if (f.hasWeb) n++;
+        if (f.hasLoc) n++;
+        if (f.platTT) n++;
+        if (f.platIG) n++;
+        if (f.platYT) n++;
+        return n;
+      }
+
+      function hasAnyFilterOrSearch(f) {
+        return f.branch !== -1 || f.query.trim() !== "" || countActiveAdvancedFilters(f) > 0;
+      }
+
+      function renderBranchPills() {
+        var counts = [0, 0, 0];
+        ITEMS.forEach(function (it) { counts[it.bIdx]++; });
+        var wrap = document.getElementById("branch-pills");
+        var html = '<button class="branch-pill" type="button" data-branch="-1" aria-pressed="' + (state.filters.branch === -1) + '">Alle <span class="pill-count tabular">' + ITEMS.length + '</span></button>';
+        for (var b = 0; b < 3; b++) {
+          html += '<button class="branch-pill" type="button" data-branch="' + b + '" aria-pressed="' + (state.filters.branch === b) + '">' +
+            '<span class="dot dot-b' + b + '" aria-hidden="true"></span>' +
+            esc(BRANCH_SHORT[b]) +
+            ' <span class="pill-count tabular">' + counts[b] + '</span></button>';
+        }
+        wrap.innerHTML = html;
+      }
+
+      function renderQuickChips() {
+        var f = state.filters;
+        var defs = [
+          { key: "onlyAll3", label: "3/3 Plattformen", active: f.onlyAll3 },
+          { key: "min1k", label: "≥ 1.000 Follower", active: f.min1k },
+          { key: "hasEmail", label: "Mit E-Mail", active: f.hasEmail },
+          { key: "hasPhone", label: "Mit Telefon", active: f.hasPhone },
+          { key: "mpuHigh", label: "MPU: Hoch", active: f.mpuHigh },
+          { key: "platTT", label: "TikTok", active: f.platTT },
+          { key: "platIG", label: "Instagram", active: f.platIG },
+          { key: "platYT", label: "YouTube", active: f.platYT }
+        ];
+        var html = defs.map(function (d) {
+          return '<button class="qchip" type="button" data-qchip="' + d.key + '" aria-pressed="' + d.active + '">' + esc(d.label) + '</button>';
+        }).join("");
+        document.getElementById("quick-chips").innerHTML = html;
+      }
+
+      function getSortLabel(sort) {
+        var map = {
+          tot_desc: "Gesamt-Reichweite ↓",
+          tt_desc: "TikTok ↓",
+          ig_desc: "Instagram ↓",
+          yt_desc: "YouTube ↓",
+          plats_desc: "Plattformen ↓",
+          name_asc: "Name A–Z"
+        };
+        return map[sort] || map.tot_desc;
+      }
+
+      function buildPlatPill(tag, count, url) {
+        if (!url && !count) return "";
+        if (count > 0) {
+          return '<span class="plat-pill tabular">' + tag + " " + esc(fmtCompact(count)) + "</span>";
+        }
+        return '<span class="plat-pill link-only">' + tag + " Link</span>";
+      }
+
+      function renderCardHtml(it, rankNum) {
+        var starred = isStarred(it);
+        var bCls = "b" + it.bIdx + "-tint";
+        var all3Html = it.plats === 3 ? '<span class="all3-badge">3/3 aktiv</span>' : "";
+        var platsHtml = [
+          buildPlatPill("TT", it.tt, it.ttUrl),
+          buildPlatPill("IG", it.ig, it.igUrl),
+          buildPlatPill("YT", it.yt, it.ytUrl)
+        ].filter(Boolean).join("");
+
+        var contacts = [];
+        if (it.email) contacts.push('<span class="contact-ind">✉ E-Mail</span>');
+        if (it.phone) contacts.push('<span class="contact-ind">☎ Telefon</span>');
+        if (it.web) contacts.push('<span class="contact-ind">🌐 Web</span>');
+        var contactHtml = contacts.length ? contacts.join("") : '<span class="contact-ind">Social-Profile direkt öffnen</span>';
+
+        return (
+          '<article class="creator-card" data-open-id="' + it.id + '" tabindex="0" role="button" aria-label="Details zu ' + esc(it.name) + ' öffnen">' +
+            '<div class="card-top">' +
+              '<span class="rank-tag tabular">#' + rankNum + '</span>' +
+              '<div class="card-title-block">' +
+                '<h2 class="card-name">' + esc(it.name) + '</h2>' +
+              '</div>' +
+              '<button class="star-btn ' + (starred ? 'starred' : '') + '" type="button" data-star-id="' + it.id + '" aria-label="' + (starred ? 'Von Merkliste entfernen' : 'Auf Merkliste setzen') + '" aria-pressed="' + starred + '">' +
+                '<svg width="20" height="20" viewBox="0 0 24 24" fill="' + (starred ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>' +
+              '</button>' +
+            '</div>' +
+            '<div class="card-meta-row">' +
+              '<span class="branch-badge ' + bCls + '"><span class="dot dot-b' + it.bIdx + '"></span>' + esc(BRANCH_SHORT[it.bIdx]) + '</span>' +
+              (it.cat ? '<span>' + esc(it.cat) + '</span>' : '') +
+              (it.loc ? '<span>· ' + esc(it.loc) + '</span>' : '') +
+              all3Html +
+            '</div>' +
+            '<div class="card-reach-row">' +
+              '<div class="reach-main">' +
+                '<span class="reach-number tabular">' + esc(fmtExact(it.tot)) + '</span>' +
+                '<span class="reach-label">Reichweite</span>' +
+              '</div>' +
+              '<div class="plat-pills">' + platsHtml + '</div>' +
+            '</div>' +
+            '<div class="card-footer-row">' +
+              '<div class="contact-dots">' + contactHtml + '</div>' +
+              '<span class="details-cue">Details ›</span>' +
+            '</div>' +
+          '</article>'
+        );
+      }
+
+      function renderDiscover() {
+        var f = state.filters;
+        state.filteredIndices = computeFiltered(f);
+        var indices = state.filteredIndices;
+
+        var totalReach = 0;
+        var all3Count = 0;
+        for (var i = 0; i < indices.length; i++) {
+          var it = ITEMS[indices[i]];
+          totalReach += it.tot;
+          if (it.plats === 3) all3Count++;
+        }
+
+        document.getElementById("kpi-count").textContent = fmtExact(indices.length);
+        document.getElementById("kpi-reach").textContent = fmtCompact(totalReach);
+        document.getElementById("kpi-all3").textContent = fmtExact(all3Count);
+
+        var advCount = countActiveAdvancedFilters(f);
+        var badge = document.getElementById("filter-badge");
+        var filterBtn = document.getElementById("open-filter-btn");
+        if (advCount > 0) {
+          badge.textContent = String(advCount);
+          badge.classList.remove("hidden");
+          filterBtn.classList.add("has-filters");
+        } else {
+          badge.classList.add("hidden");
+          filterBtn.classList.remove("has-filters");
+        }
+
+        var clearBtn = document.getElementById("search-clear-btn");
+        clearBtn.classList.toggle("visible", f.query.length > 0);
+
+        document.getElementById("result-summary").textContent =
+          fmtExact(indices.length) + " Profile · " + getSortLabel(f.sort);
+        document.getElementById("reset-filters-btn").classList.toggle("hidden", !hasAnyFilterOrSearch(f));
+
+        renderBranchPills();
+        renderQuickChips();
+
+        var listEl = document.getElementById("cards-list");
+        var loadWrap = document.getElementById("load-more-wrap");
+
+        if (indices.length === 0) {
+          listEl.innerHTML =
+            '<div class="empty-box">' +
+              '<h3>Keine passenden Profile gefunden</h3>' +
+              '<p>Passe Suchbegriff oder Filter an, um wieder Ergebnisse zu sehen.</p>' +
+              '<button id="empty-reset-btn" class="btn-primary" type="button">Filter zurücksetzen</button>' +
+            '</div>';
+          loadWrap.classList.add("hidden");
+          return;
+        }
+
+        var showCount = Math.min(state.limit, indices.length);
+        var htmlParts = [];
+        for (var j = 0; j < showCount; j++) {
+          htmlParts.push(renderCardHtml(ITEMS[indices[j]], j + 1));
+        }
+        listEl.innerHTML = htmlParts.join("");
+
+        var remaining = indices.length - showCount;
+        if (remaining > 0) {
+          loadWrap.classList.remove("hidden");
+          document.getElementById("load-more-btn").textContent = "Weitere anzeigen (noch " + remaining + ")";
+        } else {
+          loadWrap.classList.add("hidden");
+        }
+      }
+
+      function renderOverview() {
+        var totalReach = 0;
+        var all3 = 0;
+        var withEmail = 0;
+        var withPhone = 0;
+        var bStats = [
+          { count: 0, reach: 0, all3: 0, over1k: 0, top: [] },
+          { count: 0, reach: 0, all3: 0, over1k: 0, top: [] },
+          { count: 0, reach: 0, all3: 0, over1k: 0, top: [] }
+        ];
+
+        ITEMS.forEach(function (it) {
+          totalReach += it.tot;
+          if (it.plats === 3) all3++;
+          if (it.email) withEmail++;
+          if (it.phone) withPhone++;
+          var bs = bStats[it.bIdx];
+          bs.count++;
+          bs.reach += it.tot;
+          if (it.plats === 3) bs.all3++;
+          if (it.tot >= 1000) bs.over1k++;
+          bs.top.push(it);
+        });
+
+        bStats.forEach(function (bs) {
+          bs.top.sort(function (a, b) { return b.tot - a.tot; });
+          bs.top = bs.top.slice(0, 3);
+        });
+
+        var maxReach = Math.max(bStats[0].reach, bStats[1].reach, bStats[2].reach, 1);
+
+        var html =
+          '<h2 class="section-title">Gesamtüberblick</h2>' +
+          '<div class="summary-grid">' +
+            '<div class="summary-card"><div class="kpi-val tabular">' + ITEMS.length + '</div><div class="kpi-lbl">Qualifizierte Profile</div></div>' +
+            '<div class="summary-card"><div class="kpi-val tabular">' + esc(fmtCompact(totalReach)) + '</div><div class="kpi-lbl">Verifizierte Reichweite</div></div>' +
+            '<div class="summary-card"><div class="kpi-val tabular">' + all3 + '</div><div class="kpi-lbl">Auf allen 3 Plattformen</div></div>' +
+            '<div class="summary-card"><div class="kpi-val tabular">' + withEmail + ' / ' + withPhone + '</div><div class="kpi-lbl">Mit E-Mail / Telefon</div></div>' +
+          '</div>' +
+          '<h2 class="section-title">Branchen im Vergleich (antippen zum Filtern)</h2>';
+
+        for (var b = 0; b < 3; b++) {
+          var bs = bStats[b];
+          var pct = Math.round((bs.reach / maxReach) * 100);
+          html +=
+            '<button class="branch-bar-card" type="button" data-jump-branch="' + b + '">' +
+              '<div class="bar-head">' +
+                '<span><span class="dot dot-b' + b + '" style="margin-right:7px;"></span>' + esc(DATA.branches[b]) + '</span>' +
+                '<span class="tabular">' + esc(fmtCompact(bs.reach)) + '</span>' +
+              '</div>' +
+              '<div class="bar-sub tabular">' + bs.count + ' Profile · ' + bs.over1k + ' mit ≥ 1.000 · ' + bs.all3 + ' mit 3/3 Plattformen</div>' +
+              '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%;background:' + BRANCH_COLORS[b] + ';"></div></div>' +
+            '</button>';
+        }
+
+        html += '<h2 class="section-title" style="margin-top:16px;">Top 3 je Branche</h2>';
+        var topAllIndices = [];
+        for (var b2 = 0; b2 < 3; b2++) {
+          bStats[b2].top.forEach(function (it) { topAllIndices.push(it.id); });
+        }
+
+        for (var b3 = 0; b3 < 3; b3++) {
+          html +=
+            '<div class="spotlight-group">' +
+              '<div class="spotlight-head">' +
+                '<strong style="font-size:14px;"><span class="dot dot-b' + b3 + '" style="margin-right:6px;"></span>' + esc(DATA.branches[b3]) + '</strong>' +
+                '<button class="text-link-btn" type="button" data-jump-branch="' + b3 + '">Alle ' + bStats[b3].count + ' ›</button>' +
+              '</div>';
+          bStats[b3].top.forEach(function (it, idx) {
+            html +=
+              '<button class="spotlight-row" type="button" data-spotlight-id="' + it.id + '">' +
+                '<div style="min-width:0;flex:1;">' +
+                  '<div class="spotlight-name">' + (idx + 1) + '. ' + esc(it.name) + '</div>' +
+                  '<div class="spotlight-meta">' + esc(it.cat) + (it.loc ? ' · ' + esc(it.loc) : '') + '</div>' +
+                '</div>' +
+                '<div style="text-align:right;flex-shrink:0;">' +
+                  '<div class="tabular" style="font-weight:800;font-size:14px;">' + esc(fmtCompact(it.tot)) + '</div>' +
+                  '<div class="spotlight-meta">' + it.plats + '/3 aktiv</div>' +
+                '</div>' +
+              '</button>';
+          });
+          html += '</div>';
+        }
+
+        html +=
+          '<div class="info-note">' +
+            '<strong>Datenqualität &amp; Methodik:</strong> Alle Reichweiten und Kontaktdaten basieren auf live abgerufenen öffentlichen Quellen (YouTube, TikTok, Nindo.de sowie Website-/Impressum-Seiten). Nicht verifizierte Instagram-Follower bleiben bewusst leer statt geschätzt.' +
+          '</div>';
+
+        var container = document.getElementById("overview-content");
+        container.innerHTML = html;
+        container._topIndices = topAllIndices;
+      }
+
+      function getShortlistedItems() {
+        var out = [];
+        ITEMS.forEach(function (it) {
+          if (state.shortlist[it.name]) out.push(it);
+        });
+        out.sort(function (a, b) { return b.tot - a.tot; });
+        return out;
+      }
+
+      function buildShortlistPlainText(items) {
+        var lines = ["Influencer Scouting – Merkliste (" + items.length + " Profile, Stand " + DATA.stand + ")", ""];
+        items.forEach(function (it, i) {
+          var note = (state.shortlist[it.name] && state.shortlist[it.name].note) || "";
+          lines.push((i + 1) + ". " + it.name + " [" + it.branch + "]");
+          lines.push("   Reichweite: " + fmtExact(it.tot) + " (" + it.plats + "/3 Plattformen)");
+          var socials = [];
+          if (it.ttUrl) socials.push("TT: " + it.ttUrl);
+          if (it.igUrl) socials.push("IG: " + it.igUrl);
+          if (it.ytUrl) socials.push("YT: " + it.ytUrl);
+          if (socials.length) lines.push("   Profile: " + socials.join(" | "));
+          var contacts = [];
+          if (it.email) contacts.push("E-Mail: " + it.email);
+          if (it.phone) contacts.push("Tel: " + it.phone);
+          if (it.web) contacts.push("Web: " + it.web);
+          if (contacts.length) lines.push("   Kontakt: " + contacts.join(" | "));
+          if (note.trim()) lines.push("   Notiz: " + note.trim());
+          lines.push("");
+        });
+        return lines.join("\n");
+      }
+
+      function exportShortlistCsv(items) {
+        var headers = ["Name", "Branche", "Fachgebiet", "Gesamt-Reichweite", "Aktive Plattformen", "TikTok", "Instagram", "YouTube", "TikTok Link", "Instagram Link", "YouTube Link", "E-Mail", "Telefon", "Website", "Standort", "Notiz"];
+        function csvCell(v) {
+          var s = String(v == null ? "" : v);
+          if (/[",\n\r]/.test(s)) return '"' + s.replace(/"/g, '""') + '"';
+          return s;
+        }
+        var lines = [headers.map(csvCell).join(",")];
+        items.forEach(function (it) {
+          var note = (state.shortlist[it.name] && state.shortlist[it.name].note) || "";
+          lines.push([
+            it.name, it.branch, it.cat, it.tot, it.plats,
+            it.tt || "", it.ig || "", it.yt || "",
+            it.ttUrl, it.igUrl, it.ytUrl,
+            it.email, it.phone, it.web, it.loc, note
+          ].map(csvCell).join(","));
+        });
+        var blob = new Blob(["\uFEFF" + lines.join("\r\n")], { type: "text/csv;charset=utf-8;" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = "influencer_merkliste.csv";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+        showToast("CSV heruntergeladen");
+      }
+
+      function renderShortlist() {
+        var items = getShortlistedItems();
+        var container = document.getElementById("shortlist-content");
+
+        if (items.length === 0) {
+          container.innerHTML =
+            '<div class="empty-box" style="margin:8px 0;">' +
+              '<h3>Noch keine Profile gemerkt</h3>' +
+              '<p>Tippe auf den Stern ☆ bei einem Profil, um Favoriten für Gespräche oder Team-Abstimmung zu sammeln.</p>' +
+              '<button id="sl-go-discover-btn" class="btn-primary" type="button">Profile entdecken</button>' +
+            '</div>';
+          return;
+        }
+
+        var sumReach = items.reduce(function (acc, it) { return acc + it.tot; }, 0);
+        var shareSupported = typeof navigator.share === "function";
+        var html =
+          '<h2 class="section-title">Merkliste (' + items.length + ') · ' + esc(fmtCompact(sumReach)) + ' Reichweite</h2>' +
+          '<div class="shortlist-actions">' +
+            '<button id="sl-copy-btn" class="action-pill primary" type="button">Liste kopieren</button>' +
+            '<button id="sl-mail-btn" class="action-pill" type="button">Per E-Mail</button>' +
+            '<button id="sl-csv-btn" class="action-pill" type="button">CSV Export</button>' +
+            (shareSupported ? '<button id="sl-share-btn" class="action-pill" type="button">Teilen</button>' : '') +
+          '</div>' +
+          '<div class="cards-stack" style="padding:0;">';
+
+        items.forEach(function (it, idx) {
+          var note = (state.shortlist[it.name] && state.shortlist[it.name].note) || "";
+          html += renderCardHtml(it, idx + 1);
+          if (note.trim()) {
+            html += '<div style="margin:-4px 6px 6px;font-size:12px;color:var(--muted-foreground,#556275);">Notiz: ' + esc(note.trim()) + '</div>';
+          }
+        });
+        html += '</div>';
+        container.innerHTML = html;
+        container._shortlistIndices = items.map(function (it) { return it.id; });
+      }
+
+      function updateShortlistBadge() {
+        var n = getShortlistKeys().length;
+        var badge = document.getElementById("shortlist-tab-badge");
+        badge.textContent = String(n);
+        badge.classList.toggle("visible", n > 0);
+      }
+
+      function switchTab(tab) {
+        state.tab = tab;
+        var tabs = ["discover", "overview", "shortlist"];
+        tabs.forEach(function (t) {
+          document.getElementById("tab-" + t).setAttribute("aria-selected", String(t === tab));
+          document.getElementById("panel-" + t).classList.toggle("hidden", t !== tab);
+        });
+        if (tab === "overview") renderOverview();
+        if (tab === "shortlist") renderShortlist();
+      }
+
+      /* Detail Sheet */
+      function platSvg(type) {
+        if (type === "tt") {
+          return '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>';
+        }
+        if (type === "ig") {
+          return '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>';
+        }
+        return '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>';
+      }
+
+      function buildPlatTile(type, label, count, url) {
+        var safeUrl = safeHttpUrl(url);
+        var valText = count > 0 ? fmtExact(count) : (safeUrl ? "Profil verlinkt" : "Nicht erfasst");
+        var subText = safeUrl ? (count > 0 ? "Öffnen ↗" : "Zahl n. v. · Öffnen ↗") : "—";
+        var inner =
+          '<div class="plat-tile-head">' + platSvg(type) + '<span>' + label + '</span></div>' +
+          '<div class="plat-tile-val tabular">' + esc(valText) + '</div>' +
+          '<div class="plat-tile-cta">' + esc(subText) + '</div>';
+
+        if (safeUrl) {
+          return '<a class="plat-tile" href="' + esc(safeUrl) + '" target="_blank" rel="noopener noreferrer">' + inner + '</a>';
+        }
+        return '<div class="plat-tile inactive">' + inner + '</div>';
+      }
+
+      function openDetail(itemId, listContext) {
+        state.sheetList = listContext && listContext.length ? listContext : [itemId];
+        state.sheetPos = state.sheetList.indexOf(itemId);
+        if (state.sheetPos === -1) {
+          state.sheetList = [itemId];
+          state.sheetPos = 0;
+        }
+        renderDetailBody();
+        document.getElementById("detail-sheet").classList.add("open");
+        document.body.classList.add("sheet-open");
+      }
+
+      function closeDetail() {
+        document.getElementById("detail-sheet").classList.remove("open");
+        document.body.classList.remove("sheet-open");
+        if (state.tab === "discover") renderDiscover();
+        if (state.tab === "shortlist") renderShortlist();
+      }
+
+      function renderDetailBody() {
+        var it = ITEMS[state.sheetList[state.sheetPos]];
+        var prevBtn = document.getElementById("detail-prev-btn");
+        var nextBtn = document.getElementById("detail-next-btn");
+        prevBtn.disabled = state.sheetPos <= 0;
+        nextBtn.disabled = state.sheetPos >= state.sheetList.length - 1;
+        document.getElementById("detail-pos").textContent = (state.sheetPos + 1) + " / " + state.sheetList.length;
+
+        var starred = isStarred(it);
+        var note = (state.shortlist[it.name] && state.shortlist[it.name].note) || "";
+        var bCls = "b" + it.bIdx + "-tint";
+        var telClean = sanitizeTel(it.phone);
+        var safeWeb = safeHttpUrl(it.web);
+        var safeImp = safeHttpUrl(it.imp);
+
+        var contactRows = [];
+        if (telClean) {
+          contactRows.push(
+            '<div class="contact-action-row">' +
+              '<a class="contact-main-btn" href="tel:' + esc(telClean) + '">' +
+                '<span class="contact-main-text">☎ Anrufen: ' + esc(it.phone) + '</span><span>↗</span>' +
+              '</a>' +
+              '<button class="copy-mini-btn" type="button" data-copy="' + esc(it.phone) + '" aria-label="Telefonnummer kopieren">Kopie</button>' +
+            '</div>'
+          );
+        }
+        if (it.email) {
+          contactRows.push(
+            '<div class="contact-action-row">' +
+              '<a class="contact-main-btn" href="mailto:' + esc(it.email) + '">' +
+                '<span class="contact-main-text">✉ ' + esc(it.email) + '</span><span>↗</span>' +
+              '</a>' +
+              '<button class="copy-mini-btn" type="button" data-copy="' + esc(it.email) + '" aria-label="E-Mail kopieren">Kopie</button>' +
+            '</div>'
+          );
+        }
+        if (safeWeb) {
+          contactRows.push(
+            '<div class="contact-action-row">' +
+              '<a class="contact-main-btn" href="' + esc(safeWeb) + '" target="_blank" rel="noopener noreferrer">' +
+                '<span class="contact-main-text">🌐 Website: ' + esc(safeWeb.replace(/^https?:\/\/(www\.)?/, "")) + '</span><span>↗</span>' +
+              '</a>' +
+            '</div>'
+          );
+        }
+        if (safeImp && safeImp !== safeWeb) {
+          contactRows.push(
+            '<div class="contact-action-row">' +
+              '<a class="contact-main-btn" href="' + esc(safeImp) + '" target="_blank" rel="noopener noreferrer">' +
+                '<span class="contact-main-text">📄 Impressum / Kontakt öffnen</span><span>↗</span>' +
+              '</a>' +
+            '</div>'
+          );
+        }
+        if (!contactRows.length) {
+          contactRows.push('<p style="margin:0;font-size:13px;color:var(--muted-foreground,#556275);">Keine direkten Kontaktdaten hinterlegt — Kontaktaufnahme direkt über die verlinkten Social-Media-Profile oben.</p>');
+        }
+
+        var html =
+          '<h2 id="detail-name" class="detail-title">' + esc(it.name) + '</h2>' +
+          '<div class="detail-tags">' +
+            '<span class="branch-badge ' + bCls + '"><span class="dot dot-b' + it.bIdx + '"></span>' + esc(it.branch) + '</span>' +
+            (it.cat ? '<span class="meta-tag">' + esc(it.cat) + '</span>' : '') +
+            '<span class="meta-tag">MPU: ' + esc(it.mpu) + '</span>' +
+            '<span class="meta-tag">' + (it.tot >= 1000 ? '≥ 1.000' : '500–999') + '</span>' +
+            (it.loc ? '<span class="meta-tag">📍 ' + esc(it.loc) + '</span>' : '') +
+          '</div>' +
+          '<div class="detail-stats">' +
+            '<div class="stat-tile"><div class="stat-tile-lbl">Gesamt-Reichweite</div><div class="stat-tile-val tabular">' + esc(fmtExact(it.tot)) + '</div></div>' +
+            '<div class="stat-tile"><div class="stat-tile-lbl">Aktive Plattformen</div><div class="stat-tile-val tabular">' + it.plats + ' / 3' + (it.plats === 3 ? ' (Komplett)' : '') + '</div></div>' +
+          '</div>' +
+          '<div class="detail-sec-label">Social-Media-Profile (antippen)</div>' +
+          '<div class="platform-tiles">' +
+            buildPlatTile("tt", "TikTok", it.tt, it.ttUrl) +
+            buildPlatTile("ig", "Instagram", it.ig, it.igUrl) +
+            buildPlatTile("yt", "YouTube", it.yt, it.ytUrl) +
+          '</div>' +
+          '<div class="detail-sec-label">Direktkontakt</div>' +
+          '<div class="contact-list">' + contactRows.join("") + '</div>' +
+          '<div class="detail-top-actions">' +
+            '<button id="detail-star-btn" class="' + (starred ? 'btn-primary' : 'btn-secondary') + '" type="button">' + (starred ? '★ Auf Merkliste' : '☆ Auf Merkliste') + '</button>' +
+            '<button id="detail-copy-all-btn" class="btn-secondary" type="button">Profil kopieren</button>' +
+          '</div>' +
+          '<div class="detail-sec-label">Persönliche Notiz (auf Gerät gespeichert)</div>' +
+          '<textarea id="detail-note-input" class="note-box" placeholder="z. B. Anfragen für Q1-Kampagne, Konditionen klären…">' + esc(note) + '</textarea>';
+
+        var body = document.getElementById("detail-body");
+        body.innerHTML = html;
+        body.scrollTop = 0;
+
+        document.getElementById("detail-star-btn").addEventListener("click", function () {
+          var currentNote = document.getElementById("detail-note-input").value;
+          toggleStar(it);
+          if (state.shortlist[it.name] && currentNote.trim()) {
+            state.shortlist[it.name].note = currentNote;
+            saveShortlist();
+          }
+          renderDetailBody();
+        });
+
+        document.getElementById("detail-copy-all-btn").addEventListener("click", function () {
+          var lines = [
+            it.name + " (" + it.branch + ")",
+            "Gesamt-Reichweite: " + fmtExact(it.tot) + " (" + it.plats + "/3 Plattformen)",
+            it.ttUrl ? "TikTok: " + it.ttUrl + (it.tt ? " (" + fmtExact(it.tt) + ")" : "") : "",
+            it.igUrl ? "Instagram: " + it.igUrl + (it.ig ? " (" + fmtExact(it.ig) + ")" : "") : "",
+            it.ytUrl ? "YouTube: " + it.ytUrl + (it.yt ? " (" + fmtExact(it.yt) + ")" : "") : "",
+            it.email ? "E-Mail: " + it.email : "",
+            it.phone ? "Telefon: " + it.phone : "",
+            it.web ? "Website: " + it.web : "",
+            it.loc ? "Standort: " + it.loc : ""
+          ].filter(Boolean);
+          copyText(lines.join("\n"), "Alle Profildaten kopiert");
+        });
+
+        document.getElementById("detail-note-input").addEventListener("input", function (e) {
+          var val = e.target.value;
+          if (!state.shortlist[it.name] && val.trim()) {
+            state.shortlist[it.name] = { note: val, savedAt: Date.now() };
+            updateShortlistBadge();
+          } else if (state.shortlist[it.name]) {
+            state.shortlist[it.name].note = val;
+          }
+          saveShortlist();
+        });
+      }
+
+      /* Filter Sheet */
+      var draftFilters = null;
+
+      function openFilterSheet() {
+        draftFilters = JSON.parse(JSON.stringify(state.filters));
+        renderFilterBody();
+        document.getElementById("filter-sheet").classList.add("open");
+        document.body.classList.add("sheet-open");
+      }
+
+      function closeFilterSheet() {
+        document.getElementById("filter-sheet").classList.remove("open");
+        document.body.classList.remove("sheet-open");
+      }
+
+      function availableCategoriesForBranch(branchIdx) {
+        var seen = {};
+        ITEMS.forEach(function (it) {
+          if (branchIdx === -1 || it.bIdx === branchIdx) {
+            seen[it.catIdx] = it.cat;
+          }
+        });
+        return Object.keys(seen).map(function (k) {
+          return { idx: Number(k), label: seen[k] };
+        }).sort(function (a, b) {
+          return a.label.localeCompare(b.label, "de");
+        });
+      }
+
+      function renderFilterBody() {
+        var df = draftFilters;
+        var sorts = [
+          { k: "tot_desc", l: "Gesamt-Reichweite ↓" },
+          { k: "tt_desc", l: "TikTok ↓" },
+          { k: "ig_desc", l: "Instagram ↓" },
+          { k: "yt_desc", l: "YouTube ↓" },
+          { k: "plats_desc", l: "Plattformen ↓" },
+          { k: "name_asc", l: "Name A–Z" }
+        ];
+        var cats = availableCategoriesForBranch(df.branch);
+        if (df.catIdx !== -1 && !cats.some(function (c) { return c.idx === df.catIdx; })) {
+          df.catIdx = -1;
+        }
+
+        var mpus = [
+          { k: -1, l: "Alle" },
+          { k: 0, l: "Hoch (Zielgruppe)" },
+          { k: 1, l: "Hoch" },
+          { k: 2, l: "Mittel" },
+          { k: 3, l: "Basis" }
+        ];
+
+        var html =
+          '<div class="filter-group">' +
+            '<span class="filter-group-label">Sortierung</span>' +
+            '<div class="option-chips">' +
+              sorts.map(function (s) {
+                return '<button class="opt-chip" type="button" data-df-sort="' + s.k + '" aria-pressed="' + (df.sort === s.k) + '">' + esc(s.l) + '</button>';
+              }).join("") +
+            '</div>' +
+          '</div>' +
+          '<div class="filter-group">' +
+            '<label class="filter-group-label" for="df-cat-select">Unterkategorie / Fachgebiet</label>' +
+            '<select id="df-cat-select" class="select-box">' +
+              '<option value="-1"' + (df.catIdx === -1 ? ' selected' : '') + '>Alle Fachgebiete</option>' +
+              cats.map(function (c) {
+                return '<option value="' + c.idx + '"' + (df.catIdx === c.idx ? ' selected' : '') + '>' + esc(c.label) + '</option>';
+              }).join("") +
+            '</select>' +
+          '</div>' +
+          '<div class="filter-group">' +
+            '<span class="filter-group-label">MPU-Relevanz</span>' +
+            '<div class="option-chips">' +
+              mpus.map(function (m) {
+                return '<button class="opt-chip" type="button" data-df-mpu="' + m.k + '" aria-pressed="' + (df.mpuIdx === m.k) + '">' + esc(m.l) + '</button>';
+              }).join("") +
+            '</div>' +
+          '</div>' +
+          '<div class="filter-group">' +
+            '<span class="filter-group-label">Follower-Schwelle</span>' +
+            '<div class="option-chips">' +
+              '<button class="opt-chip" type="button" data-df-thr="all" aria-pressed="' + (df.threshold === "all") + '">Alle (≥ 500)</button>' +
+              '<button class="opt-chip" type="button" data-df-thr="1k" aria-pressed="' + (df.threshold === "1k") + '">≥ 1.000 Follower</button>' +
+              '<button class="opt-chip" type="button" data-df-thr="500" aria-pressed="' + (df.threshold === "500") + '">500–999 Follower</button>' +
+            '</div>' +
+          '</div>' +
+          '<div class="filter-group">' +
+            '<span class="filter-group-label">Kontaktdaten &amp; Plattformen</span>' +
+            '<div class="option-chips">' +
+              '<button class="opt-chip" type="button" data-df-flag="hasEmail" aria-pressed="' + df.hasEmail + '">Mit E-Mail</button>' +
+              '<button class="opt-chip" type="button" data-df-flag="hasPhone" aria-pressed="' + df.hasPhone + '">Mit Telefon</button>' +
+              '<button class="opt-chip" type="button" data-df-flag="hasWeb" aria-pressed="' + df.hasWeb + '">Mit Website</button>' +
+              '<button class="opt-chip" type="button" data-df-flag="hasLoc" aria-pressed="' + df.hasLoc + '">Mit Standort</button>' +
+              '<button class="opt-chip" type="button" data-df-flag="onlyAll3" aria-pressed="' + df.onlyAll3 + '">Alle 3 Plattformen</button>' +
+            '</div>' +
+          '</div>';
+
+        document.getElementById("filter-body").innerHTML = html;
+        var previewCount = computeFiltered(df).length;
+        document.getElementById("filter-apply-btn").textContent = previewCount + " Profile anzeigen";
+      }
+
+      /* Swipe-down to close sheets */
+      function attachSwipeClose(dragEl, closeFn) {
+        var startY = null;
+        dragEl.addEventListener("touchstart", function (e) {
+          if (e.touches && e.touches.length === 1) startY = e.touches[0].clientY;
+        }, { passive: true });
+        dragEl.addEventListener("touchend", function (e) {
+          if (startY !== null && e.changedTouches && e.changedTouches.length === 1) {
+            if (e.changedTouches[0].clientY - startY > 55) closeFn();
+          }
+          startY = null;
+        }, { passive: true });
+      }
+
+      /* Theme toggle */
+      function initThemeToggle() {
+        var btn = document.getElementById("theme-toggle-btn");
+        var icon = document.getElementById("theme-icon");
+        function syncIcon() {
+          var current = document.documentElement.getAttribute("data-theme");
+          icon.textContent = current === "dark" ? "☀" : "☾";
+        }
+        btn.addEventListener("click", function () {
+          var cur = document.documentElement.getAttribute("data-theme");
+          if (cur === "dark") {
+            document.documentElement.setAttribute("data-theme", "light");
+          } else if (cur === "light") {
+            document.documentElement.setAttribute("data-theme", "dark");
+          } else {
+            var bg = getComputedStyle(document.body).backgroundColor;
+            var m = bg.match(/\d+/g);
+            var lum = m ? (0.299 * +m[0] + 0.587 * +m[1] + 0.114 * +m[2]) : 255;
+            document.documentElement.setAttribute("data-theme", lum < 128 ? "light" : "dark");
+          }
+          syncIcon();
+        });
+        syncIcon();
+      }
+
+      /* Event Wiring */
+      function wireEvents() {
+        document.getElementById("branch-pills").addEventListener("click", function (e) {
+          var btn = e.target.closest("[data-branch]");
+          if (!btn) return;
+          state.filters.branch = Number(btn.getAttribute("data-branch"));
+          state.filters.catIdx = -1;
+          state.limit = 30;
+          renderDiscover();
+        });
+
+        document.getElementById("quick-chips").addEventListener("click", function (e) {
+          var btn = e.target.closest("[data-qchip]");
+          if (!btn) return;
+          var key = btn.getAttribute("data-qchip");
+          state.filters[key] = !state.filters[key];
+          state.limit = 30;
+          renderDiscover();
+        });
+
+        var searchInput = document.getElementById("search-input");
+        searchInput.addEventListener("input", function () {
+          state.filters.query = searchInput.value;
+          state.limit = 30;
+          renderDiscover();
+        });
+
+        document.getElementById("search-clear-btn").addEventListener("click", function () {
+          searchInput.value = "";
+          state.filters.query = "";
+          state.limit = 30;
+          renderDiscover();
+          searchInput.focus();
+        });
+
+        document.getElementById("reset-filters-btn").addEventListener("click", function () {
+          state.filters = defaultFilters();
+          searchInput.value = "";
+          state.limit = 30;
+          renderDiscover();
+        });
+
+        document.getElementById("load-more-btn").addEventListener("click", function () {
+          state.limit += 40;
+          renderDiscover();
+        });
+
+        document.getElementById("show-all-btn").addEventListener("click", function () {
+          state.limit = ITEMS.length;
+          renderDiscover();
+        });
+
+        function handleCardContainerClick(e, getCtxFn) {
+          var emptyBtn = e.target.closest("#empty-reset-btn");
+          if (emptyBtn) {
+            state.filters = defaultFilters();
+            searchInput.value = "";
+            state.limit = 30;
+            renderDiscover();
+            return;
+          }
+          var starBtn = e.target.closest("[data-star-id]");
+          if (starBtn) {
+            e.stopPropagation();
+            var sid = Number(starBtn.getAttribute("data-star-id"));
+            toggleStar(ITEMS[sid]);
+            if (state.tab === "discover") renderDiscover();
+            if (state.tab === "shortlist") renderShortlist();
+            return;
+          }
+          var card = e.target.closest("[data-open-id]");
+          if (card) {
+            var oid = Number(card.getAttribute("data-open-id"));
+            openDetail(oid, getCtxFn());
+          }
+        }
+
+        document.getElementById("cards-list").addEventListener("click", function (e) {
+          handleCardContainerClick(e, function () { return state.filteredIndices; });
+        });
+
+        document.getElementById("cards-list").addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            var card = e.target.closest("[data-open-id]");
+            if (card && !e.target.closest("[data-star-id]")) {
+              e.preventDefault();
+              openDetail(Number(card.getAttribute("data-open-id")), state.filteredIndices);
+            }
+          }
+        });
+
+        document.getElementById("overview-content").addEventListener("click", function (e) {
+          var jumpBtn = e.target.closest("[data-jump-branch]");
+          if (jumpBtn) {
+            state.filters = defaultFilters();
+            state.filters.branch = Number(jumpBtn.getAttribute("data-jump-branch"));
+            document.getElementById("search-input").value = "";
+            state.limit = 30;
+            switchTab("discover");
+            renderDiscover();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+            return;
+          }
+          var spotBtn = e.target.closest("[data-spotlight-id]");
+          if (spotBtn) {
+            var ov = document.getElementById("overview-content");
+            openDetail(Number(spotBtn.getAttribute("data-spotlight-id")), ov._topIndices || []);
+          }
+        });
+
+        document.getElementById("shortlist-content").addEventListener("click", function (e) {
+          if (e.target.closest("#sl-go-discover-btn")) {
+            switchTab("discover");
+            return;
+          }
+          if (e.target.closest("#sl-copy-btn")) {
+            copyText(buildShortlistPlainText(getShortlistedItems()), "Merkliste kopiert");
+            return;
+          }
+          if (e.target.closest("#sl-mail-btn")) {
+            var items = getShortlistedItems();
+            var subject = encodeURIComponent("Influencer Scouting – Vorauswahl (" + items.length + " Profile)");
+            var body = encodeURIComponent(buildShortlistPlainText(items).slice(0, 1800));
+            window.location.href = "mailto:?subject=" + subject + "&body=" + body;
+            return;
+          }
+          if (e.target.closest("#sl-csv-btn")) {
+            exportShortlistCsv(getShortlistedItems());
+            return;
+          }
+          if (e.target.closest("#sl-share-btn") && navigator.share) {
+            navigator.share({
+              title: "Influencer Scouting – Merkliste",
+              text: buildShortlistPlainText(getShortlistedItems())
+            }).catch(function () {});
+            return;
+          }
+          handleCardContainerClick(e, function () {
+            return document.getElementById("shortlist-content")._shortlistIndices || [];
+          });
+        });
+
+        /* Bottom tabs */
+        document.getElementById("tab-discover").addEventListener("click", function () { switchTab("discover"); });
+        document.getElementById("tab-overview").addEventListener("click", function () { switchTab("overview"); });
+        document.getElementById("tab-shortlist").addEventListener("click", function () { switchTab("shortlist"); });
+
+        /* Detail sheet controls */
+        document.getElementById("detail-close-btn").addEventListener("click", closeDetail);
+        document.getElementById("detail-sheet").addEventListener("click", function (e) {
+          if (e.target.id === "detail-sheet") closeDetail();
+          var copyBtn = e.target.closest("[data-copy]");
+          if (copyBtn) copyText(copyBtn.getAttribute("data-copy"), "In Zwischenablage kopiert");
+        });
+        document.getElementById("detail-prev-btn").addEventListener("click", function () {
+          if (state.sheetPos > 0) {
+            state.sheetPos--;
+            renderDetailBody();
+          }
+        });
+        document.getElementById("detail-next-btn").addEventListener("click", function () {
+          if (state.sheetPos < state.sheetList.length - 1) {
+            state.sheetPos++;
+            renderDetailBody();
+          }
+        });
+        attachSwipeClose(document.getElementById("detail-drag"), closeDetail);
+
+        /* Filter sheet controls */
+        document.getElementById("open-filter-btn").addEventListener("click", openFilterSheet);
+        document.getElementById("filter-close-btn").addEventListener("click", closeFilterSheet);
+        document.getElementById("filter-sheet").addEventListener("click", function (e) {
+          if (e.target.id === "filter-sheet") closeFilterSheet();
+        });
+        document.getElementById("filter-body").addEventListener("click", function (e) {
+          var s = e.target.closest("[data-df-sort]");
+          if (s) {
+            draftFilters.sort = s.getAttribute("data-df-sort");
+            renderFilterBody();
+            return;
+          }
+          var m = e.target.closest("[data-df-mpu]");
+          if (m) {
+            draftFilters.mpuIdx = Number(m.getAttribute("data-df-mpu"));
+            if (draftFilters.mpuIdx !== -1) draftFilters.mpuHigh = false;
+            renderFilterBody();
+            return;
+          }
+          var thr = e.target.closest("[data-df-thr]");
+          if (thr) {
+            draftFilters.threshold = thr.getAttribute("data-df-thr");
+            draftFilters.min1k = draftFilters.threshold === "1k";
+            renderFilterBody();
+            return;
+          }
+          var flag = e.target.closest("[data-df-flag]");
+          if (flag) {
+            var k = flag.getAttribute("data-df-flag");
+            draftFilters[k] = !draftFilters[k];
+            renderFilterBody();
+          }
+        });
+        document.getElementById("filter-body").addEventListener("change", function (e) {
+          if (e.target.id === "df-cat-select") {
+            draftFilters.catIdx = Number(e.target.value);
+            renderFilterBody();
+          }
+        });
+        document.getElementById("filter-reset-btn").addEventListener("click", function () {
+          var keptBranch = draftFilters.branch;
+          var keptQuery = draftFilters.query;
+          draftFilters = defaultFilters();
+          draftFilters.branch = keptBranch;
+          draftFilters.query = keptQuery;
+          renderFilterBody();
+        });
+        document.getElementById("filter-apply-btn").addEventListener("click", function () {
+          state.filters = draftFilters;
+          state.limit = 30;
+          closeFilterSheet();
+          renderDiscover();
+        });
+        attachSwipeClose(document.getElementById("filter-drag"), closeFilterSheet);
+
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") {
+            if (document.getElementById("detail-sheet").classList.contains("open")) closeDetail();
+            if (document.getElementById("filter-sheet").classList.contains("open")) closeFilterSheet();
+          }
+        });
+      }
+
+      initThemeToggle();
+      wireEvents();
+      updateShortlistBadge();
+      renderDiscover();
+    })();
+  </script>
+</body>
+</html>
