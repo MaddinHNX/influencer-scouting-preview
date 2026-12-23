@@ -1,7 +1,7 @@
 bundesland,city,platform,handle,display_name,profile_url,followers,avg_views,contact_channel,contact_email,tier,priority,score,grok_status,behoerde_ids
 ,,youtube,alexej.alexandrov,Alexej Alexandrov,https://www.youtube.com/@Alexej.Alexandrov,13200,7662,youtube_about,,A,P1,85,ag_verified,
 ,,youtube,asphaltlegenden,Asphalt Legenden,https://www.youtube.com/@AsphaltLegenden,3580,12769,youtube_about,,A,P1,85,ag_verified,
-,,youtube,felgenoutlet,felgenoutlet,https://www.youtube.com/@felgenoutlet,4980,9516,youtube_about,,A,P1,85,ag_verified,
+,,youtube,felgenoutlet,felgenoutlet,https://www.youtube.com/@felgenoutlet,4980,9516,email,shop@felgenoutlet.de,A,P1,85,ag_verified,
 ,,youtube,jo.carspot,Jo.carspotting,https://www.youtube.com/@Jo.carspot,13600,99547,youtube_about,,A,P1,85,ag_verified,
 ,,youtube,stasscarspotting,Stass Car Spotting,https://www.youtube.com/@stasscarspotting,2670,17452,youtube_about,,A,P1,85,ag_verified,
 ,,youtube,blipfilms,BLIPFILMS,https://www.youtube.com/@BLIPFILMS,11500,3868,youtube_about,,A,P1,83,ag_verified,
@@ -10,22 +10,22 @@ bundesland,city,platform,handle,display_name,profile_url,followers,avg_views,con
 ,,youtube,brezspov,Brez's POV,https://www.youtube.com/@BrezsPOV,23200,65374,youtube_about,,A,P1,80,ag_verified,
 ,,youtube,dashcamdudesdeutschland7509,Dashcam Dudes Deutschland,https://www.youtube.com/@dashcamdudesdeutschland7509,4740,12834,youtube_about,,A,P2,80,ag_verified,
 ,,youtube,dashcamhighlightsdeutschland,Dashcam Highlights Deutschland,https://www.youtube.com/@DashcamHighlightsDeutschland,4820,23521,email,dhd.uploads@gmail.com,A,P2,80,ag_verified,
-,,youtube,dashcamstories_mauzi,Dashcam Stories,https://www.youtube.com/@DashcamStories_mauzi,13400,20722,youtube_about,,A,P2,80,ag_verified,
+,,youtube,dashcamstories_mauzi,Dashcam Stories,https://www.youtube.com/@DashcamStories_mauzi,13400,20722,email,mauzi@dashcamstories.de,A,P2,80,ag_verified,
 ,,youtube,efeonfleek,Efe on Fleek,https://www.youtube.com/@efeonfleek,2950,8276,email,efeonfleek.business@gmail.com,A,P2,80,ag_verified,
 ,,youtube,eliaszaglacher,Elias Zaglacher,https://www.youtube.com/@EliasZaglacher,5400,17794,youtube_about,,A,P2,80,ag_verified,
 ,,youtube,fantave,Fantave,https://www.youtube.com/@fantave,16500,5139,youtube_about,,A,P1,80,ag_verified,
 ,,youtube,larasofiacarasso,Lara Sofia,https://www.youtube.com/@LaraSofiaCARASSO,9870,6897,youtube_about,,A,P2,80,ag_verified,
-,,youtube,marvinkeno,Marvin Keno,https://www.youtube.com/@MarvinKeno,10600,5891,youtube_about,,A,P2,80,ag_verified,
+,,youtube,marvinkeno,Marvin Keno,https://www.youtube.com/@MarvinKeno,10600,5891,email,support@instant-gaming.com,A,P2,80,ag_verified,
 ,,youtube,raverebels,RAVE REBELS,https://www.youtube.com/@raverebels,13700,7994,youtube_about,,A,P2,80,ag_verified,
-,,youtube,researchgardens,Research Gardens,https://www.youtube.com/@researchgardens,11100,9784,youtube_about,,A,P2,80,ag_verified,
+,,youtube,researchgardens,Research Gardens,https://www.youtube.com/@researchgardens,11100,9784,email,info@research-gardens.com,A,P2,80,ag_verified,
 ,,youtube,sanlightled,SANlight LED,https://www.youtube.com/@SANlightLED,8010,16605,youtube_about,,A,P2,80,ag_verified,
 ,,youtube,technovz,Techno VZ,https://www.youtube.com/@technovz,13300,11565,email,techno.vz.contact@gmail.com,A,P2,80,ag_verified,
-,,youtube,tuninggaragenpfusch,Tuning Garagen Pfusch,https://www.youtube.com/@TuningGaragenPfusch,16400,14984,youtube_about,,A,P1,80,ag_verified,
+,,youtube,tuninggaragenpfusch,Tuning Garagen Pfusch,https://www.youtube.com/@TuningGaragenPfusch,16400,14984,email,creator@ruhrpottmanagement.de,A,P1,80,ag_verified,
 ,,youtube,hungarian_supercar_spotters,Hungarian Supercar Spotters,https://www.youtube.com/@Hungarian_Supercar_Spotters,6710,1874,youtube_about,,A,P1,79,ag_verified,
-,,youtube,thor_tuning,Thor Tuning,https://www.youtube.com/@thor_tuning,4730,2541,youtube_about,,A,P1,79,ag_verified,
+,,youtube,thor_tuning,Thor Tuning,https://www.youtube.com/@thor_tuning,4730,2541,email,support@thor-tuning.com,A,P1,79,ag_verified,
 ,,youtube,fahrraddashcamdeutschland,Fahrrad Dashcam Deutschland,https://www.youtube.com/@fahrraddashcamdeutschland,12000,4121,youtube_about,,A,P2,78,ag_verified,
 ,,youtube,growers4life,Growers4Life,https://www.youtube.com/@Growers4Life,3850,4883,email,growers4life420@gmail.com,A,P2,78,ag_verified,
-,,youtube,kksperformance,KKS-Performance GmbH,https://www.youtube.com/@KKSperformance,19300,3840,youtube_about,,A,P1,78,ag_verified,
+,,youtube,kksperformance,KKS-Performance GmbH,https://www.youtube.com/@KKSperformance,19300,3840,email,info@kks-performance.com,A,P1,78,ag_verified,
 ,,youtube,thomastipps,Thomas Tipps,https://www.youtube.com/@ThomasTipps,7460,3490,youtube_about,,A,P2,78,ag_verified,
 ,,tiktok,97robin997,97robin997,https://www.tiktok.com/@97robin997,3953,,dm,,A,P1,75,ag_verified,
 ,,tiktok,achtung_kontrolle,Achtung Kontrolle,https://www.tiktok.com/@achtung_kontrolle,7209,,dm,,A,P1,75,ag_verified,
@@ -39,7 +39,7 @@ bundesland,city,platform,handle,display_name,profile_url,followers,avg_views,con
 ,,youtube,midnightsessionsofficial,Midnight Sessions,https://www.youtube.com/@midnightsessionsofficial,21200,16867,email,contact@midnightsessions.net,A,P2,75,ag_verified,
 ,,youtube,paulsoundwalker,Paul Soundwalker,https://www.youtube.com/@paulsoundwalker,15800,6776,youtube_about,,A,P2,75,ag_verified,
 ,,youtube,buchholzbensberg,Rechtsanwälte Buchholz und Bensberg,https://www.youtube.com/@BuchholzBensberg,3030,1482,youtube_about,,B,P2,74,ag_verified,
-,,youtube,bussgeldkatalogorg,bussgeldkatalog.org,https://www.youtube.com/@BussgeldkatalogOrg,10200,1075,youtube_about,,B,P2,74,ag_verified,
+,,youtube,bussgeldkatalogorg,bussgeldkatalog.org,https://www.youtube.com/@BussgeldkatalogOrg,10200,1075,email,info@bussgeldkatalog.org,B,P2,74,ag_verified,
 ,,youtube,cannaclipz,Canna Clipz,https://www.youtube.com/@CannaClipz,2140,1326,youtube_about,,B,P2,74,ag_verified,
 ,,youtube,der-mpu-experte,MPU Beratung Drescher,https://www.youtube.com/@Der-MPU-Experte,4700,1948,email,drescher-mpu@t-online.de,B,P2,74,ag_verified,
 ,,youtube,felixkralik1400,Felix Kralik,https://www.youtube.com/@felixkralik1400,3760,1185,youtube_about,,B,P2,74,ag_verified,
@@ -47,11 +47,11 @@ bundesland,city,platform,handle,display_name,profile_url,followers,avg_views,con
 ,,youtube,ian__music,I Λ N - Techno | Electronic Music Composer,https://www.youtube.com/@ian__music,2920,1215,youtube_about,,B,P2,74,ag_verified,
 ,,youtube,learngreen24,Learn Green,https://www.youtube.com/@LearnGreen24,6010,1995,email,learngreen@t-online.de,B,P2,74,ag_verified,
 ,,youtube,misterkruger1,MisterKruger1,https://www.youtube.com/@misterkruger1,22400,2588,email,misterkruger@daininki.com,B,P1,74,ag_verified,
-,,youtube,mpu.experte.kastellon,MPU-Experte Kastellon,https://www.youtube.com/@mpu.experte.kastellon,2950,1341,youtube_about,,B,P2,74,ag_verified,
-,,youtube,saganmusic,Sagan,https://www.youtube.com/@saganmusic,6000,1439,youtube_about,,B,P2,74,ag_verified,
+,,youtube,mpu.experte.kastellon,MPU-Experte Kastellon,https://www.youtube.com/@mpu.experte.kastellon,2950,1341,email,kontakt@mpu-mit-kastellon.de,B,P2,74,ag_verified,
+,,youtube,saganmusic,Sagan,https://www.youtube.com/@saganmusic,6000,1439,email,saganinfo@gmail.com,B,P2,74,ag_verified,
 ,,youtube,weedersehen,AUF WEEDERSEHEN,https://www.youtube.com/@WEEDERSEHEN,3510,1116,youtube_about,,B,P2,74,ag_verified,
-,,youtube,westberlincustoms,West-Berlin-Customs,https://www.youtube.com/@WestBerlinCustoms,18100,2246,youtube_about,,B,P1,74,ag_verified,
-,,youtube,officialmeltfestival,MELT Festival,https://www.youtube.com/@OfficialMeltFestival,20900,3299,youtube_about,,B,P2,73,ag_verified,
+,,youtube,westberlincustoms,West-Berlin-Customs,https://www.youtube.com/@WestBerlinCustoms,18100,2246,email,service@west-berlin-customs.de,B,P1,74,ag_verified,
+,,youtube,officialmeltfestival,MELT Festival,https://www.youtube.com/@OfficialMeltFestival,20900,3299,email,info@ticketmaster.de,B,P2,73,ag_verified,
 ,,youtube,randomstuermer,RandomStuermer,https://www.youtube.com/@RandomStuermer,16000,3528,youtube_about,,B,P2,73,ag_verified,
 ,,tiktok,bodenseedashcam,Bodensee Dashcam,https://www.tiktok.com/@bodenseedashcam,3752,,dm,,B,P2,70,ag_verified,
 ,,tiktok,chris.luno,chrisluno,https://www.tiktok.com/@chris.luno,9255,,dm,,B,P2,70,ag_verified,
@@ -70,7 +70,7 @@ bundesland,city,platform,handle,display_name,profile_url,followers,avg_views,con
 ,,tiktok,survivalmasters,Escooterskins,https://www.tiktok.com/@survivalmasters,16500,,dm,,B,P1,70,ag_verified,
 ,,tiktok,techno_abyss,Techno Abyss,https://www.tiktok.com/@techno_abyss,6099,,dm,,B,P2,70,ag_verified,
 ,,tiktok,westberlincustoms,TOBi // West-Berlin-Customs,https://www.tiktok.com/@westberlincustoms,21200,,dm,,B,P1,70,ag_verified,
-,,youtube,bonorum_official,Einfach Fred | Bonorum,https://www.youtube.com/@Bonorum_Official,22100,2813,youtube_about,,B,P2,69,ag_verified,
+,,youtube,bonorum_official,Einfach Fred | Bonorum,https://www.youtube.com/@Bonorum_Official,22100,2813,email,shop@bonorumcbd.de,B,P2,69,ag_verified,
 ,,youtube,laravanden,Lara Vanden,https://www.youtube.com/@laravanden,15300,1250,youtube_about,,B,P2,69,ag_verified,
 ,,youtube,r_sound,R_sound,https://www.youtube.com/@R_sound,22700,2744,youtube_about,,B,P2,69,ag_verified,
 ,,tiktok,awalkinberlin,awalkinberlin,https://www.tiktok.com/@awalkinberlin,22600,,dm,,B,P2,65,ag_verified,
@@ -214,7 +214,7 @@ bw,Biberach,youtube,dasverborgenedeutschland-v6j,Das Verborgene Deutschland,http
 bw,Biberach,youtube,dieeinfachheitimsein,die Einfachheit im Sein 🙏,https://www.youtube.com/@dieeinfachheitimsein,2350,2085,youtube_about,,A,P2,83,ag_verified,bw-biberach-lra;bw-heidenheim-lra;bw-ravensburg-lra
 bw,Biberach,youtube,renate_bruno_on_tour,Renate & Bruno on Tour,https://www.youtube.com/@renate_bruno_on_tour,2280,2163,youtube_about,,A,P2,83,ag_verified,bw-biberach-lra;bw-heidenheim-lra;bw-ravensburg-lra;by-neu-ulm-lra
 bw,Biberach,youtube,die.papastergious,die.papastergious,https://www.youtube.com/@die.papastergious,1110,931,youtube_about,,A,P2,79,ag_verified,bw-biberach-lra;bw-heidenheim-lra;bw-ravensburg-lra;by-neu-ulm-lra
-bw,Biberach,youtube,uulm,Universität Ulm,https://www.youtube.com/@uulm,2120,1151,youtube_about,,A,P2,79,ag_verified,bw-biberach-lra;bw-heidenheim-lra;bw-ravensburg-lra
+bw,Biberach,youtube,uulm,Universität Ulm,https://www.youtube.com/@uulm,2120,1151,email,uniulm@mastodon.social,A,P2,79,ag_verified,bw-biberach-lra;bw-heidenheim-lra;bw-ravensburg-lra
 bw,Biberach,youtube,wilfriedontour,Wilfried on Tour,https://www.youtube.com/@WilfriedonTour,2760,606,email,firefightersimba@t-online.de,A,P2,79,ag_verified,bw-biberach-lra;bw-main-tauber-kreis-lra;bw-heidenheim-lra;bw-ravensburg-lra;by-neu-ulm-lra;by-rhoen-grabfeld-lra;by-hassberge-lra;by-kitzingen-lra;by-fuerth-lra;by-main-spessart-lra
 bw,Biberach,tiktok,diebestenderstadt,DieBestenDerStadt,https://www.tiktok.com/@diebestenderstadt,9486,,dm,,A,P2,75,ag_verified,bw-biberach-lra;bw-heidenheim-lra;bw-ravensburg-lra
 bw,Biberach an der Riß,youtube,deutschlandjaeger-reiseblog,Deutschlandjäger - Dein Reiseblog über Deutschland,https://www.youtube.com/@deutschlandjaeger-reiseblog,2470,1570,youtube_about,,A,P2,83,ag_verified,bw-biberach-lra;bw-boeblingen-lra;bw-esslingen-lra
@@ -300,7 +300,7 @@ bw,Pforzheim,instagram,pfnext,Pforzheim Next (Lisa Dengler & Marc Hofmann),https
 bw,Ravensburg,instagram,angelinabuehler,Angelina Bühler,https://www.instagram.com/angelinabuehler/,3200,10000,instagram_dm,,A,P2,92,ag_verified,bw-ravensburg-lra
 bw,Reutlingen,tiktok,denoflex_,Denoflex,https://www.tiktok.com/@denoflex_,22000,,email,deniz.oezmen06@gmail.com,A,P2,75,ag_verified,bw-reutlingen-lra;bw-tuebingen-lra
 bw,Rottweil,instagram,timstoehr,Tim Stöhr,https://www.instagram.com/timstoehr/,2800,6000,instagram_dm,,A,P2,95,ag_verified,bw-rottweil-lra
-bw,Schwäbisch Gmünd,youtube,findthesilence,"Find the Silence - Camping, Wandern & Natur",https://www.youtube.com/@findthesilence,2150,472,youtube_about,,A,P2,79,ag_verified,bw-schwaebisch-gmuend-ast
+bw,Schwäbisch Gmünd,youtube,findthesilence,"Find the Silence - Camping, Wandern & Natur",https://www.youtube.com/@findthesilence,2150,472,email,info@find-the-silence.de,A,P2,79,ag_verified,bw-schwaebisch-gmuend-ast
 bw,Sigmaringen,youtube,mareiontour,MaRei on Tour,https://www.youtube.com/@mareiontour,2950,598,email,reinhard.bu@web.de,A,P2,79,ag_verified,bw-sigmaringen-lra;bw-tuttlingen-lra
 bw,Sigmaringen,youtube,stopauszeit,Stop Auszeit,https://www.youtube.com/@StopAuszeit,1680,229,youtube_about,,A,P2,79,ag_verified,bw-sigmaringen-lra
 bw,Sinsheim,youtube,semihfenman,Semih Fenman,https://www.youtube.com/@semihfenman,5280,1505,email,info@semihfenman.de,A,P2,83,ag_verified,bw-rhein-neckar-kreis-lra;bw-weinheim-ast;bw-wiesloch-ast
@@ -314,7 +314,7 @@ bw,Stuttgart,instagram,stuttgartfoodie,Maria (Stuttgart Food Stories),https://ww
 bw,Stuttgart,youtube,unterwegsmitjasmin,Jasmin Rasmussen,https://www.youtube.com/@unterwegsmitjasmin,11100,,youtube_about,,A,P2,75,ag_verified,bw-stuttgart-stadt;bw-stuttgart-bad-cannstatt-ast;bw-stuttgart-botnang-ast;bw-stuttgart-degerloch-ast;bw-stuttgart-feuerbach-ast;bw-stuttgart-hedelfingen-ast;bw-stuttgart-mitte-ast;bw-stuttgart-moehringen-ast;bw-stuttgart-muehlhausen-ast;bw-stuttgart-muenster-ast;bw-stuttgart-nord-ast;bw-stuttgart-obertuerkheim-ast;bw-stuttgart-ost-ast;bw-stuttgart-plieningen-ast;bw-stuttgart-sillenbuch-ast;bw-stuttgart-stammheim-ast;bw-stuttgart-sued-ast;bw-stuttgart-untertuerkheim-ast;bw-stuttgart-vaihingen-ast;bw-stuttgart-wangen-ast;bw-stuttgart-weilimdorf-ast;bw-stuttgart-west-ast;bw-stuttgart-zuffenhausen-ast;bw-heilbronn-stadt;bw-heilbronn-lra;bw-ulm-stadt;bw-alb-donau-kreis-lra;bw-ehingen-ast
 bw,Tauberbischofsheim,youtube,hugostravels,hugostravels,https://www.youtube.com/@hugostravels,7360,156,youtube_about,,A,P2,79,ag_verified,bw-main-tauber-kreis-lra;by-passau-lra;by-freyung-grafenau-lra;by-forchheim-lra;by-neuburg-schrobenhausen-lra;by-pfaffenhofen-ilm-lra;by-pocking-ast
 bw,Ulm,instagram,carorettich,Carolin Rettich,https://www.instagram.com/carorettich/,12500,51000,instagram_dm,,A,P2,95,ag_verified,bw-ulm-stadt;bw-alb-donau-kreis-lra
-bw,Ulm,youtube,oatmealmeanslove,Caro (Carolina Moghimian),https://www.youtube.com/@oatmealmeanslove,11000,12300,youtube_about,,A,P2,85,ag_verified,bw-ulm-stadt;bw-alb-donau-kreis-lra
+bw,Ulm,youtube,oatmealmeanslove,Caro (Carolina Moghimian),https://www.youtube.com/@oatmealmeanslove,11000,12300,email,oatmealmeanslove@gmail.com,A,P2,85,ag_verified,bw-ulm-stadt;bw-alb-donau-kreis-lra
 bw,Ulm,youtube,hoodbrothers1,Hoodbrothers,https://www.youtube.com/@Hoodbrothers1,1530,504,youtube_about,,A,P2,79,ag_verified,bw-ulm-stadt;bw-alb-donau-kreis-lra
 bw,Ulm,youtube,marzelioyt,Marzelio,https://www.youtube.com/@MarzelioYT,2320,273,email,marzeliobusiness@gmail.com,A,P2,79,ag_verified,bw-ulm-stadt;bw-alb-donau-kreis-lra
 bw,Ulm,instagram,ulmer_spickzettel,Ulmer Spickzettel (Mathias Eigl),https://www.instagram.com/ulmer_spickzettel/,24000,,email,eigl@ulm.me,A,P2,75,ag_verified,bw-ulm-stadt;bw-alb-donau-kreis-lra
@@ -387,7 +387,7 @@ by,Cham,tiktok,pitsflyingeye,Pit's flying Eye,https://www.tiktok.com/@pitsflying
 by,Coburg,tiktok,chasingaplate,chasingaplate,https://www.tiktok.com/@chasingaplate,1479,,dm,,B,P2,70,ag_verified,by-coburg-zv
 by,Coburg,tiktok,degaso_official,degaso,https://www.tiktok.com/@degaso_official,1825,,dm,,B,P2,70,ag_verified,by-coburg-zv
 by,Coburg,tiktok,moabitiseverywhere,jason bauer | mora B,https://www.tiktok.com/@moabitiseverywhere,31200,,dm,,B,P2,70,ag_verified,by-coburg-zv
-by,Dachau,youtube,bayerischeschloesserverwaltung,Bayerische Schlösserverwaltung,https://www.youtube.com/@BayerischeSchloesserverwaltung,2690,498,youtube_about,,A,P2,79,ag_verified,by-dachau-lra
+by,Dachau,youtube,bayerischeschloesserverwaltung,Bayerische Schlösserverwaltung,https://www.youtube.com/@BayerischeSchloesserverwaltung,2690,498,email,poststelle@bsv.bayern.de,A,P2,79,ag_verified,by-dachau-lra
 by,Dachau,youtube,dachaumemorial,Dachau Memorial,https://www.youtube.com/@DachauMemorial,2620,1184,email,info@kz-gedenkstaette-dachau.de,A,P2,79,ag_verified,by-dachau-lra
 by,Dachau,tiktok,dachaumemorial,dachaumemorial,https://www.tiktok.com/@dachaumemorial,5447,,dm,,A,P2,75,ag_verified,by-dachau-lra
 by,Dachau,tiktok,nead89,💗,https://www.tiktok.com/@nead89,1175,,dm,,B,P2,70,ag_verified,by-dachau-lra
@@ -422,7 +422,7 @@ by,Farchant,youtube,kimapadasfamilienportal,KiMaPa - Das Familienportal,https://
 by,Farchant,tiktok,marina_monaco_,Marina | Travel 🌍,https://www.tiktok.com/@marina_monaco_,22800,,dm,,A,P2,75,ag_verified,by-garmisch-partenkirchen-lra
 by,Farchant,tiktok,marina_monaco,Marina Mónaco,https://www.tiktok.com/@marina_monaco,1757,,dm,,B,P2,70,ag_verified,by-garmisch-partenkirchen-lra
 by,Forchheim,tiktok,martinundviola,Martin&Viola,https://www.tiktok.com/@martinundviola,12000,,dm,,A,P2,75,ag_verified,by-forchheim-lra
-by,Freising,youtube,hobbywandererchris,Hobbywanderer Chris,https://www.youtube.com/@HobbywandererChris,2670,343,youtube_about,,A,P2,79,ag_verified,by-freising-lra
+by,Freising,youtube,hobbywandererchris,Hobbywanderer Chris,https://www.youtube.com/@HobbywandererChris,2670,343,email,christian-siegler@web.de,A,P2,79,ag_verified,by-freising-lra
 by,Freising,tiktok,aoonthetraveller,Aoon The Traveller,https://www.tiktok.com/@aoonthetraveller,17500,,dm,,A,P2,75,ag_verified,by-freising-lra
 by,Freyung,youtube,grizzly2000,grizzly2000,https://www.youtube.com/@grizzly2000,1530,1459,email,stephangrysczyk@gmail.com,A,P2,79,ag_verified,by-freyung-grafenau-lra
 by,Fürstenfeldbruck,tiktok,danielaknipper,Danielaknipper,https://www.tiktok.com/@danielaknipper,7865,,dm,,A,P2,75,ag_verified,by-fuerstenfeldbruck-lra;by-fuerstenfeldbruck-bsz-ast
@@ -437,8 +437,8 @@ by,Gersthofen,tiktok,cinemanueltheoriginal,CINEMAnuel,https://www.tiktok.com/@ci
 by,Gersthofen,tiktok,dwlearngerman,Familia Marei Fan,https://www.tiktok.com/@dwlearngerman,2946,,dm,,A,P2,75,ag_verified,by-augsburg-lra
 by,Günzburg,youtube,bricksgowild,Bricks go WILD,https://www.youtube.com/@BricksgoWILD,13300,7125,email,bricksgowild@hotmail.com,A,P2,85,ag_verified,by-guenzburg-lra
 by,Günzburg,tiktok,reisevisionen,ReiseVisionen,https://www.tiktok.com/@reisevisionen,12300,,dm,,A,P2,75,ag_verified,by-guenzburg-lra
-by,Günzburg,tiktok,bricksgowild,Bricks go WILD,https://www.tiktok.com/@bricksgowild,1592,,dm,,B,P2,70,ag_verified,by-guenzburg-lra
-by,Hof,youtube,jenniferalkaphotography,Reiseblog Jennifer Alka Photography,https://www.youtube.com/@JenniferAlkaPhotography,2260,413,youtube_about,,A,P2,79,ag_verified,by-hof-stadt;by-neu-ulm-lra;by-rhoen-grabfeld-lra;by-hassberge-lra;by-kitzingen-lra;by-fuerth-lra;by-main-spessart-lra
+by,Günzburg,tiktok,bricksgowild,Bricks go WILD,https://www.tiktok.com/@bricksgowild,1592,,email,support@icuanuty.com,B,P2,70,ag_verified,by-guenzburg-lra
+by,Hof,youtube,jenniferalkaphotography,Reiseblog Jennifer Alka Photography,https://www.youtube.com/@JenniferAlkaPhotography,2260,413,email,info@tarifcheck.de,A,P2,79,ag_verified,by-hof-stadt;by-neu-ulm-lra;by-rhoen-grabfeld-lra;by-hassberge-lra;by-kitzingen-lra;by-fuerth-lra;by-main-spessart-lra
 by,Hof,tiktok,hofmaedl,hofmaedl,https://www.tiktok.com/@hofmaedl,21100,,dm,,A,P2,75,ag_verified,by-hof-stadt;by-hof-lra
 by,Hof,youtube,jonaskirmesfieber,Jonaskirmesfieber,https://www.youtube.com/@JonasKirmesFieber,5660,,email,jonaskirmesfieber@gmail.com,A,P2,75,ag_verified,by-hof-stadt
 by,Hof,tiktok,hofjeebel,Hof Jeebel,https://www.tiktok.com/@hofjeebel,1657,,dm,,B,P2,70,ag_verified,by-hof-stadt
@@ -548,7 +548,7 @@ by,München,tiktok,dominik.kaeppeler,Dominik Käppeler,https://www.tiktok.com/@d
 by,München,tiktok,wanderschoen,wanderschoen,https://www.tiktok.com/@wanderschoen,3270,,dm,,A,P2,75,ag_verified,by-muenchen-lra;by-oberallgaeu-lra
 by,München,tiktok,simplymunich,simplymunich,https://www.tiktok.com/@simplymunich,1302,,dm,,B,P2,70,ag_verified,by-muenchen-lra
 by,München,tiktok,traveljules,Traveljules,https://www.tiktok.com/@traveljules,1621,,dm,,B,P2,70,ag_verified,by-muenchen-lra
-by,Neu-Ulm,youtube,frankensein,FrankenSein,https://www.youtube.com/@FrankenSein,1240,314,youtube_about,,A,P2,79,ag_verified,by-neu-ulm-lra;by-forchheim-lra;by-weissenburg-gunzenhausen-lra;by-fuerth-lra
+by,Neu-Ulm,youtube,frankensein,FrankenSein,https://www.youtube.com/@FrankenSein,1240,314,email,info@frankensein.de,A,P2,79,ag_verified,by-neu-ulm-lra;by-forchheim-lra;by-weissenburg-gunzenhausen-lra;by-fuerth-lra
 by,Neuburg an der Donau,tiktok,nomadaamir,Aamir Abbas,https://www.tiktok.com/@nomadaamir,1065,,dm,,B,P2,70,ag_verified,by-neuburg-schrobenhausen-lra;by-regen-lra;by-schrobenhausen-ast
 by,Neumarkt in der Oberpfalz,youtube,reisetravel,Fähren und Reisen,https://www.youtube.com/@ReiseTravel,8190,2193,email,rene.falkner@outlook.com,A,P2,83,ag_verified,by-neumarkt-opf-lra;bw-crailsheim-ast
 by,Neumarkt in der Oberpfalz,youtube,themerkelsfamily,The Travel Vlog,https://www.youtube.com/@themerkelsfamily,9070,1248,youtube_about,,A,P2,79,ag_verified,by-neumarkt-opf-lra;by-wunsiedel-fichtelgebirge-lra
@@ -629,14 +629,14 @@ by,Weilheim i. OB,instagram,dominikgloebl,Dominik Glöbl,https://www.instagram.c
 by,Weilheim i. OB,instagram,hugobachmaier,Hugo Bachmaier,https://www.instagram.com/hugobachmaier,18327,89153,instagram_dm,,A,P2,89,ag_verified,by-weilheim-schongau-lra
 by,Weilheim i. OB,instagram,munichcorporategirl,pauli | munich corporate girl 👩🏽‍💻,https://www.instagram.com/munichcorporategirl,10587,16559,instagram_dm,,A,P2,89,ag_verified,by-weilheim-schongau-lra
 by,Weilheim i. OB,instagram,tobiasschmidphoto,Tobi | Fotograf & Videograf am Chiemsee,https://www.instagram.com/tobiasschmidphoto,14177,8298,instagram_dm,,A,P2,89,ag_verified,by-weilheim-schongau-lra
-by,Weilheim i. OB,youtube,twosoulsinneverland,Two Souls in Neverland,https://www.youtube.com/@TwoSoulsinNeverland,4030,7721,youtube_about,,A,P2,85,ag_verified,by-weilheim-schongau-lra;ni-harburg-kreis
+by,Weilheim i. OB,youtube,twosoulsinneverland,Two Souls in Neverland,https://www.youtube.com/@TwoSoulsinNeverland,4030,7721,email,hello@petrincouchette.com,A,P2,85,ag_verified,by-weilheim-schongau-lra;ni-harburg-kreis
 by,Weilheim i. OB,youtube,vereinsakte,Vereinsakte,https://www.youtube.com/@Vereinsakte,3800,47921,youtube_about,,A,P2,85,ag_verified,by-weilheim-schongau-lra;ni-nienburg-kreis;nw-euskirchen-kreis
 by,Weilheim i. OB,youtube,adambrothers1,Adam,https://www.youtube.com/@Adambrothers1,19900,2189,email,xisseadam@gmail.com,A,P2,83,ag_verified,by-weilheim-schongau-lra;he-hochtaunus-kreis;he-wetterau-kreis;he-bergstrasse-kreis;he-limburg-weilburg-kreis;he-rheingau-taunus-kreis
 by,Weilheim i. OB,youtube,bayernsbauern,BayernsBauern,https://www.youtube.com/@BayernsBauern,8510,342,email,kontakt@bayerischerbauernverband.de,A,P2,79,ag_verified,by-weilheim-schongau-lra;by-schongau-ast
 by,Weilheim i. OB,tiktok,jrk.wm.sog,Jugendrotkreuz WM-SOG,https://www.tiktok.com/@jrk.wm.sog,2090,,dm,,A,P2,75,ag_verified,by-weilheim-schongau-lra;by-schongau-ast
 by,Weißenburg i. Bay.,youtube,grossekreisstadtweissenburg,Große Kreisstadt Weißenburg i. Bay.,https://www.youtube.com/@GrosseKreisstadtWeissenburg,1970,912,email,rechtsbehelf@weissenburg.de,A,P2,79,ag_verified,by-weissenburg-gunzenhausen-lra
 by,Wunsiedel,youtube,markus_ebeling_reisen_natur,Markus Ebeling,https://www.youtube.com/@markus_ebeling_reisen_natur,2470,1927,youtube_about,,A,P2,83,ag_verified,by-wunsiedel-fichtelgebirge-lra;bw-bruchsal-ast
-by,Würzburg,youtube,wuerzburgfotos,wuerzburgfotos,https://www.youtube.com/@wuerzburgfotos,12800,4222,youtube_about,,A,P2,85,ag_verified,by-wuerzburg-stadt;by-wuerzburg-lra
+by,Würzburg,youtube,wuerzburgfotos,wuerzburgfotos,https://www.youtube.com/@wuerzburgfotos,12800,4222,email,info@wuerzburg-fotos.de,A,P2,85,ag_verified,by-wuerzburg-stadt;by-wuerzburg-lra
 by,Würzburg,tiktok,taylorr.braetz,Taylor Brätz,https://www.tiktok.com/@taylorr.braetz,11200,,email,taylor.braetz@gmail.com,A,P2,75,ag_verified,by-wuerzburg-stadt;by-wuerzburg-lra
 by,Zirndorf,instagram,julianpecher,Julian Pecher,https://www.instagram.com/julianpecher,2862,4116,instagram_dm,,A,P2,95,ag_verified,by-fuerth-lra
 by,Zirndorf,instagram,tobiasmohr29,Tobias Mohr,https://www.instagram.com/tobiasmohr29,17936,237942,instagram_dm,,A,P2,95,ag_verified,by-fuerth-lra
@@ -683,13 +683,13 @@ hb,Bremerhaven,youtube,on-the-road-germany,ON THE ROAD,https://www.youtube.com/@
 hb,Bremerhaven,tiktok,dunklewelt5,ELSAN 🇱🇧 | Life Coach,https://www.tiktok.com/@dunklewelt5,17600,,dm,,A,P2,75,ag_verified,hb-bremerhaven-stadt
 hb,Bremerhaven,tiktok,haubnergroup,haubnergroup.de,https://www.tiktok.com/@haubnergroup,4996,,dm,,A,P2,75,ag_verified,hb-bremerhaven-stadt
 he,Bad Hersfeld,youtube,osthessen-newsde,osthessen-news.de,https://www.youtube.com/@osthessen-newsde,19800,2253,youtube_about,,A,P2,83,ag_verified,he-hersfeld-rotenburg-kreis;he-fulda-kreis
-he,Bad Hersfeld,youtube,jochenpurschesrocknrailchannel,Jochen Pursche's Rock'n'Rail Channel,https://www.youtube.com/@jochenpurschesrocknrailchannel,13100,370,youtube_about,,A,P2,79,ag_verified,he-hersfeld-rotenburg-kreis;he-schwalm-eder-kreis;ni-luechow-dannenberg-kreis;nw-euskirchen-kreis
+he,Bad Hersfeld,youtube,jochenpurschesrocknrailchannel,Jochen Pursche's Rock'n'Rail Channel,https://www.youtube.com/@jochenpurschesrocknrailchannel,13100,370,email,booking@jaxhollow.com,A,P2,79,ag_verified,he-hersfeld-rotenburg-kreis;he-schwalm-eder-kreis;ni-luechow-dannenberg-kreis;nw-euskirchen-kreis
 he,Bad Hersfeld,youtube,pilot_marc,Marc Sommerfeld,https://www.youtube.com/@Pilot_Marc,1760,498,youtube_about,,A,P2,79,ag_verified,he-hersfeld-rotenburg-kreis;he-schwalm-eder-kreis;ni-rotenburg-wuemme-kreis;ni-bremervoerde-ast
 he,Bad Homburg v. d. Höhe,youtube,entdeckediewelt_,ENTDECKE DIE WELT,https://www.youtube.com/@entdeckediewelt_,2010,513,youtube_about,,A,P2,79,ag_verified,he-hochtaunus-kreis;he-wetterau-kreis;nw-euskirchen-kreis
 he,Bad Homburg v. d. Höhe,youtube,stadtwiesbaden,Landeshauptstadt Wiesbaden,https://www.youtube.com/@StadtWiesbaden,4070,499,youtube_about,,A,P2,79,ag_verified,he-hochtaunus-kreis;he-wetterau-kreis;he-bergstrasse-kreis;he-limburg-weilburg-kreis;he-rheingau-taunus-kreis
 he,Bad Homburg v. d. Höhe,youtube,walkingwithmaxi,Walking with Maxi 🎈,https://www.youtube.com/@Walkingwithmaxi,1130,460,youtube_about,,A,P2,79,ag_verified,he-hochtaunus-kreis;he-hersfeld-rotenburg-kreis;he-wetterau-kreis;he-offenbach-kreis;he-schwalm-eder-kreis
 he,Bad Schwalbach,youtube,jmshessen,JMSHessen,https://www.youtube.com/@JMSHessen,1160,3863,youtube_about,,A,P2,85,ag_verified,he-rheingau-taunus-kreis;he-main-taunus-kreis
-he,Bad Schwalbach,youtube,krombacher_de,Krombacher,https://www.youtube.com/@krombacher_de,17100,454196,youtube_about,,A,P2,85,ag_verified,he-rheingau-taunus-kreis
+he,Bad Schwalbach,youtube,krombacher_de,Krombacher,https://www.youtube.com/@krombacher_de,17100,454196,email,service@krombacher.de,A,P2,85,ag_verified,he-rheingau-taunus-kreis
 he,Bad Schwalbach,youtube,jetstream-lifestyle,Jetstream Lifestyle,https://www.youtube.com/@Jetstream-lifestyle,2680,580,youtube_about,,A,P2,79,ag_verified,he-rheingau-taunus-kreis;he-main-taunus-kreis;he-darmstadt-dieburg-kreis
 he,Biedenkopf,youtube,kallybalzer,kgbalzer,https://www.youtube.com/@kallybalzer,1350,209,youtube_about,,A,P2,79,ag_verified,he-biedenkopf-ast
 he,Biedenkopf,tiktok,hessencam,Hessencam,https://www.tiktok.com/@hessencam,4536,,dm,,A,P2,75,ag_verified,he-biedenkopf-ast
@@ -748,7 +748,7 @@ he,Hofheim am Taunus,youtube,benslittlebigworld,BensLittleBigWorld,https://www.y
 he,Hofheim am Taunus,tiktok,benslittlebigworld,Benslittlebigworld,https://www.tiktok.com/@benslittlebigworld,3468,,email,ben-management@theretailagency.de,A,P2,75,ag_verified,he-main-taunus-kreis
 he,Hofheim am Taunus,tiktok,hb.media112,hb.media,https://www.tiktok.com/@hb.media112,8918,,dm,,A,P2,75,ag_verified,he-main-taunus-kreis;he-darmstadt-dieburg-kreis
 he,Homberg (Efze),youtube,eder-dampfradiode,Eder-Dampfradio,https://www.youtube.com/@Eder-dampfradioDe,1630,325,youtube_about,,A,P2,79,ag_verified,he-schwalm-eder-kreis;he-frankenberg-ast
-he,Homberg (Efze),youtube,rhombergrr,Rhomberg Reisen GmbH,https://www.youtube.com/@rhombergRR,1700,999,youtube_about,,A,P2,79,ag_verified,he-schwalm-eder-kreis
+he,Homberg (Efze),youtube,rhombergrr,Rhomberg Reisen GmbH,https://www.youtube.com/@rhombergRR,1700,999,email,reisen@rhomberg-reisen.com,A,P2,79,ag_verified,he-schwalm-eder-kreis
 he,Kassel,instagram,ob.mjchael,Michael Obodozie ✰,https://www.instagram.com/ob.mjchael,7157,81351,instagram_dm,,A,P2,95,ag_verified,he-kassel-stadt;he-kassel-kreis
 he,Kassel,instagram,youngpato,𝐏𝐀𝐓𝐎,https://www.instagram.com/youngpato,2794,4592,instagram_dm,,A,P2,95,ag_verified,he-kassel-stadt;he-kassel-kreis
 he,Kassel,instagram,zoka_ofc,ZOKA,https://www.instagram.com/zoka_ofc,4896,14307,instagram_dm,,A,P2,95,ag_verified,he-kassel-stadt;he-kassel-kreis
@@ -777,7 +777,7 @@ he,Lauterbach,youtube,sylviaundfalkunterwegsineuropa,Sylvia und Falk - unterwegs
 he,Lauterbach,tiktok,meetyourmaster.de,meetyourmaster.de,https://www.tiktok.com/@meetyourmaster.de,39700,,dm,,B,P2,70,ag_verified,he-vogelsberg-kreis
 he,Lauterbach,tiktok,vicky.lauterbach,Viktoria Lauterbach,https://www.tiktok.com/@vicky.lauterbach,1595,,dm,,B,P2,70,ag_verified,he-vogelsberg-kreis
 he,Limburg a. d. Lahn,youtube,bidfilmproduktion,bid Filmproduktion,https://www.youtube.com/@bidFilmproduktion,1490,877,email,info@bid-filmproduktion.de,A,P2,79,ag_verified,he-limburg-weilburg-kreis;rp-altenkirchen-kreis
-he,Linsengericht,youtube,damalsinfrankfurt,Damals in Frankfurt,https://www.youtube.com/@damalsinfrankfurt,2180,199,youtube_about,,A,P2,79,ag_verified,he-linsengericht-ast
+he,Linsengericht,youtube,damalsinfrankfurt,Damals in Frankfurt,https://www.youtube.com/@damalsinfrankfurt,2180,199,email,vertrieb@societaets-verlag.de,A,P2,79,ag_verified,he-linsengericht-ast
 he,Linsengericht,tiktok,damalsinfrankfurt,damalsinfrankfurt,https://www.tiktok.com/@damalsinfrankfurt,9374,,dm,,A,P2,75,ag_verified,he-linsengericht-ast
 he,Marburg,youtube,berber_eats,Berber Eats,https://www.youtube.com/@Berber_Eats,2670,1469,youtube_about,,A,P2,79,ag_verified,he-marburg-biedenkopf-kreis
 he,Marburg,youtube,universitaetmarburg,Universität Marburg,https://www.youtube.com/@UniversitaetMarburg,5610,235,email,info@uni-marburg.de,A,P2,79,ag_verified,he-marburg-biedenkopf-kreis
@@ -859,7 +859,7 @@ mv,Greifswald,tiktok,4pommern_tv,4pommern_tv,https://www.tiktok.com/@4pommern_tv
 mv,Greifswald,tiktok,reingufotos,Reinhard  Schulz,https://www.tiktok.com/@reingufotos,5242,,dm,,A,P2,75,ag_verified,mv-vorpommern-greifswald-lk;mv-greifswald-stadt-ast;mv-seenplatte-lk;mv-neubrandenburg-stadt-ast;mv-demmin-ast
 mv,Grevesmühlen,youtube,grevesmuehlentv,Grevesmühlen TV ... Stadtfernsehen,https://www.youtube.com/@GrevesmuehlenTV,1140,795,email,info@grevesmuehlen-tv.de,A,P2,79,ag_verified,mv-nordwestmecklenburg-lk
 mv,Grevesmühlen,youtube,nwmecklenburgde,NW Mecklenburg | Wismar & Region,https://www.youtube.com/@nwmecklenburgde,1130,1011,email,post@nw-mecklenburg.de,A,P2,79,ag_verified,mv-nordwestmecklenburg-lk;mv-wismar-stadt-ast
-mv,Grevesmühlen,tiktok,nwmecklenburgde,nw-mecklenburg.de,https://www.tiktok.com/@nwmecklenburgde,6370,,dm,,A,P2,75,ag_verified,mv-nordwestmecklenburg-lk;mv-wismar-stadt-ast
+mv,Grevesmühlen,tiktok,nwmecklenburgde,nw-mecklenburg.de,https://www.tiktok.com/@nwmecklenburgde,6370,,email,post@nw-mecklenburg.de,A,P2,75,ag_verified,mv-nordwestmecklenburg-lk;mv-wismar-stadt-ast
 mv,Güstrow,youtube,guestrowtv,GüstrowTV,https://www.youtube.com/@GuestrowTv,5430,209,youtube_about,,A,P2,79,ag_verified,mv-rostock-lk
 mv,Neubrandenburg,youtube,verkehrsmagazin,Straßenbekanntschaften - Das Verkehrsmagazin,https://www.youtube.com/@Verkehrsmagazin,3530,2021,email,dasverkehrsmagazin@justmail.de,A,P2,83,ag_verified,mv-seenplatte-lk;mv-neubrandenburg-stadt-ast
 mv,Neubrandenburg,youtube,neueins-nb,neueins Regionalfernsehen,https://www.youtube.com/@neueins-nb,4170,312,email,info@neueins.tv,A,P2,79,ag_verified,mv-seenplatte-lk;mv-neubrandenburg-stadt-ast;mv-demmin-ast
@@ -894,7 +894,7 @@ mv,Waren,youtube,themeparkguidede,Theme-Park-Guide.de,https://www.youtube.com/@T
 mv,Waren,tiktok,charterschulz,Charter-Schulz.de Hausboote,https://www.tiktok.com/@charterschulz,9222,,dm,,A,P2,75,ag_verified,mv-waren-ast
 mv,Waren,tiktok,2onthego,2onthego (Gaby & Hélio),https://www.tiktok.com/@2onthego,1800,,dm,,B,P2,70,ag_verified,mv-waren-ast
 mv,Wismar,youtube,wismartv,Wismar TV,https://www.youtube.com/@wismartv,5080,442,youtube_about,,A,P2,79,ag_verified,mv-wismar-stadt-ast
-mv,Wismar,tiktok,foto_reuter,📸 Jörg,https://www.tiktok.com/@foto_reuter,3333,,dm,,A,P2,75,ag_verified,mv-wismar-stadt-ast
+mv,Wismar,tiktok,foto_reuter,📸 Jörg,https://www.tiktok.com/@foto_reuter,3333,,email,info@foto-reuter.de,A,P2,75,ag_verified,mv-wismar-stadt-ast
 ni,Aurich,youtube,aurichtv,AURICH.TV,https://www.youtube.com/@AURICHTV,18300,2968,youtube_about,,A,P2,83,ag_verified,ni-aurich-kreis
 ni,Aurich,youtube,ausflugsziele2022,"Travel Vlog, 200 Places & More",https://www.youtube.com/@Ausflugsziele2022,1600,263,email,claus.wolfgramm@neue-dateien.de,A,P2,79,ag_verified,ni-aurich-kreis;nw-mettmann-kreis
 ni,Aurich,youtube,gam8lestudios,𝑮𝒂𝑴8𝑳𝒆𝑺𝒕𝒖𝒅𝒊𝒐𝒔™ - Patrick Wittmann,https://www.youtube.com/@gam8lestudios,4220,697,email,gam8lestudios@gmail.com,A,P2,79,ag_verified,ni-aurich-kreis
@@ -910,7 +910,7 @@ ni,Celle,youtube,mytravelbf,MY Travel BF,https://www.youtube.com/@MYTravelBF,117
 ni,Celle,tiktok,meristarss,@Meristarss,https://www.tiktok.com/@meristarss,2641,,dm,,A,P2,75,ag_verified,ni-celle-kreis
 ni,Celle,tiktok,mytravelbf,Mike and Becca,https://www.tiktok.com/@mytravelbf,1096,,dm,,B,P2,70,ag_verified,ni-celle-kreis;ni-hannover-stadt;ni-hannover-region;ni-hannover-region-servicecenter-ast;ni-hildesheim-kreis;ni-heidekreis-kreis
 ni,Cloppenburg,youtube,1raumwohnung,einraumwohnung,https://www.youtube.com/@1raumwohnung,9200,1521,email,mail@einraumwohnung.eu,A,P2,83,ag_verified,ni-cloppenburg-kreis
-ni,Cuxhaven,youtube,cuxhavenerleben,Cuxhaven Erleben: Astrid-Marie Machalitza,https://www.youtube.com/@CuxhavenErleben,1840,292,youtube_about,,A,P2,79,ag_verified,ni-cuxhaven-kreis
+ni,Cuxhaven,youtube,cuxhavenerleben,Cuxhaven Erleben: Astrid-Marie Machalitza,https://www.youtube.com/@CuxhavenErleben,1840,292,email,info@machalitza.de,A,P2,79,ag_verified,ni-cuxhaven-kreis
 ni,Cuxhaven,youtube,speedysfahrradkanal25669,Speedy ́s Fahrradkanal,https://www.youtube.com/@speedysfahrradkanal25669,2280,1218,youtube_about,,A,P2,79,ag_verified,ni-cuxhaven-kreis;ni-goettingen-stadt;ni-goettingen-kreis;ni-hameln-pyrmont-kreis;ni-helmstedt-kreis;ni-hildesheim-kreis;ni-holzminden-kreis
 ni,Cuxhaven,tiktok,realachtziger,RealAchtziger,https://www.tiktok.com/@realachtziger,17600,,email,realachtziger@web.de,A,P2,75,ag_verified,ni-cuxhaven-kreis
 ni,Cuxhaven,tiktok,reise_ferdi,Reise Ferdi,https://www.tiktok.com/@reise_ferdi,48600,,dm,,B,P2,70,ag_verified,ni-cuxhaven-kreis
@@ -925,7 +925,7 @@ ni,Diepholz,tiktok,sascharuehl,Stöpsel & Mausi on Tour🛺💨,https://www.tikt
 ni,Emden,youtube,amseehafen,amSeehafen,https://www.youtube.com/@amSeehafen,17000,252,youtube_about,,A,P2,79,ag_verified,ni-emden-stadt
 ni,Emden,youtube,ebikemicha,eBike Micha,https://www.youtube.com/@eBikeMicha,1910,1453,email,ebikemicha@web.de,A,P2,79,ag_verified,ni-emden-stadt;rp-ludwigshafen-stadt
 ni,Emden,youtube,fascination_travel_worldwide,Fascination Travel Worldwide,https://www.youtube.com/@fascination_travel_worldwide,1930,413,email,info@tierischeblicke-fotografie.de,A,P2,79,ag_verified,ni-emden-stadt
-ni,Emden,youtube,kevintst2,kevini44,https://www.youtube.com/@kevintst2,13300,834,youtube_about,,A,P2,79,ag_verified,ni-emden-stadt
+ni,Emden,youtube,kevintst2,kevini44,https://www.youtube.com/@kevintst2,13300,834,email,kevini44.business@gmail.com,A,P2,79,ag_verified,ni-emden-stadt
 ni,Emden,tiktok,testfriese,Testfriese,https://www.tiktok.com/@testfriese,1662,,dm,,B,P2,70,ag_verified,ni-emden-stadt
 ni,Emsland,youtube,adventurearea-01,Adventure Area,https://www.youtube.com/@Adventurearea-01,7780,7252,email,die.adventure.area@gmail.com,A,P2,85,ag_verified,ni-emsland-kreis
 ni,Emsland,tiktok,hobby_buddies,Hobby Buddies,https://www.tiktok.com/@hobby_buddies,1049,,dm,,B,P2,70,ag_verified,ni-emsland-kreis
@@ -982,7 +982,7 @@ ni,Oldenburg,instagram,lisamariestt,lisa marie,https://www.instagram.com/lisamar
 ni,Oldenburg,instagram,morlin.vest,Morlin ⭐️,https://www.instagram.com/morlin.vest,2239,,instagram_dm,,A,P2,79,ag_verified,ni-oldenburg-stadt
 ni,Oldenburg,instagram,jana_schoon,Jana Schoon,https://www.instagram.com/jana_schoon,1877,,instagram_dm,,A,P2,77,ag_verified,ni-oldenburg-stadt
 ni,Oldenburg,instagram,josefoldenburg,Josef Sch….,https://www.instagram.com/josefoldenburg,1709,,instagram_dm,,B,P2,74,ag_verified,ni-oldenburg-stadt
-ni,Osnabrück,youtube,teammohrosnabrueck,Team Mohr GmbH,https://www.youtube.com/@TeamMohrOsnabrueck,1010,3857,youtube_about,,A,P2,85,ag_verified,ni-osnabrueck-kreis
+ni,Osnabrück,youtube,teammohrosnabrueck,Team Mohr GmbH,https://www.youtube.com/@TeamMohrOsnabrueck,1010,3857,email,centrum@teammohr.de,A,P2,85,ag_verified,ni-osnabrueck-kreis
 ni,Osnabrück,youtube,vfl1899tv,VfL Osnabrück,https://www.youtube.com/@vfl1899tv,16300,6940,email,info@vfl.de,A,P2,85,ag_verified,ni-osnabrueck-kreis
 ni,Osnabrück,youtube,epwalktour,EP WALK IN TOUR 4K,https://www.youtube.com/@EPWALKTOUR,1690,347,youtube_about,,A,P2,79,ag_verified,ni-osnabrueck-stadt
 ni,Osnabrück,youtube,followmecyclingtv,FollowMe CyclingTV,https://www.youtube.com/@followmecyclingtv,1110,319,youtube_about,,A,P2,79,ag_verified,ni-osnabrueck-stadt
@@ -1029,10 +1029,10 @@ ni,Wilhelmshaven,tiktok,karinaswelttv,Karinas Welt,https://www.tiktok.com/@karin
 ni,Wilhelmshaven,tiktok,matthias_hornung,Matze,https://www.tiktok.com/@matthias_hornung,10000,,dm,,A,P2,75,ag_verified,ni-wilhelmshaven-stadt
 ni,Winsen (Luhe),youtube,tiefergrund,Tiefer Grund,https://www.youtube.com/@TieferGrund,3500,1050,youtube_about,,A,P2,79,ag_verified,ni-harburg-kreis;ni-nienburg-kreis
 ni,Winsen (Luhe),tiktok,borisde__,borisde__,https://www.tiktok.com/@borisde__,3473,,dm,,A,P2,75,ag_verified,ni-harburg-kreis
-ni,Wittmund,youtube,karinaswelttv,Karinas Welt,https://www.youtube.com/@karinaswelttv,2810,4280,youtube_about,,A,P2,85,ag_verified,ni-wittmund-kreis;ni-friesland-kreis
+ni,Wittmund,youtube,karinaswelttv,Karinas Welt,https://www.youtube.com/@karinaswelttv,2810,4280,email,karinaschultze@gmx.de,A,P2,85,ag_verified,ni-wittmund-kreis;ni-friesland-kreis
 ni,Wittmund,tiktok,berlikm,MarkusBerlik,https://www.tiktok.com/@berlikm,1842,,dm,,B,P2,70,ag_verified,ni-wittmund-kreis
 ni,Wolfenbüttel,youtube,immocentrum,immocentrum,https://www.youtube.com/@immocentrum,4400,791,youtube_about,,A,P2,79,ag_verified,ni-wolfenbuettel-kreis
-ni,Wolfenbüttel,youtube,vantertainment,VANTERTAINMENT®,https://www.youtube.com/@VANTERTAINMENT,12900,1440,youtube_about,,A,P2,79,ag_verified,ni-wolfenbuettel-kreis;ni-goslar-kreis
+ni,Wolfenbüttel,youtube,vantertainment,VANTERTAINMENT®,https://www.youtube.com/@VANTERTAINMENT,12900,1440,email,info@vantertainment.de,A,P2,79,ag_verified,ni-wolfenbuettel-kreis;ni-goslar-kreis
 ni,Wolfenbüttel,tiktok,nicoles_nagelwelt,nicoles_nagelwelt,https://www.tiktok.com/@nicoles_nagelwelt,1088,,dm,,B,P2,70,ag_verified,ni-wolfenbuettel-kreis
 ni,Wolfsburg,tiktok,flowwolfwob,FLOW WOLF goes & du bist dabei,https://www.tiktok.com/@flowwolfwob,1151,,dm,,B,P2,70,ag_verified,ni-wolfsburg-stadt
 nw,Arnsberg,youtube,nicetrip18,nice TRIP,https://www.youtube.com/@nicetrip18,4430,443,email,support@ahacreator.com,A,P2,79,ag_verified,nw-arnsberg-ast
@@ -1040,7 +1040,7 @@ nw,Arnsberg,tiktok,hjsmotorsport,hjsmotorsport,https://www.tiktok.com/@hjsmotors
 nw,Bergheim,youtube,funfairthomas,FunFairThomas,https://www.youtube.com/@FunFairThomas,2470,286,email,funfairthomas@outlook.com,A,P2,79,ag_verified,nw-rhein-erft-kreis;nw-soest-kreis
 nw,Bergheim,tiktok,kirmesmarkus,kirmesmarkus,https://www.tiktok.com/@kirmesmarkus,1474,,dm,,B,P2,70,ag_verified,nw-rhein-erft-kreis
 nw,Bergisch Gladbach,youtube,konstantinhilbert,Konstantin Hilbert,https://www.youtube.com/@KonstantinHilbert,7350,21918,email,management@konstantinhilbert.de,A,P2,85,ag_verified,nw-rheinisch-bergischer-kreis
-nw,Bergisch Gladbach,youtube,staedteimroentgenblick,Städte im Röntgenblick,https://www.youtube.com/@staedteimroentgenblick,1600,12636,youtube_about,,A,P2,85,ag_verified,nw-rheinisch-bergischer-kreis
+nw,Bergisch Gladbach,youtube,staedteimroentgenblick,Städte im Röntgenblick,https://www.youtube.com/@staedteimroentgenblick,1600,12636,email,staedte@visionworldstudio.com,A,P2,85,ag_verified,nw-rheinisch-bergischer-kreis
 nw,Bergisch Gladbach,youtube,freizeit_und_parks,Freizeit und Parks,https://www.youtube.com/@Freizeit_und_Parks,1050,322,youtube_about,,A,P2,79,ag_verified,nw-rheinisch-bergischer-kreis;sh-stormarn-kreis;sh-herzogtum-lauenburg-kreis
 nw,Bergisch Gladbach,youtube,juleshermi,Jules Hermi,https://www.youtube.com/@JulesHermi,10100,282,email,juliahermes@hotmail.de,A,P2,79,ag_verified,nw-rheinisch-bergischer-kreis
 nw,Bergisch Gladbach,tiktok,fankultur_torgranate,Fankultur,https://www.tiktok.com/@fankultur_torgranate,3608,,dm,,A,P2,75,ag_verified,nw-rheinisch-bergischer-kreis
@@ -1123,14 +1123,14 @@ nw,Borken,youtube,annaundollireisen,Anna und Olli reisen,https://www.youtube.com
 nw,Borken,youtube,bueshii,bueshii,https://www.youtube.com/@bueshii,1050,1355,youtube_about,,A,P2,79,ag_verified,nw-borken-kreis;nw-rhein-sieg-kreis
 nw,Borken,youtube,larssch%c3%a4ferkanalyoutuber,LarsSchäfer,https://www.youtube.com/@LarsSch%C3%A4ferKanalYouTuber,2060,183,youtube_about,,A,P2,79,ag_verified,nw-borken-kreis
 nw,Borken,tiktok,thejungtales,The Jung Tales,https://www.tiktok.com/@thejungtales,2023,,dm,,A,P2,75,ag_verified,nw-borken-kreis
-nw,Bottrop,youtube,hombiswelt,Hombis Welt,https://www.youtube.com/@HombisWelt,2530,3146,youtube_about,,A,P2,83,ag_verified,nw-bottrop-stadt
+nw,Bottrop,youtube,hombiswelt,Hombis Welt,https://www.youtube.com/@HombisWelt,2530,3146,email,kontakt@hombis-welt.de,A,P2,83,ag_verified,nw-bottrop-stadt
 nw,Bottrop,youtube,princeluidog,Lui dog life,https://www.youtube.com/@PrinceLuidog,5690,821,youtube_about,,A,P2,79,ag_verified,nw-bottrop-stadt
 nw,Bottrop,youtube,samarchaudharych,Samar Chaudhary,https://www.youtube.com/@SamarChaudharyCH,2460,299,youtube_about,,A,P2,79,ag_verified,nw-bottrop-stadt
 nw,Bottrop,tiktok,bigmeatlove,Bigmeatlove,https://www.tiktok.com/@bigmeatlove,3306,,dm,,A,P2,75,ag_verified,nw-bottrop-stadt;nw-essen-stadt;nw-oberhausen-stadt
 nw,Bottrop,tiktok,twitchalpay1246,Alpay1246,https://www.tiktok.com/@twitchalpay1246,1225,,dm,,B,P2,70,ag_verified,nw-bottrop-stadt
 nw,Brilon,youtube,deichselfieber,Deichselfieber,https://www.youtube.com/@deichselfieber,3280,18779,youtube_about,,A,P2,85,ag_verified,nw-brilon-ast
 nw,Brilon,youtube,lzfilm,LZFILM,https://www.youtube.com/@LZFILM,3140,802,youtube_about,,A,P2,79,ag_verified,nw-brilon-ast
-nw,Detmold,youtube,meindetmold,mein detmold | der Stadtpodcast,https://www.youtube.com/@meindetmold,7690,4716,youtube_about,,A,P2,85,ag_verified,nw-lippe-kreis
+nw,Detmold,youtube,meindetmold,mein detmold | der Stadtpodcast,https://www.youtube.com/@meindetmold,7690,4716,email,hallo@meindetmold-podcast.de,A,P2,85,ag_verified,nw-lippe-kreis
 nw,Detmold,youtube,yukosanonline,MarkMagNatur🍃,https://www.youtube.com/@YukoSanOnline,10100,2126,youtube_about,,A,P2,83,ag_verified,nw-lippe-kreis
 nw,Detmold,tiktok,juliuszmusic,Juliusz,https://www.tiktok.com/@juliuszmusic,2103,,dm,,A,P2,75,ag_verified,nw-lippe-kreis
 nw,Detmold,tiktok,iirriinnaa29,🤍iirriinnaa29🤍,https://www.tiktok.com/@iirriinnaa29,26300,,dm,,B,P2,70,ag_verified,nw-lippe-kreis
@@ -1311,7 +1311,7 @@ nw,Höxter,youtube,bandtravel-essen,"Brandtravel Wohnmobile ""Wir sind Urlaub"""
 nw,Höxter,youtube,loisvonberge,Lois von Berge,https://www.youtube.com/@LoisvonBerge,3220,1196,youtube_about,,A,P2,79,ag_verified,nw-hoexter-kreis;sh-pinneberg-kreis;sh-rendsburg-eckernfoerde-kreis
 nw,Höxter,youtube,stadtfuehrungde,StadtfuehrungDE,https://www.youtube.com/@StadtfuehrungDE,3860,166,email,info@stadtfuehrung.de,A,P2,79,ag_verified,nw-hoexter-kreis;rp-westerwald-kreis;sl-saarpfalz-kreis;by-alzenau-ast
 nw,Höxter,tiktok,jetteundfloris,Jette & Floris,https://www.tiktok.com/@jetteundfloris,31600,,email,jetteundfloris@markenkinder.com,B,P2,70,ag_verified,nw-hoexter-kreis
-nw,Iserlohn,youtube,ebike-rainer,eBike-Rainer,https://www.youtube.com/@eBike-Rainer,4410,356,youtube_about,,A,P2,79,ag_verified,nw-iserlohn-ast
+nw,Iserlohn,youtube,ebike-rainer,eBike-Rainer,https://www.youtube.com/@eBike-Rainer,4410,356,email,info@ratinger.me,A,P2,79,ag_verified,nw-iserlohn-ast
 nw,Iserlohn,youtube,mickyonline-yt123,mickyonline,https://www.youtube.com/@mickyonline-yt123,9180,439,youtube_about,,A,P2,79,ag_verified,nw-iserlohn-ast
 nw,Iserlohn,tiktok,niclen_family,NicLen Family,https://www.tiktok.com/@niclen_family,2127,,dm,,A,P2,75,ag_verified,nw-iserlohn-ast
 nw,Kirchlengern,youtube,arsalanasher6729,Wonder World Drive,https://www.youtube.com/@arsalanasher6729,4750,513,youtube_about,,A,P2,79,ag_verified,nw-herford-kreis
@@ -1365,7 +1365,7 @@ nw,Meckenheim,tiktok,traveller.james,James Haskins | Travel,https://www.tiktok.c
 nw,Meckenheim,tiktok,coffeewithmel,coffeewithmel,https://www.tiktok.com/@coffeewithmel,1551,,dm,,B,P2,70,ag_verified,nw-meckenheim-ast
 nw,Meckenheim,tiktok,travellerjames,travellerjames,https://www.tiktok.com/@travellerjames,1585,,dm,,B,P2,70,ag_verified,nw-meckenheim-ast;sn-niesky-ast
 nw,Meschede,youtube,alexandragehtraus,Alexandra geht raus,https://www.youtube.com/@alexandragehtraus,1620,1500,email,alexandragehtraus@yahoo.com,A,P2,83,ag_verified,nw-hochsauerland-kreis
-nw,Meschede,youtube,sauerlandverzeichnis,Sauerlandverzeichnis,https://www.youtube.com/@Sauerlandverzeichnis,1480,535,youtube_about,,A,P2,79,ag_verified,nw-hochsauerland-kreis;nw-olpe-kreis
+nw,Meschede,youtube,sauerlandverzeichnis,Sauerlandverzeichnis,https://www.youtube.com/@Sauerlandverzeichnis,1480,535,email,datenschutz@mettlerweb.de,A,P2,79,ag_verified,nw-hochsauerland-kreis;nw-olpe-kreis
 nw,Mettmann,youtube,derneandertaler,Der Neandertaler,https://www.youtube.com/@DerNeandertaler,3230,661,youtube_about,,A,P2,79,ag_verified,nw-mettmann-kreis
 nw,Minden,youtube,mindenaz%c3%89lelmiszerekr%c5%91l,Minden Az Élelmiszerekről,https://www.youtube.com/@MindenAz%C3%89lelmiszerekr%C5%91l,11400,30237,youtube_about,,A,P2,85,ag_verified,nw-minden-luebbecke-kreis
 nw,Minden,tiktok,foodguidechannel,Food Guide,https://www.tiktok.com/@foodguidechannel,15700,,dm,,A,P2,75,ag_verified,nw-minden-luebbecke-kreis
@@ -1378,7 +1378,7 @@ nw,Mönchengladbach,tiktok,pacgo23,PacGo23,https://www.tiktok.com/@pacgo23,6755,
 nw,Mülheim an der Ruhr,instagram,trummii,Gina 💕,https://www.instagram.com/trummii,2376,6216,instagram_dm,,A,P2,95,ag_verified,nw-muelheim-ruhr-stadt
 nw,Mülheim an der Ruhr,instagram,sawa_visagista,Sabrina Wakula Make up & Hair Artist,https://www.instagram.com/sawa_visagista,1510,5853,instagram_dm,,A,P2,90,ag_verified,nw-muelheim-ruhr-stadt
 nw,Mülheim an der Ruhr,instagram,ilja_chu,ilja_chu,https://www.instagram.com/ilja_chu,1740,2717,instagram_dm,,A,P2,88,ag_verified,nw-muelheim-ruhr-stadt
-nw,Mülheim an der Ruhr,youtube,baustatiktutorialshrw,Baustatik Tutorials - Hochschule Ruhr West,https://www.youtube.com/@BaustatikTutorialsHRW,2950,5439,youtube_about,,A,P2,85,ag_verified,nw-muelheim-ruhr-stadt
+nw,Mülheim an der Ruhr,youtube,baustatiktutorialshrw,Baustatik Tutorials - Hochschule Ruhr West,https://www.youtube.com/@BaustatikTutorialsHRW,2950,5439,email,pia.beyazdemir@hs-ruhrwest.de,A,P2,85,ag_verified,nw-muelheim-ruhr-stadt
 nw,Mülheim an der Ruhr,tiktok,taru2u,Taru,https://www.tiktok.com/@taru2u,11800,,email,kontakt@taru-media.com,A,P2,75,ag_verified,nw-muelheim-ruhr-stadt
 nw,Mülheim an der Ruhr,tiktok,tief.im.westen,Tief im Westen,https://www.tiktok.com/@tief.im.westen,2000,,dm,,A,P2,75,ag_verified,nw-muelheim-ruhr-stadt
 nw,Münster,youtube,fraenzlundvero,Fränzl und Vero,https://www.youtube.com/@fraenzlundvero,1450,1622,youtube_about,,A,P2,83,ag_verified,nw-muenster-stadt
@@ -1502,7 +1502,7 @@ nw,Würselen,tiktok,diemckinneys,DieMcKinneys,https://www.tiktok.com/@diemckinne
 nw,Würselen,tiktok,grueneregionaachen,Grüne Region Aachen💚,https://www.tiktok.com/@grueneregionaachen,1577,,dm,,B,P2,70,ag_verified,nw-aachen-staedteregion
 nw,Würselen,tiktok,parksandfunfair,parksandfunfair,https://www.tiktok.com/@parksandfunfair,1637,,dm,,B,P2,70,ag_verified,nw-aachen-staedteregion
 nw,Würselen,tiktok,truepassiontravel,Sylvia & Christian,https://www.tiktok.com/@truepassiontravel,28400,,email,truepassion2024@gmail.com,B,P2,70,ag_verified,nw-aachen-staedteregion
-rp,Alzey,tiktok,famdefoc,FamDeFoc,https://www.tiktok.com/@famdefoc,2772,,dm,,A,P2,75,ag_verified,rp-alzey-worms-kreis
+rp,Alzey,tiktok,famdefoc,FamDeFoc,https://www.tiktok.com/@famdefoc,2772,,email,info@famdefoc.de,A,P2,75,ag_verified,rp-alzey-worms-kreis
 rp,Alzey,tiktok,friendly88,♕ 𝑭𝑹𝑰𝑬𝑵𝑫𝑳𝒀 ♕,https://www.tiktok.com/@friendly88,2461,,dm,,A,P2,75,ag_verified,rp-alzey-worms-kreis
 rp,Andernach,youtube,wanderblog,Thomas Ross - WanderBlog,https://www.youtube.com/@WanderBlog,4910,1271,youtube_about,,A,P2,79,ag_verified,rp-andernach-stadt
 rp,Andernach,tiktok,wanderblog_,WanderBlog,https://www.tiktok.com/@wanderblog_,25800,,dm,,B,P2,70,ag_verified,rp-andernach-stadt
@@ -1513,11 +1513,11 @@ rp,Bad Ems,youtube,annikalorscheid,Annikas Entdeckerkiste - Annika Lorscheid,htt
 rp,Bad Kreuznach,youtube,wirsinddiereise,Simon Friedrich,https://www.youtube.com/@wirsinddiereise,2610,266,youtube_about,,A,P2,79,ag_verified,rp-bad-kreuznach-stadt;rp-bad-kreuznach-kreis;rp-bitburg-pruem-kreis;rp-cochem-zell-kreis
 rp,Bad Kreuznach,tiktok,ardonikx,ardonikx,https://www.tiktok.com/@ardonikx,4256,,dm,,A,P2,75,ag_verified,rp-bad-kreuznach-stadt;rp-bad-kreuznach-kreis;rp-mainz-bingen-kreis
 rp,Bad Kreuznach,tiktok,favoritedubmaster,Mistergoodcooking,https://www.tiktok.com/@favoritedubmaster,1635,,dm,,B,P2,70,ag_verified,rp-bad-kreuznach-stadt;rp-bad-kreuznach-kreis
-rp,Bad Neuenahr-Ahrweiler,youtube,womotraum,WomoTraum - Chris und Sylvia,https://www.youtube.com/@WomoTraum,12500,2403,youtube_about,,A,P2,83,ag_verified,rp-ahrweiler-kreis;rp-bitburg-pruem-kreis;sh-rendsburg-eckernfoerde-kreis
+rp,Bad Neuenahr-Ahrweiler,youtube,womotraum,WomoTraum - Chris und Sylvia,https://www.youtube.com/@WomoTraum,12500,2403,email,info@chris-und-sylvia-womotraum.de,A,P2,83,ag_verified,rp-ahrweiler-kreis;rp-bitburg-pruem-kreis;sh-rendsburg-eckernfoerde-kreis
 rp,Bad Neuenahr-Ahrweiler,youtube,aloisscheuer6780,Alois Scheuer,https://www.youtube.com/@aloisscheuer6780,1390,136,youtube_about,,A,P2,79,ag_verified,rp-ahrweiler-kreis
 rp,Bad Neuenahr-Ahrweiler,youtube,okmainz,OKTV Mainz,https://www.youtube.com/@OKMAINZ,6960,130,email,datenschutz-oktv@medienanstalt-rlp.de,A,P2,79,ag_verified,rp-ahrweiler-kreis;rp-bitburg-pruem-kreis;rp-westerwald-kreis
 rp,Bad Neuenahr-Ahrweiler,youtube,truepassiontravel,TruePassionTravel,https://www.youtube.com/@truepassiontravel,11000,1047,email,abc@xyz.com,A,P2,79,ag_verified,rp-ahrweiler-kreis
-rp,Bad Neuenahr-Ahrweiler,youtube,unitrier,Uni Trier,https://www.youtube.com/@UniTrier,14700,176,youtube_about,,A,P2,79,ag_verified,rp-ahrweiler-kreis;rp-bitburg-pruem-kreis;sl-saarpfalz-kreis
+rp,Bad Neuenahr-Ahrweiler,youtube,unitrier,Uni Trier,https://www.youtube.com/@UniTrier,14700,176,email,kommunikation@uni-trier.de,A,P2,79,ag_verified,rp-ahrweiler-kreis;rp-bitburg-pruem-kreis;sl-saarpfalz-kreis
 rp,Bingen am Rhein,youtube,bvmainz,BV Mainz - Alles rund ums Bowling in Deutschland!,https://www.youtube.com/@BVMainz,1970,658,email,hallo@interix-systeme.de,A,P2,79,ag_verified,rp-mainz-bingen-kreis
 rp,Birkenfeld,tiktok,sagenhafter.harz,Sagenhafter Harz,https://www.tiktok.com/@sagenhafter.harz,9695,,dm,,A,P2,75,ag_verified,rp-birkenfeld-kreis
 rp,Bitburg,youtube,offenerkanalbitburge.v.-4713,Offener Kanal Bitburg e.V. -,https://www.youtube.com/@offenerkanalbitburge.v.-4713,2020,301,youtube_about,,A,P2,79,ag_verified,rp-bitburg-pruem-kreis
@@ -1528,7 +1528,7 @@ rp,Frankenthal,youtube,kirmesfanrheinlandpfalz,KirmesFanRheinlandPfalz,https://w
 rp,Frankenthal,youtube,luitv.,LuiTV,https://www.youtube.com/@LuiTV.,1470,628,email,kontakt@fugemedia.com,A,P2,79,ag_verified,rp-frankenthal-stadt
 rp,Frankenthal,tiktok,_luitv_,LuiTV,https://www.tiktok.com/@_luitv_,2595,,tiktok_dm,,A,P2,75,ag_verified,rp-frankenthal-stadt
 rp,Frankenthal (Pfalz),youtube,khuongnguyenxuan1801,Deutsche Territorien,https://www.youtube.com/@khuongnguyenxuan1801,3600,1746,youtube_about,,A,P2,83,ag_verified,rp-frankenthal-stadt;st-anhalt-bitterfeld-kreis
-rp,Frankenthal (Pfalz),youtube,oberpfalz_adventures,Oberpfalz Adventures,https://www.youtube.com/@oberpfalz_adventures,1190,338,youtube_about,,A,P2,79,ag_verified,rp-frankenthal-stadt;by-nuernberger-land-lra
+rp,Frankenthal (Pfalz),youtube,oberpfalz_adventures,Oberpfalz Adventures,https://www.youtube.com/@oberpfalz_adventures,1190,338,email,info@stefan-pfann.de,A,P2,79,ag_verified,rp-frankenthal-stadt;by-nuernberger-land-lra
 rp,Germersheim,youtube,rheinneckartv,nummer eins,https://www.youtube.com/@rheinneckarTV,5420,296,email,info@mrn-news.de,A,P2,79,ag_verified,rp-germersheim-kreis
 rp,Germersheim,tiktok,amaanvlogs1,Amaan🇳🇱,https://www.tiktok.com/@amaanvlogs1,1943,,dm,,B,P2,70,ag_verified,rp-germersheim-kreis
 rp,Idar-Oberstein,youtube,kirnsulzbach8046,Kirnsulzbach,https://www.youtube.com/@kirnsulzbach8046,1320,426,youtube_about,,A,P2,79,ag_verified,rp-idar-oberstein-stadt
@@ -1553,7 +1553,7 @@ rp,Koblenz,tiktok,prima.dina,PrimaDina,https://www.tiktok.com/@prima.dina,4468,,
 rp,Kusel,youtube,objektiv-magazin,objektiv,https://www.youtube.com/@objektiv-magazin,2770,185,youtube_about,,A,P2,79,ag_verified,rp-kusel-kreis;rp-ahrweiler-kreis;rp-westerwald-kreis;rp-suedwestpfalz-kreis
 rp,Landau in der Pfalz,youtube,katpromedia,Unser Heimatkanal,https://www.youtube.com/@KatProMedia,2320,248,youtube_about,,A,P2,79,ag_verified,rp-landau-stadt
 rp,Landau in der Pfalz,tiktok,esandmatth,Es and Matth,https://www.tiktok.com/@esandmatth,1020,,dm,,B,P2,70,ag_verified,rp-landau-stadt
-rp,Landau in der Pfalz,tiktok,maboimmobilien,maboimmobilien,https://www.tiktok.com/@maboimmobilien,1251,,dm,,B,P2,70,ag_verified,rp-landau-stadt
+rp,Landau in der Pfalz,tiktok,maboimmobilien,maboimmobilien,https://www.tiktok.com/@maboimmobilien,1251,,email,mb@mabohaus.de,B,P2,70,ag_verified,rp-landau-stadt
 rp,Landau in der Pfalz,tiktok,rosa87lie,Rosa87lie,https://www.tiktok.com/@rosa87lie,1232,,dm,,B,P2,70,ag_verified,rp-landau-stadt
 rp,Ludwigshafen am Rhein,youtube,stadtludwigshafen,StadtLudwigshafen,https://www.youtube.com/@StadtLudwigshafen,2650,1648,youtube_about,,A,P2,83,ag_verified,rp-ludwigshafen-stadt
 rp,Ludwigshafen am Rhein,youtube,thewalkinggimbal,The Walking Gimbal,https://www.youtube.com/@TheWalkingGimbal,2990,2825,youtube_about,,A,P2,83,ag_verified,rp-ludwigshafen-stadt;rp-pirmasens-stadt;rp-suedwestpfalz-kreis;rp-zweibruecken-stadt
@@ -1590,17 +1590,17 @@ rp,Pirmasens,youtube,carly4711,Karl-Heinz Wingerter,https://www.youtube.com/@car
 rp,Pirmasens,youtube,dennismohr_foto.reisen,Dennis Mohr - Fotografie & Reisen,https://www.youtube.com/@DennisMohr_Foto.Reisen,2050,,youtube_about,,A,P2,75,ag_verified,rp-pirmasens-stadt;rp-neustadt-stadt
 rp,Pirmasens,tiktok,djel1as,djel1as,https://www.tiktok.com/@djel1as,49900,,email,kontakt@djel1as.de,B,P2,70,ag_verified,rp-pirmasens-stadt;rp-landau-stadt
 rp,Schifferstadt,youtube,anmarou,ANMAROU Camper-Reportagen,https://www.youtube.com/@Anmarou,1670,760,email,martin.rouette@icloud.com,A,P2,79,ag_verified,rp-rhein-pfalz-kreis;rp-rhein-hunsrueck-kreis;rp-rhein-lahn-kreis;rp-lahnstein-stadt
-rp,Schifferstadt,youtube,familiebubu,Familie BuBu,https://www.youtube.com/@familiebubu,1050,231,youtube_about,,A,P2,79,ag_verified,rp-rhein-pfalz-kreis;rp-mayen-stadt;rp-neuwied-stadt;rp-neuwied-kreis;rp-andernach-stadt;rp-suedliche-weinstrasse-kreis
+rp,Schifferstadt,youtube,familiebubu,Familie BuBu,https://www.youtube.com/@familiebubu,1050,231,email,youtube@sebastian-burkart.de,A,P2,79,ag_verified,rp-rhein-pfalz-kreis;rp-mayen-stadt;rp-neuwied-stadt;rp-neuwied-kreis;rp-andernach-stadt;rp-suedliche-weinstrasse-kreis
 rp,Schifferstadt,youtube,geheimnisdeutschland-z7o,Geheimnis Deutschland,https://www.youtube.com/@GeheimnisDeutschland-z7o,3900,348,youtube_about,,A,P2,79,ag_verified,rp-rhein-pfalz-kreis;rp-rhein-hunsrueck-kreis;rp-rhein-lahn-kreis;rp-lahnstein-stadt;sh-dithmarschen-kreis
 rp,Schifferstadt,youtube,heinzklinkertz6676,Heinz Klinkertz,https://www.youtube.com/@heinzklinkertz6676,1950,1224,email,hklinkertz@googlemail.com,A,P2,79,ag_verified,rp-rhein-pfalz-kreis;rp-rhein-hunsrueck-kreis;rp-altenkirchen-kreis;rp-rhein-lahn-kreis;rp-lahnstein-stadt
 rp,Schifferstadt,tiktok,nightlifegeneration,nightlifegeneration,https://www.tiktok.com/@nightlifegeneration,5101,,dm,,A,P2,75,ag_verified,rp-rhein-pfalz-kreis;rp-rhein-hunsrueck-kreis;rp-rhein-lahn-kreis;rp-lahnstein-stadt
 rp,Simmern/Hunsrück,youtube,dereifelbomber,Der Eifelbomber,https://www.youtube.com/@DerEifelbomber,14800,1691,email,bargmartin@yahoo.de,A,P2,83,ag_verified,rp-rhein-hunsrueck-kreis
 rp,Simmern/Hunsrück,tiktok,germania.magna,germania_magna,https://www.tiktok.com/@germania.magna,18600,,dm,,A,P2,75,ag_verified,rp-rhein-hunsrueck-kreis
-rp,Speyer,youtube,der-weinliebhaber,Stefan Griess,https://www.youtube.com/@der-weinliebhaber,13000,9925,youtube_about,,A,P2,85,ag_verified,rp-speyer-stadt
+rp,Speyer,youtube,der-weinliebhaber,Stefan Griess,https://www.youtube.com/@der-weinliebhaber,13000,9925,email,stefan.griess@gmx.de,A,P2,85,ag_verified,rp-speyer-stadt
 rp,Speyer,youtube,diepueffchens,die PÜFFCHENS,https://www.youtube.com/@diePUEFFCHENS,7070,5571,youtube_about,,A,P2,85,ag_verified,rp-speyer-stadt;rp-kaiserslautern-stadt
 rp,Speyer,youtube,museensinsheimspeyer,Technik Museen Sinsheim Speyer,https://www.youtube.com/@MuseenSinsheimSpeyer,16700,1561,email,info@technik-museum.de,A,P2,83,ag_verified,rp-speyer-stadt
 rp,Speyer,youtube,expatlifetv9344,ExpatLifeTV,https://www.youtube.com/@expatlifetv9344,1000,1023,youtube_about,,A,P2,79,ag_verified,rp-speyer-stadt
-rp,Speyer,youtube,steffi_andree,Happy Travelling,https://www.youtube.com/@Steffi_Andree,1850,482,youtube_about,,A,P2,79,ag_verified,rp-speyer-stadt;rp-worms-stadt
+rp,Speyer,youtube,steffi_andree,Happy Travelling,https://www.youtube.com/@Steffi_Andree,1850,482,email,info.eu@lifeplus.com,A,P2,79,ag_verified,rp-speyer-stadt;rp-worms-stadt
 rp,Speyer,tiktok,fressmoppel,Fressmoppel,https://www.tiktok.com/@fressmoppel,2375,,dm,,A,P2,75,ag_verified,rp-speyer-stadt
 rp,Trier,youtube,daheimunterwegs,Daheim & Unterwegs,https://www.youtube.com/@DaheimUnterwegs,2430,323,email,daheim_unterwegs@web.de,A,P2,79,ag_verified,rp-trier-stadt;rp-trier-saarburg-kreis;rp-vulkaneifel-kreis
 rp,Trier,youtube,genussmanufakturtrier,Genuss Manufaktur Trier,https://www.youtube.com/@GenussmanufakturTrier,1910,619,youtube_about,,A,P2,79,ag_verified,rp-trier-stadt
@@ -1617,7 +1617,7 @@ rp,Zweibrücken,youtube,gregorswelt,Gregors Welt,https://www.youtube.com/@Gregor
 rp,Zweibrücken,youtube,leighdi_like,Leighdi Like,https://www.youtube.com/@Leighdi_like,3080,,youtube_about,,A,P2,75,ag_verified,rp-zweibruecken-stadt
 rp,Zweibrücken,youtube,winnistravels,WinnisTravels,https://www.youtube.com/@WinnisTravels,14800,,youtube_about,,A,P2,75,ag_verified,rp-zweibruecken-stadt
 rp,Zweibrücken,tiktok,winnistravels,WinnisTravels,https://www.tiktok.com/@winnistravels,2977,,tiktok_dm,,A,P2,75,ag_verified,rp-zweibruecken-stadt
-sh,Bad Oldesloe,youtube,moinmoinkiel,moinmoinkiel,https://www.youtube.com/@moinmoinkiel,3580,622,youtube_about,,A,P2,79,ag_verified,sh-stormarn-kreis
+sh,Bad Oldesloe,youtube,moinmoinkiel,moinmoinkiel,https://www.youtube.com/@moinmoinkiel,3580,622,email,info@moinmoinkiel.de,A,P2,79,ag_verified,sh-stormarn-kreis
 sh,Bad Oldesloe,youtube,walkingcatmom,Vanessa unterwegs,https://www.youtube.com/@walkingcatmom,1440,916,youtube_about,,A,P2,79,ag_verified,sh-stormarn-kreis;sh-ostholstein-kreis
 sh,Bad Segeberg,youtube,bisdennejenne1307,Bis denne👋 Jenne,https://www.youtube.com/@bisdennejenne1307,1200,467,email,bisdennejenne@web.de,A,P2,79,ag_verified,sh-segeberg-kreis;sh-rendsburg-eckernfoerde-kreis
 sh,Bad Segeberg,youtube,emilyasargsyan88,Emilya Vlog,https://www.youtube.com/@emilyasargsyan88,1840,1226,youtube_about,,A,P2,79,ag_verified,sh-segeberg-kreis
@@ -1626,7 +1626,7 @@ sh,Dithmarschen,tiktok,ridereview,RideReview,https://www.tiktok.com/@ridereview,
 sh,Elmenhorst,youtube,andreelmenhorst,André Elmenhorst,https://www.youtube.com/@AndreElmenhorst,4200,1673,youtube_about,,A,P2,83,ag_verified,sh-herzogtum-lauenburg-kreis
 sh,Elmenhorst,youtube,unterwegsimnorden1,Unterwegs im Norden,https://www.youtube.com/@unterwegsimnorden1,2570,794,youtube_about,,A,P2,79,ag_verified,sh-herzogtum-lauenburg-kreis
 sh,Elmshorn,youtube,einsatzfahrtenkiel,EinsatzfahrtenKiel,https://www.youtube.com/@einsatzfahrtenkiel,1160,1673,youtube_about,,A,P2,83,ag_verified,sh-pinneberg-kreis;sh-rendsburg-eckernfoerde-kreis
-sh,Elmshorn,youtube,elmshorndamals532,Elmshorn damals,https://www.youtube.com/@elmshorndamals532,1120,1173,youtube_about,,A,P2,79,ag_verified,sh-pinneberg-kreis
+sh,Elmshorn,youtube,elmshorndamals532,Elmshorn damals,https://www.youtube.com/@elmshorndamals532,1120,1173,email,oeffentlichkeitsarbeit@elmshorn.de,A,P2,79,ag_verified,sh-pinneberg-kreis
 sh,Elmshorn,youtube,flexxenrandomplaces,Flexxen 🎥🌍 散歩,https://www.youtube.com/@FlexxenRandomPlaces,1530,214,youtube_about,,A,P2,79,ag_verified,sh-pinneberg-kreis
 sh,Elmshorn,tiktok,earthwalkingtours,Earth Walking Tours,https://www.tiktok.com/@earthwalkingtours,1215,,dm,,B,P2,70,ag_verified,sh-pinneberg-kreis;sh-rendsburg-eckernfoerde-kreis
 sh,Eutin,youtube,modernbiking,Modern Biking,https://www.youtube.com/@modernbiking,1060,836,youtube_about,,A,P2,79,ag_verified,sh-ostholstein-kreis;th-altenburger-land-kreis;th-weimarer-land-kreis
@@ -1676,7 +1676,7 @@ sh,Schleswig,tiktok,reisender007,Reisender,https://www.tiktok.com/@reisender007,
 sl,Homburg,youtube,gabelundkompass,GabelundKompass,https://www.youtube.com/@GabelundKompass,1540,2490,youtube_about,,A,P2,83,ag_verified,sl-saarpfalz-kreis
 sl,Homburg,youtube,rhodasalvacion1977,Rhoda Salvacion,https://www.youtube.com/@RhodaSalvacion1977,7640,2371,youtube_about,,A,P2,83,ag_verified,sl-saarpfalz-kreis;sl-merzig-wadern-lra;sl-neunkirchen-lk;sl-saarlouis-lk;sn-leipzig-kreis
 sl,Merzig,youtube,lifeofmaik,LifeofMaik,https://www.youtube.com/@LifeofMaik,1940,1366,youtube_about,,A,P2,79,ag_verified,sl-merzig-wadern-lra;sl-neunkirchen-lk;sl-saarlouis-lk
-sl,Merzig,youtube,verbraucherzentralesaarland,Verbraucherzentrale Saarland,https://www.youtube.com/@verbraucherzentralesaarland,9730,468,youtube_about,,A,P2,79,ag_verified,sl-merzig-wadern-lra;sl-neunkirchen-lk;sl-saarlouis-lk
+sl,Merzig,youtube,verbraucherzentralesaarland,Verbraucherzentrale Saarland,https://www.youtube.com/@verbraucherzentralesaarland,9730,468,email,vz-saar@vz-saar.de,A,P2,79,ag_verified,sl-merzig-wadern-lra;sl-neunkirchen-lk;sl-saarlouis-lk
 sl,Merzig,tiktok,brina.explores,Brina und Igor,https://www.tiktok.com/@brina.explores,16600,,dm,,A,P2,75,ag_verified,sl-merzig-wadern-lra;sl-neunkirchen-lk;sl-saarlouis-lk
 sl,Saarbrücken,youtube,elischebatv,ElischebaTV,https://www.youtube.com/@ElischebaTV,4790,1287,email,info@elischeba.de,A,P2,79,ag_verified,sl-saarbruecken-ordnungsamt;sl-merzig-wadern-lra;sl-neunkirchen-lk;sl-saarlouis-lk;sl-st-wendel-lk
 sl,Saarbrücken,youtube,rumchacha444,Rumchacha,https://www.youtube.com/@rumchacha444,1560,1100,youtube_about,,A,P2,79,ag_verified,sl-saarbruecken-ordnungsamt;sl-merzig-wadern-lra;sl-neunkirchen-lk;sl-saarlouis-lk;sl-st-wendel-lk
@@ -1688,7 +1688,7 @@ sn,Annaberg-Buchholz,youtube,asatrudark,AsatrU dark,https://www.youtube.com/@Asa
 sn,Annaberg-Buchholz,youtube,camperhagen,camperhagen,https://www.youtube.com/@camperhagen,1540,730,email,camperhagen@web.de,A,P2,79,ag_verified,sn-erzgebirge-kreis;th-wartburgkreis-kreis
 sn,Annaberg-Buchholz,youtube,deutschlandschoenesdeutschland,Deutschland schönes Deutschland,https://www.youtube.com/@deutschlandschoenesdeutschland,1370,1399,youtube_about,,A,P2,79,ag_verified,sn-erzgebirge-kreis;sn-leipzig-kreis;th-altenburger-land-kreis;th-weimarer-land-kreis;th-saale-orla-kreis
 sn,Annaberg-Buchholz,youtube,erzgebirge.gedachtgemacht,Erzgebirge - Gedacht. Gemacht.,https://www.youtube.com/@erzgebirge.gedachtgemacht,2470,1176,email,kontakt@erzgebirge-gedachtgemacht.de,A,P2,79,ag_verified,sn-erzgebirge-kreis
-sn,Annaberg-Buchholz,youtube,karinundbenniunterwegs,Karin und Benni unterwegs,https://www.youtube.com/@karinundbenniunterwegs,1010,1448,youtube_about,,A,P2,79,ag_verified,sn-erzgebirge-kreis
+sn,Annaberg-Buchholz,youtube,karinundbenniunterwegs,Karin und Benni unterwegs,https://www.youtube.com/@karinundbenniunterwegs,1010,1448,email,hello@duschbrocken.de,A,P2,79,ag_verified,sn-erzgebirge-kreis
 sn,Annaberg-Buchholz,youtube,sogehtsaechsisch,So geht sächsisch.,https://www.youtube.com/@sogehtsaechsisch,11700,730,email,info@sk.sachsen.de,A,P2,79,ag_verified,sn-erzgebirge-kreis;th-altenburger-land-kreis;th-weimarer-land-kreis
 sn,Annaberg-Buchholz,youtube,walkyou4k,WalkYou,https://www.youtube.com/@walkyou4k,1640,200,youtube_about,,A,P2,79,ag_verified,sn-erzgebirge-kreis;sn-zwickau-kreis
 sn,Annaberg-Buchholz,tiktok,frauschulle,FrauSchulle,https://www.tiktok.com/@frauschulle,1913,,dm,,B,P2,70,ag_verified,sn-erzgebirge-kreis;sn-leipzig-kreis
@@ -1697,7 +1697,7 @@ sn,Annaberg-Buchholz,tiktok,yorkiekimiunterwegs,YORKIE KIMI 🐶 Unterwegs 🐾,
 sn,Bautzen,youtube,oberlandtvfrankdoebblitz9156,Oberland TV Frank Doebblitz,https://www.youtube.com/@oberlandtvfrankdoebblitz9156,2680,413,youtube_about,,A,P2,79,ag_verified,sn-bautzen-kreis;sn-bautzen-ast
 sn,Bautzen,youtube,sachsenfernsehen.lausitz,Sachsen Fernsehen Lausitz,https://www.youtube.com/@sachsenfernsehen.lausitz,2010,287,youtube_about,,A,P2,79,ag_verified,sn-bautzen-kreis;sn-bautzen-ast;sn-goerlitz-kreis;sn-hoyerswerda-ast;sn-kamenz-ast;sn-zittau-ast
 sn,Bautzen,tiktok,topfguckertv,Topfgucker-TV,https://www.tiktok.com/@topfguckertv,3455,,dm,,A,P2,75,ag_verified,sn-bautzen-kreis;sn-bautzen-ast;sn-sso-kreis
-sn,Borna,youtube,annikataute,Annika Taute,https://www.youtube.com/@AnnikaTaute,12800,19042,youtube_about,,A,P2,85,ag_verified,sn-leipzig-kreis
+sn,Borna,youtube,annikataute,Annika Taute,https://www.youtube.com/@AnnikaTaute,12800,19042,email,info@stiftung-ssb.de,A,P2,85,ag_verified,sn-leipzig-kreis
 sn,Borna,youtube,meramocamper,"Meramos Camperblog-Kochen, Camping & Leben",https://www.youtube.com/@meramocamper,1280,693,email,melanieseitz1@t-online.de,A,P2,79,ag_verified,sn-leipzig-kreis;st-mansfeld-suedharz-kreis;st-eisleben-ast
 sn,Chemnitz,instagram,_fra_nc_es_,Frances,https://www.instagram.com/_fra_nc_es_,6524,5692,instagram_dm,,A,P2,95,ag_verified,sn-chemnitz-stadt
 sn,Chemnitz,instagram,j.dawg_aka_jb,Johann Bonitz,https://www.instagram.com/j.dawg_aka_jb,9477,200872,instagram_dm,,A,P2,95,ag_verified,sn-chemnitz-stadt
@@ -1715,7 +1715,7 @@ sn,Chemnitz,instagram,audi_all_black,Marcel,https://www.instagram.com/audi_all_b
 sn,Chemnitz,instagram,nathalie_inked,Nathalie Eloquent,https://www.instagram.com/nathalie_inked,5950,,instagram_dm,,A,P2,85,ag_verified,sn-chemnitz-stadt
 sn,Chemnitz,instagram,angi_0907,Angelique Mix,https://www.instagram.com/angi_0907,10676,,instagram_dm,,A,P2,82,ag_verified,sn-chemnitz-stadt
 sn,Chemnitz,instagram,alles_gold_was_glaenzt,Laura Dähn • Interior Design,https://www.instagram.com/alles_gold_was_glaenzt,11195,,instagram_dm,,A,P2,79,ag_verified,sn-chemnitz-stadt
-sn,Chemnitz,youtube,freistaatsachsen,FreistaatSachsen,https://www.youtube.com/@FreistaatSachsen,9400,249,youtube_about,,A,P2,79,ag_verified,sn-chemnitz-stadt;sn-dresden-stadt;sn-leipzig-stadt;sn-zittau-ast
+sn,Chemnitz,youtube,freistaatsachsen,FreistaatSachsen,https://www.youtube.com/@FreistaatSachsen,9400,249,email,info@sk.sachsen.de,A,P2,79,ag_verified,sn-chemnitz-stadt;sn-dresden-stadt;sn-leipzig-stadt;sn-zittau-ast
 sn,Chemnitz,youtube,hinreisend_ausflugstipps,#hinREISEND,https://www.youtube.com/@hinREISEND_Ausflugstipps,9070,1389,email,publikumsservice@mdr.de,A,P2,79,ag_verified,sn-chemnitz-stadt;sn-dresden-stadt;sn-leipzig-stadt;sn-bautzen-kreis;sn-bautzen-ast;sn-meissen-kreis
 sn,Chemnitz,youtube,wandernmitherz,Wandern mit Herz,https://www.youtube.com/@WandernmitHerz,5340,1180,youtube_about,,A,P2,79,ag_verified,sn-chemnitz-stadt;sn-zittau-ast
 sn,Chemnitz,instagram,wellmann_fotografie,Sascha Wellmann,https://www.instagram.com/wellmann_fotografie,22121,,instagram_dm,,A,P2,79,ag_verified,sn-chemnitz-stadt
@@ -1829,7 +1829,7 @@ st,Hansestadt Stendal,tiktok,okstendal,🍾𝓈𝓉ℯ𝓃𝒹𝒶𝓁⚜️,htt
 st,Köthen (Anhalt),youtube,fotozeit_anhalt,Fotozeit Anhalt,https://www.youtube.com/@Fotozeit_Anhalt,7630,1383,email,kontakt@fotozeit-anhalt.de,A,P2,79,ag_verified,st-anhalt-bitterfeld-kreis
 st,Köthen (Anhalt),tiktok,genussfinder_sa,genussfinder_sachsen_anhalt,https://www.tiktok.com/@genussfinder_sa,4795,,dm,,A,P2,75,ag_verified,st-anhalt-bitterfeld-kreis
 st,Köthen (Anhalt),tiktok,jaxbecks,JBX Creatives,https://www.tiktok.com/@jaxbecks,7867,,dm,,A,P2,75,ag_verified,st-anhalt-bitterfeld-kreis;st-burgenlandkreis-kreis
-st,Lutherstadt Wittenberg,youtube,fh-filmundfoto,Frank Hellwig   -  FH Film und Foto - Freie Presse,https://www.youtube.com/@Fh-filmundfoto,3470,540,youtube_about,,A,P2,79,ag_verified,st-wittenberg-kreis
+st,Lutherstadt Wittenberg,youtube,fh-filmundfoto,Frank Hellwig   -  FH Film und Foto - Freie Presse,https://www.youtube.com/@Fh-filmundfoto,3470,540,email,fh-filmundfoto@t-online.de,A,P2,79,ag_verified,st-wittenberg-kreis
 st,Lutherstadt Wittenberg,youtube,videoformer,videoformer,https://www.youtube.com/@videoformer,15500,341,youtube_about,,A,P2,79,ag_verified,st-wittenberg-kreis;st-stendal-kreis
 st,Magdeburg,instagram,1965_clubfans_nordharz,1965 Clubfans Nordharz,https://www.instagram.com/1965_clubfans_nordharz,12782,23381,instagram_dm,,A,P2,95,ag_verified,st-magdeburg-stadt
 st,Magdeburg,instagram,alexander_brunst_,Alexander Brunst,https://www.instagram.com/alexander_brunst_,10726,8499,instagram_dm,,A,P2,95,ag_verified,st-magdeburg-stadt
@@ -1854,18 +1854,18 @@ st,Magdeburg,youtube,kompaktmedia,KOMPAKT Media - machwerk Magdeburg,https://www
 st,Magdeburg,instagram,emiabell,È Mia Bell | Life · Style · Haltung,https://www.instagram.com/emiabell,7165,1321,instagram_dm,,A,P2,81,ag_verified,st-magdeburg-stadt
 st,Magdeburg,youtube,julientv9044,JulienTV,https://www.youtube.com/@julientv9044,3310,1311,youtube_about,,A,P2,79,ag_verified,st-magdeburg-stadt
 st,Magdeburg,tiktok,t4liebeheike,@CaddyLoveHeike,https://www.tiktok.com/@t4liebeheike,1228,,dm,,B,P2,70,ag_verified,st-magdeburg-stadt
-st,Merseburg,youtube,landesmuseum_halle,Landesmuseum für Vorgeschichte Halle,https://www.youtube.com/@Landesmuseum_Halle,14400,9848,youtube_about,,A,P2,85,ag_verified,st-saalekreis-kreis;st-salzlandkreis-kreis;st-wittenberg-kreis;st-mansfeld-suedharz-kreis;th-saale-holzland-kreis;th-saale-orla-kreis
-st,Merseburg,youtube,reiselandsachsenanhalt,Reiseland Sachsen-Anhalt,https://www.youtube.com/@ReiselandSachsenAnhalt,1170,69857,youtube_about,,A,P2,85,ag_verified,st-saalekreis-kreis;st-salzlandkreis-kreis;st-boerde-kreis;st-wittenberg-kreis;st-mansfeld-suedharz-kreis;th-saale-holzland-kreis;th-saale-orla-kreis
+st,Merseburg,youtube,landesmuseum_halle,Landesmuseum für Vorgeschichte Halle,https://www.youtube.com/@Landesmuseum_Halle,14400,9848,email,info@landesmuseum-vorgeschichte.de,A,P2,85,ag_verified,st-saalekreis-kreis;st-salzlandkreis-kreis;st-wittenberg-kreis;st-mansfeld-suedharz-kreis;th-saale-holzland-kreis;th-saale-orla-kreis
+st,Merseburg,youtube,reiselandsachsenanhalt,Reiseland Sachsen-Anhalt,https://www.youtube.com/@ReiselandSachsenAnhalt,1170,69857,email,tourismus@img-sachsen-anhalt.de,A,P2,85,ag_verified,st-saalekreis-kreis;st-salzlandkreis-kreis;st-boerde-kreis;st-wittenberg-kreis;st-mansfeld-suedharz-kreis;th-saale-holzland-kreis;th-saale-orla-kreis
 st,Merseburg,youtube,der_wilde_ossi,der_wilde_ossi,https://www.youtube.com/@der_wilde_ossi,4640,2608,youtube_about,,A,P2,83,ag_verified,st-saalekreis-kreis;st-salzlandkreis-kreis;st-wittenberg-kreis;st-mansfeld-suedharz-kreis;th-saale-holzland-kreis;th-saale-orla-kreis
-st,Merseburg,youtube,julennix,Julennix,https://www.youtube.com/@Julennix,1780,214,youtube_about,,A,P2,79,ag_verified,st-saalekreis-kreis;st-salzlandkreis-kreis;st-wittenberg-kreis;st-mansfeld-suedharz-kreis;th-greiz-kreis;th-saalfeld-rudolstadt-kreis;th-saale-holzland-kreis;th-saale-orla-kreis
-st,Merseburg,youtube,mellies-immobilien,Mellies Immobilien& Gutachterin Anja Mellies,https://www.youtube.com/@mellies-immobilien,1600,399,youtube_about,,A,P2,79,ag_verified,st-saalekreis-kreis;st-salzlandkreis-kreis;st-altmarkkreis-salzwedel-kreis;st-wittenberg-kreis;st-mansfeld-suedharz-kreis
-st,Merseburg,youtube,unihallemlu,Uni Halle,https://www.youtube.com/@UniHalleMLU,3750,227,youtube_about,,A,P2,79,ag_verified,st-saalekreis-kreis;st-salzlandkreis-kreis;st-wittenberg-kreis;st-mansfeld-suedharz-kreis
+st,Merseburg,youtube,julennix,Julennix,https://www.youtube.com/@Julennix,1780,214,email,info@juliensebold06.de,A,P2,79,ag_verified,st-saalekreis-kreis;st-salzlandkreis-kreis;st-wittenberg-kreis;st-mansfeld-suedharz-kreis;th-greiz-kreis;th-saalfeld-rudolstadt-kreis;th-saale-holzland-kreis;th-saale-orla-kreis
+st,Merseburg,youtube,mellies-immobilien,Mellies Immobilien& Gutachterin Anja Mellies,https://www.youtube.com/@mellies-immobilien,1600,399,email,info@mellies-immobilien.de,A,P2,79,ag_verified,st-saalekreis-kreis;st-salzlandkreis-kreis;st-altmarkkreis-salzwedel-kreis;st-wittenberg-kreis;st-mansfeld-suedharz-kreis
+st,Merseburg,youtube,unihallemlu,Uni Halle,https://www.youtube.com/@UniHalleMLU,3750,227,email,rektor@uni-halle.de,A,P2,79,ag_verified,st-saalekreis-kreis;st-salzlandkreis-kreis;st-wittenberg-kreis;st-mansfeld-suedharz-kreis
 st,Naumburg (Saale),youtube,julibutzontour,JuliButz on Tour,https://www.youtube.com/@julibutzontour,4680,1954,youtube_about,,A,P2,83,ag_verified,st-burgenlandkreis-kreis
 st,Oschersleben (Bode),youtube,unserekleinenabenteuer,Unsere kleinen Abenteuer,https://www.youtube.com/@UnserekleinenAbenteuer,18500,100,youtube_about,,A,P2,79,ag_verified,st-oschersleben-ast;st-weissenfels-ast
 st,Sangerhausen,youtube,stefanieborbe,Stefanie Borbe,https://www.youtube.com/@stefanieborbe,2200,5788,youtube_about,,A,P2,85,ag_verified,st-mansfeld-suedharz-kreis;st-eisleben-ast
 st,Weißenfels,youtube,travelwithborg,TWB TravelwithB,https://www.youtube.com/@TravelwithBorg,2950,766,youtube_about,,A,P2,79,ag_verified,st-weissenfels-ast
 st,Weißenfels,tiktok,thesoul.music,TheSoul Music,https://www.tiktok.com/@thesoul.music,4470,,dm,,A,P2,75,ag_verified,st-weissenfels-ast
-st,Wernigerode,youtube,womoreiseerlebnisse,Sunny on the Road,https://www.youtube.com/@WomoReiseerlebnisse,6420,1164,youtube_about,,A,P2,79,ag_verified,st-harz-kreis
+st,Wernigerode,youtube,womoreiseerlebnisse,Sunny on the Road,https://www.youtube.com/@WomoReiseerlebnisse,6420,1164,email,info@solarkontor.de,A,P2,79,ag_verified,st-harz-kreis
 st,Wernigerode,tiktok,wonderjourneys,WonderJourneys,https://www.tiktok.com/@wonderjourneys,19000,,dm,,A,P2,75,ag_verified,st-harz-kreis
 th,Altenburg,youtube,unterwegsmitcathy,Unterwegs mit Cathy,https://www.youtube.com/@unterwegsmitcathy,2920,976,email,saloncathyl@googlemail.com,A,P2,79,ag_verified,th-altenburger-land-kreis;th-weimarer-land-kreis;th-eichsfeld-kreis;th-leinefelde-ast
 th,Altenburg,tiktok,stefan.schrder.sm,Stefan Schröder MdB,https://www.tiktok.com/@stefan.schrder.sm,8570,,dm,,A,P2,75,ag_verified,th-altenburger-land-kreis;th-weimarer-land-kreis;th-soemmerda-kreis
