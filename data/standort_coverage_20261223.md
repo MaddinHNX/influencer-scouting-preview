@@ -2,30 +2,30 @@
 
 - **Nischen-Filter:** `lokal_stadt`
 - **Standorte gesamt:** **527** (Hauptstellen: **407**, Außenstellen: **120**, Such-Cluster: **442**)
-- **Abdeckung (`covered` + `done`):** **150 / 527 (28.5 %)**
-- **Status-Verteilung:** `covered`: 150 | `partial`: 116 | `in_progress`: 0 | `low_supply`: 192 | `pending`: 69 | `done`: 0
-- **Verifizierte Standort-Verknüpfungen:** **1337**
+- **Abdeckung (`covered` + `done`):** **152 / 527 (28.8 %)**
+- **Status-Verteilung:** `covered`: 152 | `partial`: 101 | `in_progress`: 0 | `low_supply`: 248 | `pending`: 26 | `done`: 0
+- **Verifizierte Standort-Verknüpfungen:** **1348**
 
 ## Abdeckung nach Bundesland (16 Länder)
 
 | BL | Bundesland | Standorte | Hauptstellen | Außenstellen | Covered | Partial | Low Supply | Offen | Verifizierte Links | Coverage % |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| BW | Baden-Württemberg | 77 | 44 | 33 | 43 | 5 | 21 | 8 | 233 | 55.8 % |
-| BY | Bayern | 113 | 95 | 18 | 17 | 30 | 56 | 10 | 179 | 15.0 % |
+| BW | Baden-Württemberg | 77 | 44 | 33 | 43 | 3 | 31 | 0 | 233 | 55.8 % |
+| BY | Bayern | 113 | 95 | 18 | 17 | 27 | 69 | 0 | 179 | 15.0 % |
 | BE | Berlin | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 24 | 100.0 % |
-| BB | Brandenburg | 20 | 18 | 2 | 6 | 1 | 11 | 2 | 68 | 30.0 % |
+| BB | Brandenburg | 20 | 18 | 2 | 6 | 1 | 13 | 0 | 68 | 30.0 % |
 | HB | Bremen | 4 | 2 | 2 | 3 | 1 | 0 | 0 | 20 | 75.0 % |
 | HH | Hamburg | 5 | 1 | 4 | 5 | 0 | 0 | 0 | 65 | 100.0 % |
-| HE | Hessen | 32 | 27 | 5 | 11 | 3 | 13 | 5 | 93 | 34.4 % |
-| MV | Mecklenburg-Vorpommern | 18 | 7 | 11 | 6 | 7 | 1 | 4 | 26 | 33.3 % |
-| NI | Niedersachsen | 53 | 47 | 6 | 8 | 9 | 35 | 1 | 86 | 15.1 % |
-| NW | Nordrhein-Westfalen | 78 | 53 | 25 | 40 | 18 | 2 | 18 | 375 | 51.3 % |
-| RP | Rheinland-Pfalz | 43 | 42 | 1 | 3 | 0 | 39 | 1 | 49 | 7.0 % |
+| HE | Hessen | 32 | 27 | 5 | 11 | 2 | 18 | 1 | 93 | 34.4 % |
+| MV | Mecklenburg-Vorpommern | 18 | 7 | 11 | 6 | 5 | 7 | 0 | 26 | 33.3 % |
+| NI | Niedersachsen | 53 | 47 | 6 | 8 | 5 | 40 | 0 | 86 | 15.1 % |
+| NW | Nordrhein-Westfalen | 78 | 53 | 25 | 40 | 17 | 8 | 13 | 375 | 51.3 % |
+| RP | Rheinland-Pfalz | 43 | 42 | 1 | 3 | 0 | 40 | 0 | 49 | 7.0 % |
 | SL | Saarland | 6 | 6 | 0 | 1 | 3 | 1 | 1 | 12 | 16.7 % |
-| SN | Sachsen | 21 | 13 | 8 | 4 | 11 | 0 | 6 | 45 | 19.0 % |
-| ST | Sachsen-Anhalt | 17 | 14 | 3 | 0 | 10 | 2 | 5 | 20 | 0.0 % |
+| SN | Sachsen | 21 | 13 | 8 | 6 | 10 | 3 | 2 | 56 | 28.6 % |
+| ST | Sachsen-Anhalt | 17 | 14 | 3 | 0 | 10 | 5 | 2 | 20 | 0.0 % |
 | SH | Schleswig-Holstein | 15 | 15 | 0 | 1 | 4 | 9 | 1 | 12 | 6.7 % |
-| TH | Thüringen | 24 | 22 | 2 | 1 | 14 | 2 | 7 | 30 | 4.2 % |
+| TH | Thüringen | 24 | 22 | 2 | 1 | 13 | 4 | 6 | 30 | 4.2 % |
 
 ## Abdeckung nach Behördentyp & Wave
 
@@ -35,7 +35,7 @@
 | stadt-mit-eigener-stelle | 2 | 8 | 0 | 1 | 7 | 8 |
 | landkreis | 2 | 291 | 44 | 83 | 164 | 367 |
 | gemeinsam | 2 | 2 | 0 | 1 | 1 | 2 |
-| aussenstelle | 3 | 120 | 58 | 18 | 44 | 315 |
+| aussenstelle | 3 | 120 | 60 | 3 | 57 | 326 |
 
 ## Top-25 nächste offene Standorte (Prioritäts-Queue)
 
