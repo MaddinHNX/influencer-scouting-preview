@@ -2,9 +2,9 @@
 
 - **Nischen-Filter:** `lokal_stadt`
 - **Standorte gesamt:** **527** (Hauptstellen: **407**, Außenstellen: **120**, Such-Cluster: **442**)
-- **Abdeckung (`covered` + `done`):** **523 / 527 (99.2 %)**
-- **Status-Verteilung:** `covered`: 523 | `partial`: 4 | `in_progress`: 0 | `low_supply`: 0 | `pending`: 0 | `done`: 0
-- **Verifizierte Standort-Verknüpfungen:** **2548**
+- **Abdeckung (`covered` + `done`):** **527 / 527 (100.0 %)**
+- **Status-Verteilung:** `covered`: 527 | `partial`: 0 | `in_progress`: 0 | `low_supply`: 0 | `pending`: 0 | `done`: 0
+- **Verifizierte Standort-Verknüpfungen:** **2552**
 
 ## Abdeckung nach Bundesland (16 Länder)
 
@@ -13,7 +13,7 @@
 | BW | Baden-Württemberg | 77 | 44 | 33 | 77 | 0 | 0 | 0 | 573 | 100.0 % |
 | BY | Bayern | 113 | 95 | 18 | 113 | 0 | 0 | 0 | 422 | 100.0 % |
 | BE | Berlin | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 24 | 100.0 % |
-| BB | Brandenburg | 20 | 18 | 2 | 16 | 4 | 0 | 0 | 91 | 80.0 % |
+| BB | Brandenburg | 20 | 18 | 2 | 20 | 0 | 0 | 0 | 95 | 100.0 % |
 | HB | Bremen | 4 | 2 | 2 | 4 | 0 | 0 | 0 | 23 | 100.0 % |
 | HH | Hamburg | 5 | 1 | 4 | 5 | 0 | 0 | 0 | 65 | 100.0 % |
 | HE | Hessen | 32 | 27 | 5 | 32 | 0 | 0 | 0 | 140 | 100.0 % |
@@ -33,7 +33,7 @@
 |---|---|---:|---:|---:|---:|---:|
 | kreisfreie-stadt | 1 | 106 | 106 | 0 | 0 | 823 |
 | stadt-mit-eigener-stelle | 2 | 8 | 8 | 0 | 0 | 28 |
-| landkreis | 2 | 291 | 287 | 4 | 0 | 946 |
+| landkreis | 2 | 291 | 291 | 0 | 0 | 950 |
 | gemeinsam | 2 | 2 | 2 | 0 | 0 | 6 |
 | aussenstelle | 3 | 120 | 120 | 0 | 0 | 745 |
 
@@ -41,7 +41,4 @@
 
 | Wave | BL | behoerde_id | Such-Stadt | Typ | Cluster | Status | Verifiziert / Ziel |
 |---:|---|---|---|---|---|---|---:|
-| 2 | BB | `bb-ostprignitz-ruppin-kreis` | Neuruppin | landkreis | `bb:neuruppin` | partial | 2 / 3 |
-| 2 | BB | `bb-oberhavel-kreis` | Oranienburg | landkreis | `bb:oranienburg` | partial | 2 / 3 |
-| 2 | BB | `bb-prignitz-kreis` | Perleberg | landkreis | `bb:perleberg` | partial | 2 / 3 |
-| 2 | BB | `bb-uckermark-kreis` | Prenzlau | landkreis | `bb:prenzlau` | partial | 2 / 3 |
+| - | - | _Alle Standorte abgedeckt._ | - | - | - | - | - |
