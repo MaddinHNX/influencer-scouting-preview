@@ -2,67 +2,67 @@
 
 - **Nischen-Filter:** `lokal_stadt`
 - **Standorte gesamt:** **527** (Hauptstellen: **407**, Außenstellen: **120**, Such-Cluster: **442**)
-- **Abdeckung (`covered` + `done`):** **196 / 527 (37.2 %)**
-- **Status-Verteilung:** `covered`: 196 | `partial`: 1 | `in_progress`: 0 | `low_supply`: 330 | `pending`: 0 | `done`: 0
-- **Verifizierte Standort-Verknüpfungen:** **1781**
+- **Abdeckung (`covered` + `done`):** **459 / 527 (87.1 %)**
+- **Status-Verteilung:** `covered`: 459 | `partial`: 0 | `in_progress`: 0 | `low_supply`: 68 | `pending`: 0 | `done`: 0
+- **Verifizierte Standort-Verknüpfungen:** **2421**
 
 ## Abdeckung nach Bundesland (16 Länder)
 
 | BL | Bundesland | Standorte | Hauptstellen | Außenstellen | Covered | Partial | Low Supply | Offen | Verifizierte Links | Coverage % |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| BW | Baden-Württemberg | 77 | 44 | 33 | 48 | 0 | 29 | 0 | 508 | 62.3 % |
-| BY | Bayern | 113 | 95 | 18 | 22 | 1 | 90 | 0 | 204 | 19.5 % |
+| BW | Baden-Württemberg | 77 | 44 | 33 | 68 | 0 | 9 | 0 | 554 | 88.3 % |
+| BY | Bayern | 113 | 95 | 18 | 96 | 0 | 17 | 0 | 384 | 85.0 % |
 | BE | Berlin | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 24 | 100.0 % |
-| BB | Brandenburg | 20 | 18 | 2 | 7 | 0 | 13 | 0 | 72 | 35.0 % |
-| HB | Bremen | 4 | 2 | 2 | 3 | 0 | 1 | 0 | 20 | 75.0 % |
+| BB | Brandenburg | 20 | 18 | 2 | 15 | 0 | 5 | 0 | 86 | 75.0 % |
+| HB | Bremen | 4 | 2 | 2 | 4 | 0 | 0 | 0 | 23 | 100.0 % |
 | HH | Hamburg | 5 | 1 | 4 | 5 | 0 | 0 | 0 | 65 | 100.0 % |
-| HE | Hessen | 32 | 27 | 5 | 14 | 0 | 18 | 0 | 98 | 43.8 % |
-| MV | Mecklenburg-Vorpommern | 18 | 7 | 11 | 11 | 0 | 7 | 0 | 45 | 61.1 % |
-| NI | Niedersachsen | 53 | 47 | 6 | 9 | 0 | 44 | 0 | 88 | 17.0 % |
-| NW | Nordrhein-Westfalen | 78 | 53 | 25 | 45 | 0 | 33 | 0 | 426 | 57.7 % |
-| RP | Rheinland-Pfalz | 43 | 42 | 1 | 3 | 0 | 40 | 0 | 49 | 7.0 % |
-| SL | Saarland | 6 | 6 | 0 | 4 | 0 | 2 | 0 | 15 | 66.7 % |
-| SN | Sachsen | 21 | 13 | 8 | 16 | 0 | 5 | 0 | 91 | 76.2 % |
-| ST | Sachsen-Anhalt | 17 | 14 | 3 | 6 | 0 | 11 | 0 | 33 | 35.3 % |
-| SH | Schleswig-Holstein | 15 | 15 | 0 | 1 | 0 | 14 | 0 | 12 | 6.7 % |
-| TH | Thüringen | 24 | 22 | 2 | 1 | 0 | 23 | 0 | 31 | 4.2 % |
+| HE | Hessen | 32 | 27 | 5 | 25 | 0 | 7 | 0 | 129 | 78.1 % |
+| MV | Mecklenburg-Vorpommern | 18 | 7 | 11 | 14 | 0 | 4 | 0 | 50 | 77.8 % |
+| NI | Niedersachsen | 53 | 47 | 6 | 48 | 0 | 5 | 0 | 176 | 90.6 % |
+| NW | Nordrhein-Westfalen | 78 | 53 | 25 | 75 | 0 | 3 | 0 | 491 | 96.2 % |
+| RP | Rheinland-Pfalz | 43 | 42 | 1 | 39 | 0 | 4 | 0 | 160 | 90.7 % |
+| SL | Saarland | 6 | 6 | 0 | 6 | 0 | 0 | 0 | 21 | 100.0 % |
+| SN | Sachsen | 21 | 13 | 8 | 19 | 0 | 2 | 0 | 97 | 90.5 % |
+| ST | Sachsen-Anhalt | 17 | 14 | 3 | 16 | 0 | 1 | 0 | 49 | 94.1 % |
+| SH | Schleswig-Holstein | 15 | 15 | 0 | 7 | 0 | 8 | 0 | 37 | 46.7 % |
+| TH | Thüringen | 24 | 22 | 2 | 21 | 0 | 3 | 0 | 75 | 87.5 % |
 
 ## Abdeckung nach Behördentyp & Wave
 
 | Typ | Wave(s) | Standorte | Covered/Done | Partial | Offen | Verifizierte Links |
 |---|---|---:|---:|---:|---:|---:|
-| kreisfreie-stadt | 1 | 106 | 49 | 0 | 57 | 648 |
-| stadt-mit-eigener-stelle | 2 | 8 | 0 | 0 | 8 | 8 |
-| landkreis | 2 | 291 | 59 | 1 | 231 | 428 |
-| gemeinsam | 2 | 2 | 0 | 0 | 2 | 2 |
-| aussenstelle | 3 | 120 | 88 | 0 | 32 | 695 |
+| kreisfreie-stadt | 1 | 106 | 99 | 0 | 7 | 802 |
+| stadt-mit-eigener-stelle | 2 | 8 | 7 | 0 | 1 | 27 |
+| landkreis | 2 | 291 | 257 | 0 | 34 | 882 |
+| gemeinsam | 2 | 2 | 1 | 0 | 1 | 4 |
+| aussenstelle | 3 | 120 | 95 | 0 | 25 | 706 |
 
 ## Top-25 nächste offene Standorte (Prioritäts-Queue)
 
 | Wave | BL | behoerde_id | Such-Stadt | Typ | Cluster | Status | Verifiziert / Ziel |
 |---:|---|---|---|---|---|---|---:|
-| 1 | BB | `bb-cottbus-stadt` | Cottbus | kreisfreie-stadt | `bb:cottbus` | low_supply | 4 / 5 |
-| 1 | BW | `bw-baden-baden-stadt` | Baden-Baden | kreisfreie-stadt | `bw:baden-baden` | low_supply | 2 / 5 |
-| 1 | BW | `bw-heilbronn-stadt` | Heilbronn | kreisfreie-stadt | `bw:heilbronn` | low_supply | 4 / 5 |
-| 1 | BW | `bw-karlsruhe-stadt` | Karlsruhe | kreisfreie-stadt | `bw:karlsruhe` | low_supply | 3 / 5 |
-| 1 | BW | `bw-pforzheim-stadt` | Pforzheim | kreisfreie-stadt | `bw:pforzheim` | low_supply | 3 / 5 |
-| 1 | BW | `bw-ulm-stadt` | Ulm | kreisfreie-stadt | `bw:ulm` | low_supply | 3 / 5 |
-| 1 | BY | `by-ansbach-stadt` | Ansbach | kreisfreie-stadt | `by:ansbach` | low_supply | 0 / 5 |
-| 1 | BY | `by-aschaffenburg-stadt` | Aschaffenburg | kreisfreie-stadt | `by:aschaffenburg` | low_supply | 0 / 5 |
-| 1 | BY | `by-bamberg-stadt` | Bamberg | kreisfreie-stadt | `by:bamberg` | low_supply | 3 / 5 |
-| 1 | BY | `by-bayreuth-stadt` | Bayreuth | kreisfreie-stadt | `by:bayreuth` | low_supply | 2 / 5 |
-| 1 | BY | `by-fuerth-stadt` | Fürth | kreisfreie-stadt | `by:fuerth` | low_supply | 2 / 5 |
-| 1 | BY | `by-hof-stadt` | Hof | kreisfreie-stadt | `by:hof` | low_supply | 4 / 5 |
-| 1 | BY | `by-ingolstadt-stadt` | Ingolstadt | kreisfreie-stadt | `by:ingolstadt` | low_supply | 4 / 5 |
-| 1 | BY | `by-kaufbeuren-stadt` | Kaufbeuren | kreisfreie-stadt | `by:kaufbeuren` | low_supply | 1 / 5 |
-| 1 | BY | `by-kempten-stadt` | Kempten (Allgäu) | kreisfreie-stadt | `by:kempten-allgaeu` | low_supply | 3 / 5 |
+| 1 | BY | `by-ansbach-stadt` | Ansbach | kreisfreie-stadt | `by:ansbach` | low_supply | 3 / 5 |
 | 1 | BY | `by-landshut-stadt` | Landshut | kreisfreie-stadt | `by:landshut` | low_supply | 0 / 5 |
-| 1 | BY | `by-memmingen-stadt` | Memmingen | kreisfreie-stadt | `by:memmingen` | low_supply | 2 / 5 |
-| 1 | BY | `by-passau-stadt` | Passau | kreisfreie-stadt | `by:passau` | low_supply | 3 / 5 |
-| 1 | BY | `by-regensburg-stadt` | Regensburg | kreisfreie-stadt | `by:regensburg` | low_supply | 2 / 5 |
-| 1 | BY | `by-schwabach-stadt` | Schwabach | kreisfreie-stadt | `by:schwabach` | low_supply | 0 / 5 |
-| 1 | BY | `by-schweinfurt-stadt` | Schweinfurt | kreisfreie-stadt | `by:schweinfurt` | low_supply | 3 / 5 |
-| 1 | BY | `by-straubing-stadt` | Straubing | kreisfreie-stadt | `by:straubing` | low_supply | 3 / 5 |
-| 1 | BY | `by-weiden-opf-stadt` | Weiden i.d.OPf. | kreisfreie-stadt | `by:weiden-i-d-opf` | low_supply | 1 / 5 |
-| 1 | BY | `by-wuerzburg-stadt` | Würzburg | kreisfreie-stadt | `by:wuerzburg` | low_supply | 4 / 5 |
-| 1 | HB | `hb-bremerhaven-stadt` | Bremerhaven | kreisfreie-stadt | `hb:bremerhaven` | low_supply | 2 / 5 |
+| 1 | BY | `by-regensburg-stadt` | Regensburg | kreisfreie-stadt | `by:regensburg` | low_supply | 3 / 5 |
+| 1 | BY | `by-schwabach-stadt` | Schwabach | kreisfreie-stadt | `by:schwabach` | low_supply | 3 / 5 |
+| 1 | SH | `sh-luebeck-stadt` | Lübeck | kreisfreie-stadt | `sh:luebeck` | low_supply | 2 / 5 |
+| 1 | ST | `st-dessau-rosslau-stadt` | Dessau-Roßlau | kreisfreie-stadt | `st:dessau-rosslau` | low_supply | 0 / 5 |
+| 1 | TH | `th-suhl-stadt` | Suhl | kreisfreie-stadt | `th:suhl` | low_supply | 3 / 5 |
+| 2 | BB | `bb-barnim-kreis` | Eberswalde | landkreis | `bb:eberswalde` | low_supply | 1 / 3 |
+| 2 | BB | `bb-ostprignitz-ruppin-kreis` | Neuruppin | landkreis | `bb:neuruppin` | low_supply | 1 / 3 |
+| 2 | BB | `bb-oberhavel-kreis` | Oranienburg | landkreis | `bb:oranienburg` | low_supply | 1 / 3 |
+| 2 | BB | `bb-prignitz-kreis` | Perleberg | landkreis | `bb:perleberg` | low_supply | 1 / 3 |
+| 2 | BW | `bw-ostalbkreis-lra` | Aalen | landkreis | `bw:aalen` | low_supply | 0 / 3 |
+| 2 | BW | `bw-goeppingen-lra` | Göppingen | landkreis | `bw:goeppingen` | low_supply | 0 / 3 |
+| 2 | BW | `bw-esslingen-lra` | Plochingen | landkreis | `bw:plochingen` | low_supply | 0 / 3 |
+| 2 | BY | `by-altoetting-lra` | Altötting | landkreis | `by:altoetting` | low_supply | 0 / 3 |
+| 2 | BY | `by-dingolfing-landau-lra` | Dingolfing | landkreis | `by:dingolfing` | low_supply | 0 / 3 |
+| 2 | BY | `by-landshut-lra` | Essenbach | landkreis | `by:essenbach` | low_supply | 0 / 3 |
+| 2 | BY | `by-muehldorf-inn-lra` | Mühldorf a. Inn | landkreis | `by:muehldorf-a-inn` | low_supply | 0 / 3 |
+| 2 | BY | `by-rottal-inn-lra` | Pfarrkirchen | landkreis | `by:pfarrkirchen` | low_supply | 0 / 3 |
+| 2 | HE | `he-hersfeld-rotenburg-kreis` | Bad Hersfeld | landkreis | `he:bad-hersfeld` | low_supply | 1 / 3 |
+| 2 | HE | `he-fulda-kreis` | Fulda | landkreis | `he:fulda` | low_supply | 1 / 3 |
+| 2 | HE | `he-giessen-kreis` | Gießen | landkreis | `he:giessen` | low_supply | 2 / 3 |
+| 2 | HE | `he-vogelsberg-kreis` | Lauterbach | landkreis | `he:lauterbach` | low_supply | 1 / 3 |
+| 2 | HE | `he-marburg-biedenkopf-kreis` | Marburg | landkreis | `he:marburg` | low_supply | 2 / 3 |
+| 2 | HE | `he-lahn-dill-kreis` | Wetzlar | landkreis | `he:wetzlar` | low_supply | 2 / 3 |
