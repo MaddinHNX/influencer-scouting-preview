@@ -138,7 +138,7 @@ bb,Fürstenwalde/Spree,tiktok,abenteuerlust,Abenteuerlust,https://www.tiktok.com
 bb,Königs Wusterhausen,tiktok,zcrexpy,zCrexpy,https://www.tiktok.com/@zcrexpy,5091,,dm,,B,P2,75,ag_verified,bb-dahme-spreewald-kreis;bb-luebben-ast;bb-barnim-kreis;bb-ostprignitz-ruppin-kreis;bb-oberhavel-kreis;bb-prignitz-kreis
 bb,Potsdam,instagram,manjaschuele,Manja Schüle,https://www.instagram.com/manjaschuele,5714,5299,instagram_dm,,REJECT,P2,89,ag_verified,bb-potsdam-stadt
 bb,Potsdam,instagram,thaliadasprogrammkino,Thalia - Das Programmkino,https://www.instagram.com/thaliadasprogrammkino,5031,1546,email,info@thalia-potsdam.de,B,P2,87,ag_verified,bb-potsdam-stadt
-bb,Prenzlau,youtube,swobo_outdoor,Swobo,https://www.youtube.com/@Swobo_Outdoor,16500,10960,email,jugendschutz@amazon.de,A,P1,85,ag_verified,bb-uckermark-kreis;bb-ostprignitz-ruppin-kreis;bb-oberhavel-kreis;bb-prignitz-kreis
+bb,Prenzlau,youtube,swobo_outdoor,Swobo,https://www.youtube.com/@Swobo_Outdoor,16500,10960,email,,REJECT,P1,85,ag_verified,bb-uckermark-kreis;bb-ostprignitz-ruppin-kreis;bb-oberhavel-kreis;bb-prignitz-kreis
 bb,Strausberg,youtube,jensundmanu,Jens&Manu,https://www.youtube.com/@jensundmanu,9830,2945,youtube_about,,REJECT,P2,83,ag_verified,bb-maerkisch-oderland-kreis;th-kyffhaeuser-kreis
 be,Berlin,instagram,aiden.mimo,Aiden,https://www.instagram.com/aiden.mimo,17773,155955,instagram_dm,,REJECT,P2,95,ag_verified,be-berlin-labo
 be,Berlin,instagram,christiane.falk,Christiane Falk,https://www.instagram.com/christiane.falk,9464,15609,instagram_dm,,REJECT,P2,95,ag_verified,be-berlin-labo
@@ -1030,7 +1030,7 @@ rp,Kaiserslautern,youtube,ungesagt-p8b,Ungesagt,https://www.youtube.com/@Ungesag
 rp,Koblenz,youtube,primadina,PrimaDina,https://www.youtube.com/@PrimaDina,12900,4642,email,primadina_youtube@web.de,A,P1,85,ag_verified,rp-koblenz-stadt;rp-andernach-stadt;rp-rhein-lahn-kreis;rp-cochem-zell-kreis;rp-lahnstein-stadt;rp-mayen-stadt;rp-westerwald-kreis;rp-neuwied-stadt;rp-neuwied-kreis;rp-oppenheim-ast
 rp,Koblenz,youtube,s%c3%bcdwestfalenmedia,Südwestfalen Media,https://www.youtube.com/@S%C3%BCdwestfalenMedia,9330,4532,email,privat@suedwestfalen-media.de,B,P2,85,ag_verified,rp-koblenz-stadt;rp-mayen-koblenz-kreis;rp-cochem-zell-kreis;rp-mayen-stadt;rp-westerwald-kreis;rp-neuwied-stadt;rp-neuwied-kreis
 rp,Koblenz,tiktok,marc_holzheimer,Marc Holzheimer,https://www.tiktok.com/@marc_holzheimer,19600,,dm,,B,P2,75,ag_verified,rp-koblenz-stadt;rp-mayen-koblenz-kreis
-rp,Koblenz,tiktok,pd90_official,Pascal,https://www.tiktok.com/@pd90_official,10800,,email,jugendschutz@amazon.de,A,P1,75,ag_verified,rp-koblenz-stadt;rp-mayen-koblenz-kreis;rp-andernach-stadt;rp-rhein-lahn-kreis;rp-cochem-zell-kreis;rp-lahnstein-stadt;rp-mayen-stadt;rp-westerwald-kreis;rp-neuwied-stadt;rp-neuwied-kreis
+rp,Koblenz,tiktok,pd90_official,Pascal,https://www.tiktok.com/@pd90_official,10800,,email,,B,P2,75,ag_verified,rp-koblenz-stadt;rp-mayen-koblenz-kreis;rp-andernach-stadt;rp-rhein-lahn-kreis;rp-cochem-zell-kreis;rp-lahnstein-stadt;rp-mayen-stadt;rp-westerwald-kreis;rp-neuwied-stadt;rp-neuwied-kreis
 rp,Mainz,instagram,heni.als,𝐇𝐄𝐍𝐈,https://www.instagram.com/heni.als,3155,10336,email,info.synthsociety@gmail.com,C,P2,95,ag_verified,rp-mainz-stadt
 rp,Mainz,instagram,_laura_singt_,Laura Müller,https://www.instagram.com/_laura_singt_,6684,3751,instagram_dm,,REJECT,P2,89,ag_verified,rp-mainz-stadt
 rp,Mainz,instagram,annabatterie,Gesa Kohlenbach,https://www.instagram.com/annabatterie,6571,6020,instagram_dm,,REJECT,P2,89,ag_verified,rp-mainz-stadt
