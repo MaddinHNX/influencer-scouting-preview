@@ -1,4 +1,4 @@
-# ON-MPU Standort-Coverage Report (20261228)
+# ON-MPU Standort-Coverage Report (20261229)
 
 - **Nischen-Filter:** `lokal_stadt`
 - **Standorte gesamt:** **527** (Hauptstellen: **407**, Außenstellen: **120**, Such-Cluster: **442**)

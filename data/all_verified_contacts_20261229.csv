@@ -72,7 +72,6 @@ bundesland,city,platform,handle,display_name,profile_url,followers,avg_views,con
 ,,tiktok,reformatt,Reformatt Travel Show,https://www.tiktok.com/@reformatt,22100,,dm,,B,P2,65,ag_verified,
 ,,tiktok,y_kollektiv,Y-Kollektiv,https://www.tiktok.com/@y_kollektiv,22400,,dm,,B,P2,65,ag_verified,
 ,Deutschland,youtube,raabclassics,RaabClassics,https://www.youtube.com/@RaabClassics,13600,7098,,info@raab-automobile.de,A,P1,90,ag_verified,
-,Deutschland,youtube,btmturbo,BTM Turbo,https://www.youtube.com/@btmturbo,10100,8837,,,REJECT,P1,85,ag_verified,
 ,Deutschland,youtube,carblast-tv,Carblast TV,https://www.youtube.com/@carblast-tv,24800,19223,,info@carblast-stuttgart.de,A,P1,85,ag_verified,
 ,Deutschland,youtube,christender,ChrisTender,https://www.youtube.com/@ChrisTender,5930,6606,,repitss@gmail.com,B,P2,85,ag_verified,
 ,Deutschland,youtube,eric_mitc,Eric mit C,https://www.youtube.com/@Eric_mitC,6710,46617,,business@ericmitc.com,B,P2,85,ag_verified,
@@ -83,6 +82,7 @@ bundesland,city,platform,handle,display_name,profile_url,followers,avg_views,con
 ,Deutschland,youtube,mgtmygreenthumb,MyGreenThumb,https://www.youtube.com/@MGTmygreenthumb,8760,4008,,unternehmen@mygreenthumb.de,B,P2,83,ag_verified,
 ,Deutschland,youtube,brokkolipraxis602,Brokkolipraxis,https://www.youtube.com/@brokkolipraxis602,22600,57003,,christianbooks@yahoo.com,A,P1,80,ag_verified,
 ,Deutschland,youtube,fahrguru,FahrGuru,https://www.youtube.com/@Fahrguru,9660,18711,,,REJECT,P2,80,ag_verified,
+,Deutschland,youtube,udcc,UDCC - German Dashcam,https://www.youtube.com/@udcc,18600,32026,,udcc.dashcam@gmail.com,A,P1,80,ag_verified,
 ,Deutschland,youtube,alphasmog420,Alphasmog,https://www.youtube.com/@Alphasmog420,3530,2521,,alphasmog420@gmail.com,C,P2,79,ag_verified,
 ,Deutschland,youtube,schrauber_tv,Schrauber TV,https://www.youtube.com/@schrauber_tv,14600,2650,,,REJECT,P1,79,ag_verified,
 ,Deutschland,youtube,streetwerk,StreetWerk,https://www.youtube.com/@StreetWerk,15000,1284,,,REJECT,P1,79,ag_verified,
@@ -193,6 +193,7 @@ be,Berlin,instagram,mylook.at.berlin,MARTIN,https://www.instagram.com/mylook.at.
 be,Berlin,instagram,theveganloversclub,Patricia Hoos  | vegane Rezepte & Ernährung,https://www.instagram.com/theveganloversclub,26787,10843,instagram_dm,,REJECT,P2,82,ag_verified,be-berlin-labo
 be,Berlin,youtube,wandernmitherz,Wandern mit Herz,https://www.youtube.com/@WandernmitHerz,5360,1220,youtube_about,,REJECT,P2,79,ag_verified,be-berlin-labo;sn-chemnitz-stadt
 bw,Aalen,youtube,mithansiumdiewelt,Mit Hansi um die Welt,https://www.youtube.com/@MitHansiumdieWelt,5130,2774,youtube_about,,REJECT,P2,83,ag_verified,bw-ostalbkreis-lra;bw-goeppingen-lra;bw-neckar-odenwald-kreis-lra;bw-esslingen-lra;bw-rastatt-lra;bw-schwaebisch-hall-lra;bw-hohenlohekreis-lra;bw-reutlingen-lra;bw-rhein-neckar-kreis-lra
+bw,Altheim (Alb),youtube,btmturbo,BTM Turbo,https://www.youtube.com/@btmturbo,10100,8837,,info@btm-turbo.de,A,P1,85,ag_verified,
 bw,Baden-Baden,instagram,chrisikobald,Christoph Kobald,https://www.instagram.com/chrisikobald,6817,68578,instagram_dm,,REJECT,P2,95,ag_verified,bw-baden-baden-stadt
 bw,Baden-Baden,instagram,dieser_ruwen,Ruwen,https://www.instagram.com/dieser_ruwen,14231,47569,instagram_dm,,REJECT,P2,95,ag_verified,bw-baden-baden-stadt
 bw,Baden-Baden,instagram,lara_zell_,Lara Zell,https://www.instagram.com/lara_zell_,6026,23892,instagram_dm,,REJECT,P2,95,ag_verified,bw-baden-baden-stadt
