@@ -85,12 +85,10 @@ bundesland,city,platform,handle,display_name,profile_url,followers,avg_views,con
 ,Deutschland,youtube,mgtmygreenthumb,MyGreenThumb,https://www.youtube.com/@MGTmygreenthumb,8760,4008,,unternehmen@mygreenthumb.de,B,P2,83,ag_verified,
 ,Deutschland,youtube,brokkolipraxis602,Brokkolipraxis,https://www.youtube.com/@brokkolipraxis602,22600,57003,,christianbooks@yahoo.com,A,P1,80,ag_verified,
 ,Deutschland,youtube,dietomate,Die Tomate,https://www.youtube.com/@DieTomate,22400,5872,,info@vetter-grow.de,A,P1,80,ag_verified,
-,Deutschland,youtube,dominik.galander,Dominik Galander,https://www.youtube.com/@dominik.galander,14400,6038,,,REJECT,P2,80,ag_verified,
 ,Deutschland,youtube,fahrguru,FahrGuru,https://www.youtube.com/@Fahrguru,9660,18711,,,REJECT,P2,80,ag_verified,
 ,Deutschland,youtube,felixhobbygarten,Felix Hobby Garten,https://www.youtube.com/@FelixHobbyGarten,21600,7642,,info@felixhobbygarten.de,A,P1,80,ag_verified,
 ,Deutschland,youtube,grünestagebuch,GrünesTagebuch,https://www.youtube.com/@GrünesTagebuch,18200,6354,,gruenestagebuch@t-online.de,A,P1,80,ag_verified,
 ,Deutschland,youtube,udcc,UDCC - German Dashcam,https://www.youtube.com/@udcc,18600,32026,,udcc.dashcam@gmail.com,A,P1,80,ag_verified,
-,Deutschland,youtube,zpdrift,ZP Drift,https://www.youtube.com/@ZPDrift,17900,10021,,,REJECT,P1,80,ag_verified,
 ,Deutschland,youtube,alphasmog420,Alphasmog,https://www.youtube.com/@Alphasmog420,3530,2521,,alphasmog420@gmail.com,C,P2,79,ag_verified,
 ,Deutschland,youtube,barnbuildm4,BARNBUILD,https://www.youtube.com/@BarnBuildM4,23700,1847,,motorob@web.de,A,P1,79,ag_verified,
 ,Deutschland,youtube,detailingverliebt,Detailing Verliebt,https://www.youtube.com/@detailingverliebt,22500,1622,,info@autopflege-stelzner.de,A,P1,79,ag_verified,
@@ -111,7 +109,6 @@ bundesland,city,platform,handle,display_name,profile_url,followers,avg_views,con
 ,Deutschland,youtube,weedersehen,AUF WEEDERSEHEN,https://www.youtube.com/@WEEDERSEHEN,5920,1685,,,REJECT,P2,74,ag_verified,
 ,Deutschland,youtube,wissensdealer,wissensDealer,https://www.youtube.com/@wissensDealer,5380,1660,,,REJECT,P2,74,ag_verified,
 ,Deutschland,youtube,growmotion.official,Growmotion,https://www.youtube.com/@growmotion.official,22600,4017,,,REJECT,P2,73,ag_verified,
-,Deutschland,tiktok,dominik.galander,Dominik Galander,https://www.tiktok.com/@dominik.galander,12600,,,,B,P2,70,ag_verified,
 ,Deutschland,tiktok,driftinglele,DriftingLele,https://www.tiktok.com/@driftinglele,17400,,,,B,P2,70,ag_verified,
 ,Österreich,tiktok,werk_91,werk__91,https://www.tiktok.com/@werk_91,10100,,,info@werk91.at,A,P1,77,ag_verified,
 bb,Bad Liebenwerda,youtube,moz_news,MOZde,https://www.youtube.com/@MOZ_News,9650,5207,email,chefredaktion-brandenburg@moz.de,B,P2,85,ag_verified,bb-elbe-elster-kreis;bb-barnim-kreis;bb-teltow-flaeming-kreis;bb-havelland-kreis;bb-ostprignitz-ruppin-kreis;bb-oberhavel-kreis;bb-oberspreewald-lausitz-kreis;bb-maerkisch-oderland-kreis;bb-uckermark-kreis;bb-potsdam-mittelmark-kreis;bb-bernau-ast
@@ -209,7 +206,9 @@ be,Berlin,instagram,monamobile,monamobile,https://www.instagram.com/monamobile,1
 be,Berlin,instagram,maddiesguide,Maddie,https://www.instagram.com/maddiesguide,41721,26229,email,maddiesguide@gmail.com,A,P1,84,ag_verified,be-berlin-labo
 be,Berlin,instagram,mylook.at.berlin,MARTIN,https://www.instagram.com/mylook.at.berlin,26283,3863,instagram_dm,,REJECT,P2,82,ag_verified,be-berlin-labo
 be,Berlin,instagram,theveganloversclub,Patricia Hoos  | vegane Rezepte & Ernährung,https://www.instagram.com/theveganloversclub,26787,10843,instagram_dm,,REJECT,P2,82,ag_verified,be-berlin-labo
+be,Berlin,youtube,dominik.galander,Dominik Galander,https://www.youtube.com/@dominik.galander,14400,6038,,info@galander.berlin,A,P1,80,ag_verified,
 be,Berlin,youtube,wandernmitherz,Wandern mit Herz,https://www.youtube.com/@WandernmitHerz,5360,1220,youtube_about,,REJECT,P2,79,ag_verified,be-berlin-labo;sn-chemnitz-stadt
+be,Berlin,tiktok,dominik.galander,Dominik Galander,https://www.tiktok.com/@dominik.galander,12600,,,info@galander.berlin,A,P1,70,ag_verified,
 bw,Aalen,youtube,mithansiumdiewelt,Mit Hansi um die Welt,https://www.youtube.com/@MitHansiumdieWelt,5130,2774,youtube_about,,REJECT,P2,83,ag_verified,bw-ostalbkreis-lra;bw-goeppingen-lra;bw-neckar-odenwald-kreis-lra;bw-esslingen-lra;bw-rastatt-lra;bw-schwaebisch-hall-lra;bw-hohenlohekreis-lra;bw-reutlingen-lra;bw-rhein-neckar-kreis-lra
 bw,Altheim (Alb),youtube,btmturbo,BTM Turbo,https://www.youtube.com/@btmturbo,10100,8837,,info@btm-turbo.de,A,P1,85,ag_verified,
 bw,Baden-Baden,instagram,chrisikobald,Christoph Kobald,https://www.instagram.com/chrisikobald,6817,68578,instagram_dm,,REJECT,P2,95,ag_verified,bw-baden-baden-stadt
